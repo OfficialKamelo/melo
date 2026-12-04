@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Privacymanifest van de Melo-app (17 okt 2026). Geen tracking. Tot 1.0 geen verzamelde gegevens (geen netwerkcode); voor 1.1 zie hieronder.
+     Wel gebruikte "required reason"-API's: UserDefaults (eigen instellingen: welkom gezien) en de wijzigingsdatum van
+     over-jou.txt in de eigen map (Over jou → "bijgewerkt"). Zie docs/melo-ios/APP-STORE.md. -->
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key><false/>
+	<key>NSPrivacyTrackingDomains</key><array/>
+	<!-- 1.1 (21 okt): zoeken op het web. Alleen als je zoeken aanzet en op Zoek tikt: de zoekterm gaat via zoek.kamelo.eu naar
+	     Wikipedia of (met Melo Pro) Brave, die zoektermen tot 90 dagen bewaren (Search History). De relay bewaart per
+	     installatie een App Attest-sleutel (Device ID) en, met Pro, een hash van de aankoop met een dagtelling (Purchase
+	     History). Niets daarvan is aan jou gekoppeld, geen tracking. Plannen en mailen blijven op de iPhone.
+	     27 okt: zonder Melo Pro zoekt de iPhone zelf, rechtstreeks bij DuckDuckGo of Wikipedia (niet via Kamelo); zij zien
+	     de zoekterm en het IP-adres, zoals bij zelf zoeken. Met Pro via zoek.kamelo.eu naar Brave. -->
+	<!-- Gezondheid (12 nov, branch weer-gezondheid): Melo leest slaap en stappen uit HealthKit, alleen op de iPhone. Niets gaat
+	     van het toestel af, dus volgens Apple geen "collected data": hier bewust geen NSPrivacyCollectedDataTypeHealth.
+	     Hetzelfde voor de plek bij het weer: die gaat naar Apple Weer (WeatherKit), niet naar Kamelo. -->
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key><string>NSPrivacyCollectedDataTypeSearchHistory</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key><false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key><false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key><array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
+		</dict>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key><string>NSPrivacyCollectedDataTypeDeviceID</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key><false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key><false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key><array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
+		</dict>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key><string>NSPrivacyCollectedDataTypePurchaseHistory</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key><false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key><false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key><array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
+		</dict>
+	</array>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key><string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key><array><string>CA92.1</string></array>
+		</dict>
+		<!-- 1.2 (13 nov): C617.1 voor de eigen map en de iCloud-container van Melo; 3B52.1 voor de datum van bestanden in mappen
+		     die jij zelf kiest (Mijn mappen). -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key><string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key><array><string>C617.1</string><string>3B52.1</string></array>
+		</dict>
+		<!-- 1.2 (13 nov): vrije ruimte (App/GrootModel.swift) alleen om te kijken of het grotere model past voordat Melo het
+		     ophaalt (E174.1). -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key><string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key><array><string>E174.1</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

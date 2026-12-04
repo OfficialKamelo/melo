@@ -1,0 +1,8 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"Vraag ${applicationName}" = "Frag ${applicationName}";
+"Stel ${applicationName} een vraag" = "Stell ${applicationName} eine Frage";
+"Wat staat er vandaag in ${applicationName}" = "Was steht heute an in ${applicationName}";
+"Mijn dag in ${applicationName}" = "Mein Tag in ${applicationName}";
+"Doe mijn ${applicationName}-taken" = "Erledige meine ${applicationName}-Aufgaben";
+"Nieuwe ${applicationName}-taak" = "Neue ${applicationName}-Aufgabe";
+"Geef ${applicationName} een taak" = "Gib ${applicationName} eine Aufgabe";

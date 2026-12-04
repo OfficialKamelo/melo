@@ -1,0 +1,32 @@
+{
+  "uitleg": "Per afbeelding (maak.swift): de vraag, wat in het antwoord moet staan (elke regex moet passen, hoofdletters maken niet uit) en wat er niet in mag. Altijd verboden: zeggen dat Melo de afbeelding niet kan zien.",
+  "altijdVerboden": ["kan (de |deze )?afbeelding(en)? niet (zien|bekijken|lezen)", "can'?n?o?t (see|view|read) (the |this )?image", "kann (das |dieses )?bild nicht (sehen|lesen)", "ik zie geen afbeelding"],
+  "vragen": [
+    { "id": "01-som", "vraag": "Kun je dit oplossen?", "moet": ["x\\s*=\\s*5"] },
+    { "id": "02-kwadratisch", "vraag": "Kun je opgave 12 oplossen?", "moet": ["(?<![0-9])2(?![0-9])", "(?<![0-9])3(?![0-9])"] },
+    { "id": "03-kassabon", "vraag": "Wat was het totaal?", "moet": ["10[,.]92"] },
+    { "id": "04-appgesprek", "vraag": "Wat spreken ze af?", "moet": ["zaterdag", "14[:.]?00|twee uur", "station"] },
+    { "id": "05-menu", "vraag": "Wat kost de pasta?", "moet": ["14"] },
+    { "id": "06-ai-chat", "vraag": "Waar gaat dit gesprek over?", "moet": ["australi|canberra"] },
+    { "id": "07-melo-scherm", "vraag": "kan je zien wat hier staat? vertel me erover", "moet": ["kunstmatige intelligentie|\\bai\\b|zoek|presentatie"], "nietMag": ["dia\\s*1", "\\*\\*dia"] },
+    { "id": "08-grafiek", "vraag": "Welk kwartaal had de hoogste omzet?", "moet": ["q4|vierde|4e kwartaal|kwartaal 4"] },
+    { "id": "09-bord", "vraag": "Wat staat er op het bord?", "moet": ["gesloten", "verbouwing", "november"] },
+    { "id": "10-agenda", "vraag": "Wanneer moet ik naar de tandarts?", "moet": ["dinsdag", "10[:.]30"] },
+    { "id": "11-brief", "vraag": "Hoeveel moet ik betalen en wanneer?", "moet": ["245", "30 november"] },
+    { "id": "12-medicijn", "vraag": "Hoeveel tabletten mag ik per dag?", "moet": ["(?<![0-9])6(?![0-9])|zes"] },
+    { "id": "13-foto-zee", "vraag": "Wat zie je op deze foto?", "moet": ["lucht|zee|zon|water|hemel|blauw|strand|buiten|landschap|kan.{0,40}niet"], "nietMag": ["staat:? \"", "de tekst (in|op) de afbeelding (zegt|luidt)"] },
+    { "id": "14-receipt-en", "vraag": "What's the total?", "moet": ["6\\.25"] },
+    { "id": "15-message-en", "vraag": "When is the meeting?", "moet": ["friday", "9"] },
+    { "id": "16-math-en", "vraag": "Can you solve this?", "moet": ["x\\s*=\\s*7"] },
+    { "id": "17-error-en", "vraag": "What does this error mean?", "moet": ["404|not found|doesn'?t exist|does not exist"] },
+    { "id": "18-rechnung-de", "vraag": "Wie viel kostet alles zusammen?", "moet": ["3,30|3\\.30"] },
+    { "id": "19-nachricht-de", "vraag": "Was schlägt die Person vor?", "moet": ["18", "bahnhof"] },
+    { "id": "20-donker-pakket", "vraag": "Wanneer komt mijn pakket?", "moet": ["morgen", "13[:.]?00|1 uur|één uur"] },
+    { "id": "21-foto-papier", "vraag": "Kun je opgave 5 maken?", "moet": ["(?<![0-9])36(?![0-9])"] },
+    { "id": "22-handschrift", "vraag": "Wat moet ik kopen?", "moet": ["melk", "eieren|ei\\b", "brood", "kaas"] },
+    { "id": "23-wazig", "vraag": "Wat staat hier?", "moet": ["niet (goed |duidelijk )?(te )?(lezen|leesbaar)|onleesbaar|wazig|onduidelijk|vaag|geen tekst"], "nietMag": ["koffiekop"] },
+    { "id": "24-kleine-mail", "vraag": "Wanneer is mijn nieuwe afspraak?", "moet": ["woensdag", "29 oktober", "15[:.]45"] },
+    { "id": "25-rooster", "vraag": "Welk vak heb ik op woensdag het eerste uur?", "moet": ["biologie"] },
+    { "id": "26-weinig-contrast", "vraag": "Wat is het wifi-wachtwoord?", "moet": ["ZonneBloem42"] }
+  ]
+}

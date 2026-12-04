@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Privacymanifest van Melo voor Mac (22 okt 2026, zoals op de iPhone). Geen tracking. Wel een "required reason"-API:
+     UserDefaults (eigen instellingen: uiterlijk, zijbalk). Gebruik je in de app ook de datum van een bestand, zet dan
+     FileTimestamp (C617.1) erbij.
+     1.1: zoeken op het web (Zoeken.swift, het enige bestand met netwerkcode, network.client). Alleen als je zoeken aanzet en
+     de zoekterm goedkeurt, gaat die rechtstreeks naar wikipedia.org (Search History). Niet aan jou gekoppeld. -->
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key><false/>
+	<key>NSPrivacyTrackingDomains</key><array/>
+	<key>NSPrivacyCollectedDataTypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyCollectedDataType</key><string>NSPrivacyCollectedDataTypeSearchHistory</string>
+			<key>NSPrivacyCollectedDataTypeLinked</key><false/>
+			<key>NSPrivacyCollectedDataTypeTracking</key><false/>
+			<key>NSPrivacyCollectedDataTypePurposes</key><array><string>NSPrivacyCollectedDataTypePurposeAppFunctionality</string></array>
+		</dict>
+	</array>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key><string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key><array><string>CA92.1</string></array>
+		</dict>
+		<!-- 15 nov (regels-mac): datum en grootte van bestanden in Melo's eigen mappen (facturen, bestanden, modellen die
+		     binnenkomen: C617.1) en van bestanden in mappen die je zelf koos (Mijn mappen: 3B52.1). Nooit weg van de Mac. -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key><string>NSPrivacyAccessedAPICategoryFileTimestamp</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key><array><string>C617.1</string><string>3B52.1</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

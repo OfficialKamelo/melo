@@ -1,0 +1,365 @@
+name: MeloProef
+options:
+  bundleIdPrefix: eu.kamelo
+  deploymentTarget: { iOS: "26.0" }
+# Gemma 4 E4B via MLX op toestellen met 8 GB of meer (App/GrootModel.swift, App/KleinModel.swift). E2B is eruit sinds 1 nov
+# ("werkt te slecht"). Alleen in de app. Dezelfde versies als melo-mac (project-direct.yml) en de proef van 17 okt.
+packages:
+  # Revisie 38d14938 = 3.32.3 + 18 commits t/m #654: EmbeddingGemma in twee richtingen (11 nov, Mijn mappen; zoals melo-mac).
+  MLXSwiftLM: { url: https://github.com/ml-explore/mlx-swift-lm, revision: 38d14938da9cd58fc1e693229ba8a03813f3e147 }
+  SwiftHuggingFace: { url: https://github.com/huggingface/swift-huggingface, from: 0.9.0 }
+  SwiftTransformers: { url: https://github.com/huggingface/swift-transformers, from: 1.3.0 }
+  # Het eigen beeldmodel (6 nov, App/EigenBeeld.swift): SDXL op Core ML.
+  StableDiffusion: { url: https://github.com/apple/ml-stable-diffusion, exactVersion: 1.1.1 }
+  # Spraak naar tekst met Voz (9 nov, Gedeeld/VozOor.swift): Parakeet 0.6B van Desert Ant, op de Neural Engine.
+  DesertAnt: { url: https://github.com/Desert-Ant-Labs/desert-ant-core, exactVersion: 4.3.0 }
+  # De natuurlijke stem (10 nov, Gedeeld/Supertonic.swift): Supertonic 3 op ONNX Runtime (MIT). 1.20.0 is de versie waarmee
+  # Supertone de Swift-voorbeelden draaide.
+  OnnxRuntime: { path: Pakketten/onnxruntime-swift-package-manager }   # de repo van Microsoft bestaat niet meer (18 nov): kopie van 1.20.0, zie HERKOMST.md
+  # Melo Kluis (29 nov, gelijk aan de Mac): tinfoil-swift exact vastgezet. Onder 1.0 kan elke minor de API breken.
+  Tinfoil: { url: https://github.com/tinfoilsh/tinfoil-swift.git, exactVersion: 0.9.0-rc.7 }
+settings:
+  # Versie voor de App Store (17 okt): app en toetsenbord altijd hetzelfde nummer.
+  base: { SWIFT_VERSION: "6.0", CODE_SIGN_STYLE: Manual, CODE_SIGN_IDENTITY: "-", DEVELOPMENT_TEAM: "", MARKETING_VERSION: "1.2", CURRENT_PROJECT_VERSION: "1" }
+  # Debug vanuit Xcode (21 okt): automatisch ondertekenen met het team van Kamelo, zodat ▶ werkt op de iPhone én op
+  # "Mijn Mac (Designed for iPhone)". De scripts (iphone.sh, testflight.sh) geven hun eigen ondertekening mee.
+  configs: { Debug: { CODE_SIGN_STYLE: Automatic, DEVELOPMENT_TEAM: XXXXXXXXXX, CODE_SIGN_IDENTITY: "Apple Development" } }
+targets:
+  MeloProef:
+    type: application
+    platform: iOS
+    sources:
+      - App
+      - Gedeeld
+      # Vertaaltabellen voor L() in de talen naast nl, en, de (27 okt, Gedeeld/Talen.swift; maken: python3 vertalen/maak.py ios .).
+      - Talen
+      # "Nieuwe vraag aan Melo" (top 5, 22 okt): de intent zit in de app én in de widget (de bediening VraagControl start hem).
+      - Widget/NieuweVraag.swift
+      # De Live Activity van het spraakgesprek (8 nov, af-schermuit): de stopknop (StopGesprekIntent) draait in de app.
+      - Widget/GesprekActiviteit.swift
+      # Vraag Melo in het Dynamic Island (3 dec): de intent zelf (ook de bediening start hem), het verloop en de Live Activity.
+      # Het beeld (VraagLiveActivity.swift) en de lege perform voor de widget (VraagMeloWidget.swift) zitten alleen in de widget.
+      - Widget/VraagMeloIntent.swift
+      - Widget/VraagEiland.swift
+      - Widget/VraagActiviteit.swift
+      # Dezelfde woordenlijsten als het toetsenbord: de zoekkaart (App/Zoeken.swift, Melo 1.1) zegt het als een zoekterm gevoelig is.
+      - { path: ../../src/topic-words.js, buildPhase: resources }
+      - { path: ../../src/topics.js, buildPhase: resources }
+      # Formules in antwoorden (22 okt): dezelfde opmaak als de extensie, App/Formules.swift.
+      - { path: ../../chat/rich.js, buildPhase: resources }
+      # Nagekeken kennis per onderwerp (22 okt, Gedeeld/Kennis.swift): dezelfde kaartjes als de extensie.
+      - { path: ../../chat/kennis.js, buildPhase: resources }
+    # Icoon (27 okt: "add the kamelo logo on this as liquid glass"): App/Melo.icon (Icon Composer), de kameleon als glaslaag op effen merkblauw #1A8CFF; AppIcon (PNG) is de oude.
+    # iPhone én iPad (29 okt, branch ipad; "er wordt niet optimaal gebruikt gemaakt van de ruimte"). Was alleen iPhone
+    # (17 okt). Let op: eenmaal uitgebracht met iPad kan iPad er niet meer af. Per target, ook bij de extensies.
+    # 1.1 (21 okt): zoeken op het web zit erin (App/Zoeken.swift, alleen in de app, niet in het toetsenbord).
+    # Gmail (8 nov, Gedeeld/Mailbronnen.swift): de iOS-client-ID van het Google Cloud-project van Kamelo. Leeg = "Gmail komt
+    # eraan". Een iOS-client-ID is geen geheim (geen client secret). Invullen: docs/melo-ios/MAIL-GMAIL-ICLOUD.md (kamelo-prive),
+    # of bij het bouwen: xcodebuild … MELO_GOOGLE_CLIENT_ID=<id>.apps.googleusercontent.com
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo, ASSETCATALOG_COMPILER_APPICON_NAME: Melo, TARGETED_DEVICE_FAMILY: "1,2", SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) MELO_ZOEKEN MELO_GEZONDHEID MELO_ACHTERGROND_GPU", ENABLE_USER_SCRIPT_SANDBOXING: NO, MELO_GOOGLE_CLIENT_ID: "363408671689-tqciah377n23m4o19r4bg4sphbbrjj05.apps.googleusercontent.com", MELO_TICKETMASTER_KEY: "", MELO_TMDB_KEY: "" } }
+    # Gezondheid (22 okt, App/Gezondheid.swift) was eruit voor de App Store (10 nov, App Review 2.5.1: HealthKit zonder
+    # hoofdfunctie). Terug op branch weer-gezondheid (12 nov: "voeg health en weer toe waar ik ben"): nu een hoofdfunctie,
+    # een eigen kaart op het startscherm (App/StartWidgets.swift) met slaap en stappen. MELO_GEZONDHEID, de entitlements
+    # com.apple.developer.healthkit (true) en com.apple.developer.healthkit.access ([]) en de twee NSHealth-teksten staan aan.
+    entitlements:
+      path: App/Melo.entitlements
+      properties:
+        # Melo op WhatsApp zit niet in 1.2 (13 nov: "oke ga door" op het plan zonder WhatsApp; WhatsApp hoort bij Pro,
+        # en Pro staat nog niet in de winkel). Daarom op deze branch geen pushmeldingen (aps-environment), geen gedeelde
+        # sleutelhanger en geen WhatsAppNSE: anders een recht zonder zichtbare functie (App Review 2.5.1). Bouwen zonder WHATSAPP=1.
+        # Het kleine model (KleinModel.swift) neemt ~3 GB. Met increased-memory-limit krijgt de app meer ruimte (proef 17 okt),
+        # maar het profiel van eu.kamelo.melo heeft dat recht nog niet en Xcode heeft geen account om het aan te zetten (28 okt).
+        com.apple.developer.kernel.increased-memory-limit: true
+        # Weer (3 nov, Gedeeld/Koppelingen.swift): WeatherKit van Apple. Woning (3 nov, App/Woning.swift): de lampen, pas na Ja.
+        com.apple.developer.weatherkit: true
+        com.apple.developer.homekit: true
+        # Gezondheid (weer-gezondheid, 12 nov): alleen lezen.
+        com.apple.developer.healthkit: true
+        com.apple.developer.healthkit.access: []
+        # Time Sensitive (12 nov, Gedeeld/Dringend.swift): nu vertrekken, trein/vlucht verandert, rekening binnen 3 dagen.
+        com.apple.developer.usernotifications.time-sensitive: true
+        # Links naar kamelo.eu/open openen Melo (12 nov, Gedeeld/Webkoppeling.swift). Het bestand apple-app-site-association
+        # staat in kamelo-website (.well-known/). Alleen kamelo.eu: www stuurt door, en Apple volgt geen doorverwijzing.
+        com.apple.developer.associated-domains: [applinks:kamelo.eu]
+        # iCloud-sync (12 nov, App/ICloudSync.swift): geheugen en Melo-map, alleen als je het aanzet (standaard uit).
+        com.apple.developer.icloud-container-identifiers: [iCloud.eu.kamelo.melo]
+        com.apple.developer.ubiquity-container-identifiers: [iCloud.eu.kamelo.melo]
+        com.apple.developer.icloud-services: [CloudDocuments]
+        # Achtergrond-GPU voor Doorwerken (12 nov, App/Doorwerken.swift): Background GPU Access staat aan op eu.kamelo.melo.
+        # Hoort bij MELO_ACHTERGROND_GPU in SWIFT_ACTIVE_COMPILATION_CONDITIONS hierboven (anders vraagt Melo de GPU niet).
+        com.apple.developer.background-tasks.continued-processing.gpu: true
+        # App Attest altijd productie (15 nov): xcodegen haalde de sleutel anders uit Melo.entitlements.
+        com.apple.developer.devicecheck.appattest-environment: production
+        # Inloggen met Apple (29 nov: "gwn een echte versie"): alleen om te weten wie je bent, nooit de kluissleutel.
+        com.apple.developer.applesignin: [Default]
+    # onnxruntime (de natuurlijke stem, Supertonic) komt als framework zonder MinimumOSVersion in zijn Info.plist; App Store
+    # Connect weigert de upload dan (build 46, 12 nov). Na het insluiten zetten we die erin en ondertekenen het framework
+    # opnieuw (de app zelf wordt daarna nog ondertekend).
+    postBuildScripts:
+      - name: onnxruntime MinimumOSVersion
+        basedOnDependencyAnalysis: false
+        script: |
+          P="$TARGET_BUILD_DIR/$FRAMEWORKS_FOLDER_PATH/onnxruntime.framework"
+          [ -d "$P" ] || exit 0
+          /usr/libexec/PlistBuddy -c "Set :MinimumOSVersion $IPHONEOS_DEPLOYMENT_TARGET" "$P/Info.plist" 2>/dev/null \
+            || /usr/libexec/PlistBuddy -c "Add :MinimumOSVersion string $IPHONEOS_DEPLOYMENT_TARGET" "$P/Info.plist"
+          if [ "$CODE_SIGNING_ALLOWED" != "NO" ] && [ -n "$EXPANDED_CODE_SIGN_IDENTITY" ]; then
+            codesign --force --sign "$EXPANDED_CODE_SIGN_IDENTITY" --preserve-metadata=identifier,flags --timestamp=none "$P"
+          fi
+    dependencies:
+      - { target: Toetsenbord, embed: true }
+      # 1.1 (21 okt): "Deel met Melo" en de widget "Vraag Melo" (beginscherm en toegangsscherm).
+      - { target: Delen, embed: true }
+      - { target: MeloWidget, embed: true }
+      # WhatsAppNSE: niet in 1.2 (zie de entitlements hierboven).
+      # Melo op de Apple Watch (28 okt, Pro, Watch/): niet in 1.2 (13 nov, de maker koos "1"): de Watch-app werkt alleen met Pro,
+      # Pro staat nog niet in de winkel, en App Store Connect eist dan Watch-screenshots. Komt terug met Pro.
+      - { package: MLXSwiftLM, product: MLXLLM }
+      - { package: Tinfoil, product: Tinfoil }   # Melo Kluis via Tinfoil (29 nov, App/KluisLijnTinfoil.swift)
+      # Afgedwongen JSON voor de takenmotor (17 nov, App/TaakWereld.swift schemaModel): XGrammar, wordt in de app meegebouwd.
+      - { package: MLXSwiftLM, product: MLXGuidedGeneration }
+      - { package: MLXSwiftLM, product: MLXLMCommon }
+      - { package: MLXSwiftLM, product: MLXHuggingFace }
+      - { package: MLXSwiftLM, product: MLXEmbedders }   # EmbeddingGemma, App/Specialisten.swift (10 nov)
+      - { package: SwiftHuggingFace, product: HuggingFace }
+      - { package: SwiftTransformers, product: Tokenizers }
+      - { package: StableDiffusion, product: StableDiffusion }
+      - { package: DesertAnt, product: Voz }
+      - { package: DesertAnt, product: DesertAnt }
+      - { package: OnnxRuntime, product: onnxruntime }
+    info:
+      path: App/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        MeloGoogleClientID: $(MELO_GOOGLE_CLIENT_ID)
+        # Ticketmaster Discovery API (17 nov, Gedeeld/Ticketmaster.swift): sleutel uit kamelo.env (TICKETMASTER_KEY) via iphone.sh. Leeg = uit.
+        MeloTicketmasterKey: $(MELO_TICKETMASTER_KEY)
+        # TMDB (17 nov, Gedeeld/OpenData.swift Kijken): sleutel uit kamelo.env (TMDB_KEY) via iphone.sh. Leeg = uit.
+        MeloTMDBKey: $(MELO_TMDB_KEY)
+        # Bankafschrift openen met Melo (5 nov, GeldScherm.swift): csv, tab en CAMT.053 (xml) uit de bank-app of Bestanden.
+        CFBundleDocumentTypes:
+          - { CFBundleTypeName: Bankafschrift, CFBundleTypeRole: Viewer, LSHandlerRank: Alternate, LSItemContentTypes: [public.comma-separated-values-text, public.tab-separated-values-text, public.xml] }
+        # De Melo-map (11 nov, App/MeloMap.swift): de map Documenten van de app staat in Bestanden onder "Op mijn iPhone › Melo".
+        # Bestanden openen ter plekke (GeldScherm opent ze al met startAccessingSecurityScopedResource).
+        UIFileSharingEnabled: true
+        LSSupportsOpeningDocumentsInPlace: true
+        # Versie en bouwnummer uit de build settings (21 okt): xcodegen zet anders vast "1.0" en "1" in de Info.plist, en dan
+        # weigert App Store Connect elke build na de eerste ("bundle version must be higher than 1"), ook met testflight.sh 2.
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # Opstarten (29 okt: "als ik de app open voelt het als een glitch"): de kameleon in het midden, daarna
+        # Laadscherm.swift met dezelfde kameleon tot de chat klaar is.
+        UILaunchScreen: { UIImageName: KameloLogo, UIColorName: Laadachtergrond }
+        # Zonder deze sleutel weigert App Store Connect de upload.
+        # iPhone Duo (9 nov): de iPhone mag ook liggend, maar MeloAppDelegate.richtingen (App/App.swift) houdt een gewone
+        # iPhone en de buitenkant van de Duo staand; alleen de binnenkant (korte kant >= 600 pt) draait mee.
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        # iPad (29 okt): alle vier de standen, anders geen Split View of Stage Manager.
+        UISupportedInterfaceOrientations~ipad: [UIInterfaceOrientationPortrait, UIInterfaceOrientationPortraitUpsideDown, UIInterfaceOrientationLandscapeLeft, UIInterfaceOrientationLandscapeRight]
+        NSFaceIDUsageDescription: Zo kan alleen jij zien en wissen wat Melo over je weet.
+        # Plannen (1.1, App/Plannen.swift): alleen op de iPhone, en pas na jouw tik op "Zet erin".
+        NSCalendarsWriteOnlyAccessUsageDescription: Zo kan Melo afspraken in je agenda zetten die jij goedkeurt.
+        NSCalendarsFullAccessUsageDescription: Zo kan Melo je afspraken lezen en plannen. Alles blijft op deze iPhone.
+        NSRemindersFullAccessUsageDescription: Zo kan Melo herinneringen zetten die jij goedkeurt. Ze blijven op je iPhone.
+        # Wekker (31 okt, App/Wekker.swift): AlarmKit, alleen als jij erom vraagt.
+        NSAlarmKitUsageDescription: Zo kan Melo een wekker zetten als jij daarom vraagt.
+        # Koppelingen (27 okt, Gedeeld/Koppelingen.swift en Gedeeld/Spraak.swift): pas als jij ernaar vraagt, alles blijft op je iPhone.
+        NSContactsUsageDescription: Zo kan Melo zeggen wanneer iemand jarig is, of zijn nummer of adres opzoeken als jij daarom vraagt. Je contacten blijven op je iPhone.
+        NSPhotoLibraryAddUsageDescription: Zo kan Melo een plaatje dat het voor je maakte in Foto's zetten, alleen als jij op Bewaar in Foto's tikt.
+        NSPhotoLibraryUsageDescription: Zo kan Melo een foto voor je terugvinden, zoals die van een bon. Melo bekijkt je foto's op je iPhone en stuurt ze nergens heen.
+        # Gezondheid (weer-gezondheid, 12 nov, App/Gezondheid.swift): alleen lezen. NSHealthUpdateUsageDescription moet er toch
+        # in: zonder weigert App Store Connect de upload (ITMS-90683, bouw 47, 13 nov), ook als de app nooit schrijft. De tekst
+        # zegt eerlijk dat Melo alleen leest; de winkelbouw vraagt nooit om te schrijven.
+        NSHealthShareUsageDescription: Zo kan Melo je vertellen hoe je sliep, hoeveel je liep en hoe vaak je sportte. Melo leest alleen en het blijft op je iPhone.
+        NSHealthUpdateUsageDescription: Melo vraagt nooit om iets in Gezondheid te zetten. Het leest alleen je slaap, stappen en sporten, en dat blijft op je iPhone.
+        NSLocationWhenInUseUsageDescription: Zo kan Melo uitrekenen hoe lang je onderweg bent, of het weer zeggen waar je bent. Alleen Apple krijgt de plek, Kamelo niet.
+        # Woning (3 nov, App/Woning.swift): pas als jij erom vraagt, en de lampen gaan pas om na jouw Ja.
+        NSHomeKitUsageDescription: Zo kan Melo je lampen aan- of uitzetten als jij daarom vraagt, pas nadat je op Ja tikt.
+        NSAppleMusicUsageDescription: Zo kan Melo muziek uit je bibliotheek afspelen als jij daarom vraagt.
+        NSMicrophoneUsageDescription: Zo kun je tegen Melo praten. Wat je zegt, wordt op je iPhone omgezet en gaat nergens heen.
+        # Een foto bij je vraag (22 okt, App/Bijlage.swift). Kiezen uit Foto's vraagt geen toestemming (de kiezer van iOS).
+        NSCameraUsageDescription: Zo kun je een foto maken en Melo erover vragen. De foto blijft op je iPhone.
+        # Mac koppelen (17 nov, Gedeeld/MacLijnNet.swift): de iPhone zoekt je Mac met Bonjour op je eigen wifi.
+        NSLocalNetworkUsageDescription: Zo vindt Melo je Mac op je eigen wifi, en praat hij met je eigen AI-server als je die koppelt.
+        # Je eigen AI-server (2 dec, review): EigenServer.adres staat http alleen toe naar dit toestel en je eigen netwerk. Zonder
+        # deze sleutel blokkeert iOS dat (App Transport Security). Het internet blijft alleen https.
+        NSAppTransportSecurity: { NSAllowsLocalNetworking: true }
+        NSBonjourServices: [_melo-koppel._tcp]
+        # Melo spreekt elke taal die het model van Apple doet (27 okt; eerst Engels, Nederlands en Duits, 21 okt). Met deze lijst
+        # en App/<taal>.lproj zet iOS ook zijn eigen knoppen (Annuleer, Kopieer, datums) in die taal, kun je in Instellingen ›
+        # Melo › Taal een eigen taal voor Melo kiezen, en toont de App Store de talen. De teksten zelf: L() in Gedeeld/Talen.swift.
+        CFBundleLocalizations: [en, nl, de, fr, es, it, pt, da, sv, nb, tr, ja, ko, zh-Hans, vi]
+        # Geen eigen versleuteling (alleen die van iOS): geen exportvraag bij elke upload naar App Store Connect.
+        ITSAppUsesNonExemptEncryption: false
+        # (Het eigen adres melo-proef:// is weg: het toetsenbord opent geen apps meer, App Review 4.4.1.)
+        # melo://vraag (1.1): de widget opent de chat met het veld open. Alleen de widget gebruikt het.
+        CFBundleURLTypes: [{ CFBundleURLName: eu.kamelo.melo, CFBundleURLSchemes: [melo, com.googleusercontent.apps.363408671689-tqciah377n23m4o19r4bg4sphbbrjj05] }]
+        # Melo-taken (22 okt, gratis sinds 22 okt laat, App/TakenLijst.swift): iOS wekt de app na het moment van een taak.
+        # Alleen deze ene taak.
+        # Mijn mappen (11 nov): 's nachts aan de lader bijwerken (BGProcessingTask, App/MijnMappenIPhone.swift).
+        # Doorwerken (12 nov, App/Doorwerken.swift): een lange klus die jij startte loopt door als je van app wisselt
+        # (BGContinuedProcessingTask, één identifier per klus onder dit voorvoegsel).
+        BGTaskSchedulerPermittedIdentifiers: [eu.kamelo.melo.taken, eu.kamelo.melo.mijnmappen, "eu.kamelo.melo.doorwerken.*"]
+        # audio (8 nov, af-schermuit, docs/melo-ios/SPRAAK-SCHERM-UIT.md): alleen voor het spraakgesprek dat je zelf start met
+        # de golf. Melo luistert en antwoordt hardop door met het scherm op slot. Geen stil geluid om wakker te blijven.
+        UIBackgroundModes: [fetch, audio, processing]
+        # De Live Activity van het spraakgesprek: toegangsscherm en Dynamic Island, met een stopknop.
+        NSSupportsLiveActivities: true
+  Toetsenbord:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Toetsenbord
+      - Talen
+      # Documenten lezen (PDFKit, top 5) alleen in de app en het deelvenster: het toetsenbord en de widget blijven klein.
+      - { path: Gedeeld, excludes: [ConnectorRegio.swift, MacKoppeling.swift, MacLijnNet.swift, Taakmotor.swift, Documenten.swift, Budget.swift, Geld.swift, Betalen.swift, Betaaldag.swift, Abonnement.swift, MailVondsten.swift, Boekingen.swift, Prijswijziging.swift, TermijnVondsten.swift, Schoolmail.swift, TeDoen.swift, WachtOpAntwoord.swift, TijdVoorstel.swift, Klantnummer.swift, VastOnderhoud.swift, MailBrief.swift, Eml.swift, WhatsAppExport.swift, Antwoord.swift, Koppelingen.swift, Connectors.swift, Mailbronnen.swift, MailZoeken.swift, NepIMAP.swift, Spraak.swift, Artefacten.swift, Oordeel.swift, Opname.swift, Stem.swift, Spreekbeurt.swift, Voorlezen.swift, Rit.swift, Stembron.swift, Supertonic.swift, Spreektekst.swift, Dringend.swift, Webkoppeling.swift, ICloudRegels.swift, ICloudOpslag.swift, MailPeriode.swift, MailActies.swift, AgendaActies.swift, BestandActies.swift, GitHubActies.swift, MotorVoorrang.swift, ChatRoute.swift, Google.swift, KoppelKaart.swift, Intentie.swift, IntentieWoorden.swift, Uitvoering.swift, RouteModelApple.swift, Tafel.swift, Taakvoorstel.swift, Taakjournaal.swift, Mandje.swift, TaakmodelApple.swift, Reserveersite.swift, Zenchef.swift, Ticketmaster.swift, OpenData.swift, OpenDataHaal.swift, MuseOpslag.swift, Geschiedenis.swift, GesprekZoeken.swift, Ideeen.swift, Feed.swift, NaAankoopRegels.swift, Doelen.swift, Media.swift, InboxTelt.swift, Kennismaken.swift, Agent.swift, Gegevensexport.swift, Melden.swift, TweeStapTip.swift, Uitnodigen.swift, Opzeggen.swift, Webregels.swift, Productbron.swift, Kaartbetalen.swift, Patronen.swift, Automatiseren.swift, Ochtendnieuws.swift, AllesZoeken.swift, Samenhang.swift, Voorkeuren.swift, KlaarKaart.swift] }
+      # Dezelfde woordenlijsten als de extensie, rechtstreeks uit src/ (zonder AI van Apple merkt Melo hiermee persoonlijke vragen op).
+      - { path: ../../src/topic-words.js, buildPhase: resources }
+      - { path: ../../src/topics.js, buildPhase: resources }
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.toetsenbord, TARGETED_DEVICE_FAMILY: "1,2" } }
+    info:
+      path: Toetsenbord/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        # Versie en bouwnummer uit de build settings (21 okt): xcodegen zet anders vast "1.0" en "1" in de Info.plist, en dan
+        # weigert App Store Connect elke build na de eerste ("bundle version must be higher than 1"), ook met testflight.sh 2.
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        # Geen Volledige toegang (17 okt): het toetsenbord opent geen apps (App Review 4.4.1) en heeft geen netwerk nodig.
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.keyboard-service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).KeyboardViewController
+          NSExtensionAttributes: { IsASCIICapable: false, PrefersRightToLeft: false, PrimaryLanguage: mul, RequestsOpenAccess: false }
+# Eén schema voor de app (21 okt). Testen vanuit Xcode, ook op de Mac ("Mijn Mac (Designed for iPhone)"): Melo Pro kopen
+# met de proef-winkel Melo.storekit (niets echt betaald, alleen vanuit Xcode), en -zoekProef geeft vaste zoekresultaten
+# (App Attest en de relay werken niet op de Mac). Op de iPhone echt zoeken: -zoekProef uitvinken in Edit Scheme.
+  # "Deel met Melo" (1.1): selecteer tekst in een andere app → Deel → Melo antwoordt privé in het deelvenster.
+  Delen:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Delen
+      - Talen
+      # Opname.swift sinds 29 okt: een gedeelde opname eerst uitschrijven (DeelViewController.gedeeldeOpname).
+      - { path: Gedeeld, excludes: [ConnectorRegio.swift, MacKoppeling.swift, MacLijnNet.swift, Taakmotor.swift, Koppelingen.swift, Connectors.swift, Mailbronnen.swift, MailZoeken.swift, NepIMAP.swift, Spraak.swift, Artefacten.swift, Oordeel.swift, Stem.swift, Spreekbeurt.swift, Voorlezen.swift, Rit.swift, Stembron.swift, Supertonic.swift, Spreektekst.swift, Dringend.swift, Webkoppeling.swift, ICloudRegels.swift, ICloudOpslag.swift, MailPeriode.swift, MailActies.swift, AgendaActies.swift, BestandActies.swift, GitHubActies.swift, MotorVoorrang.swift, ChatRoute.swift, Google.swift, KoppelKaart.swift, Intentie.swift, IntentieWoorden.swift, Uitvoering.swift, RouteModelApple.swift, Tafel.swift, Taakvoorstel.swift, Taakjournaal.swift, Mandje.swift, TaakmodelApple.swift, Reserveersite.swift, Zenchef.swift, Ticketmaster.swift, OpenData.swift, OpenDataHaal.swift, MuseOpslag.swift, Geschiedenis.swift, GesprekZoeken.swift, Ideeen.swift, Feed.swift, NaAankoopRegels.swift, Doelen.swift, Media.swift, InboxTelt.swift, Kennismaken.swift, Agent.swift, Gegevensexport.swift, Melden.swift, TweeStapTip.swift, Uitnodigen.swift, Opzeggen.swift, Webregels.swift, Productbron.swift, Kaartbetalen.swift, Patronen.swift, Automatiseren.swift, Ochtendnieuws.swift, AllesZoeken.swift, Samenhang.swift, Voorkeuren.swift, KlaarKaart.swift] }
+      - { path: ../../chat/kennis.js, buildPhase: resources }
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.delen, TARGETED_DEVICE_FAMILY: "1,2" } }
+    info:
+      path: Delen/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.share-services
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).DeelViewController
+          NSExtensionAttributes:
+            # 22 okt: ook één afbeelding of screenshot (Gedeeld/Beeld.swift leest hem op de iPhone), en één bestand: een
+            # bankafschrift (.csv, Gedeeld/Budget.swift).
+            NSExtensionActivationRule: { NSExtensionActivationSupportsText: true, NSExtensionActivationSupportsWebURLWithMaxCount: 1, NSExtensionActivationSupportsImageWithMaxCount: 1, NSExtensionActivationSupportsFileWithMaxCount: 1 }
+  # Melo op WhatsApp op de iPhone (23 okt, stap 3): de push van wa.kamelo.eu komt hier binnen, ook als de app dicht is.
+  WhatsAppNSE:
+    type: app-extension
+    platform: iOS
+    sources: [WhatsAppNSE, App/WhatsAppKluis.swift]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.whatsapp, TARGETED_DEVICE_FAMILY: "1,2" } }
+    entitlements:
+      path: WhatsAppNSE/WhatsAppNSE.entitlements
+      properties:
+        keychain-access-groups: [$(AppIdentifierPrefix)eu.kamelo.melo.whatsapp]
+    info:
+      path: WhatsAppNSE/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.usernotifications.service
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).NotificationService
+  # Widget "Vraag Melo" (1.1): beginscherm en toegangsscherm; één tik opent de chat (melo://vraag).
+  MeloWidget:
+    type: app-extension
+    platform: iOS
+    sources:
+      - Widget
+      - Talen
+      # Documenten lezen (PDFKit, top 5) alleen in de app en het deelvenster: het toetsenbord en de widget blijven klein.
+      - { path: Gedeeld, excludes: [ConnectorRegio.swift, MacKoppeling.swift, MacLijnNet.swift, Taakmotor.swift, Documenten.swift, Budget.swift, Geld.swift, Betalen.swift, Betaaldag.swift, Abonnement.swift, MailVondsten.swift, Boekingen.swift, Prijswijziging.swift, TermijnVondsten.swift, Schoolmail.swift, TeDoen.swift, WachtOpAntwoord.swift, TijdVoorstel.swift, Klantnummer.swift, VastOnderhoud.swift, MailBrief.swift, Eml.swift, WhatsAppExport.swift, Antwoord.swift, Koppelingen.swift, Connectors.swift, Mailbronnen.swift, MailZoeken.swift, NepIMAP.swift, Spraak.swift, Artefacten.swift, Oordeel.swift, Opname.swift, Stem.swift, Spreekbeurt.swift, Voorlezen.swift, Rit.swift, Stembron.swift, Supertonic.swift, Spreektekst.swift, Dringend.swift, Webkoppeling.swift, ICloudRegels.swift, ICloudOpslag.swift, MailPeriode.swift, MailActies.swift, AgendaActies.swift, BestandActies.swift, GitHubActies.swift, MotorVoorrang.swift, ChatRoute.swift, Google.swift, KoppelKaart.swift, Intentie.swift, IntentieWoorden.swift, Uitvoering.swift, RouteModelApple.swift, Tafel.swift, Taakvoorstel.swift, Taakjournaal.swift, Mandje.swift, TaakmodelApple.swift, Reserveersite.swift, Zenchef.swift, Ticketmaster.swift, OpenData.swift, OpenDataHaal.swift, MuseOpslag.swift, Geschiedenis.swift, GesprekZoeken.swift, Ideeen.swift, Feed.swift, NaAankoopRegels.swift, Doelen.swift, Media.swift, InboxTelt.swift, Kennismaken.swift, Agent.swift, Gegevensexport.swift, Melden.swift, TweeStapTip.swift, Uitnodigen.swift, Opzeggen.swift, Webregels.swift, Productbron.swift, Kaartbetalen.swift, Patronen.swift, Automatiseren.swift, Ochtendnieuws.swift, AllesZoeken.swift, Samenhang.swift, Voorkeuren.swift, KlaarKaart.swift] }
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.widget, TARGETED_DEVICE_FAMILY: "1,2" } }
+    info:
+      path: Widget/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension: { NSExtensionPointIdentifier: com.apple.widgetkit-extension }
+  # Toets op de echte iPhone (5 nov: "test alles aan melo … in het echt op mijn telefoon"): XCUITest die tikt en
+  # typt in de geïnstalleerde app. Alleen gereedschap, gaat niet mee in de app. Draaien: toets-iphone.sh.
+  MeloToets:
+    type: bundle.ui-testing
+    platform: iOS
+    sources: [Toets]
+    dependencies: [{ target: MeloProef }]
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.toets, TEST_TARGET_NAME: MeloProef, SWIFT_VERSION: "5.0", CODE_SIGN_STYLE: Automatic, DEVELOPMENT_TEAM: XXXXXXXXXX, CODE_SIGN_IDENTITY: "Apple Development", GENERATE_INFOPLIST_FILE: YES } }
+  # Melo op de Apple Watch (28 okt 2026: "apple watch wordt een pro feature"): kaarten met Zet erin / Niet doen, dicteren
+  # → kaart, en een complicatie. Alleen met Pro (App/WatchBrug.swift); zonder Pro één scherm. Praat via WatchConnectivity.
+  MeloWatch:
+    type: application
+    platform: watchOS
+    deploymentTarget: "26.0"
+    sources:
+      - Watch
+      - Gedeeld/WatchBericht.swift
+      - Gedeeld/Talen.swift
+      - Talen
+      - App/Melo.icon
+    # Icoon (12 nov): zonder icoon weigert App Store Connect de upload ("Missing Icons" en CFBundleIconName voor
+    # eu.kamelo.melo.watchkitapp, build 46). Hetzelfde Melo.icon (Icon Composer) als de iPhone-app.
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.watchkitapp, ASSETCATALOG_COMPILER_APPICON_NAME: Melo, SKIP_INSTALL: YES } }
+    entitlements:
+      path: Watch/MeloWatch.entitlements
+      properties:
+        com.apple.security.application-groups: [group.eu.kamelo.melo.watch]
+    info:
+      path: Watch/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        WKApplication: true
+        WKCompanionAppBundleIdentifier: eu.kamelo.melo
+    dependencies:
+      - { target: MeloWatchWidget, embed: true }
+  MeloWatchWidget:
+    type: app-extension
+    platform: watchOS
+    deploymentTarget: "26.0"
+    sources:
+      - WatchWidget
+      - Gedeeld/WatchBericht.swift
+      - Gedeeld/Talen.swift
+      - Talen
+    settings: { base: { PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.watchkitapp.complicatie, SKIP_INSTALL: YES } }
+    entitlements:
+      path: WatchWidget/MeloComplicatie.entitlements
+      properties:
+        com.apple.security.application-groups: [group.eu.kamelo.melo.watch]
+    info:
+      path: WatchWidget/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSExtension: { NSExtensionPointIdentifier: com.apple.widgetkit-extension }
+schemes:
+  MeloProef:
+    build: { targets: { MeloProef: all, Toetsenbord: all, Delen: all, MeloWidget: all } }
+    run:
+      config: Debug
+      storeKitConfiguration: Melo.storekit
+      commandLineArguments: { "-zoekProef": true }
+    archive: { config: Release }
+
+  MeloToets:
+    build: { targets: { MeloProef: all, Toetsenbord: all, Delen: all, MeloWidget: all, MeloToets: [test] } }
+    test: { config: Release, targets: [MeloToets] }

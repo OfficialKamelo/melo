@@ -1,0 +1,21 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "向 Melo 提新问题";
+"Opens Melo with an empty question." = "以空白问题打开 Melo。";
+"Ask Melo" = "询问 Melo";
+"Ask Melo something. Melo answers right here, on the device." = "向 Melo 问点事。Melo 就在这里，在设备上回答。";
+"Question" = "问题";
+"What do you want to ask Melo?" = "你想问 Melo 什么？";
+"Ask Melo ${vraag}" = "询问 Melo ${vraag}";
+"What's on today" = "今天有什么";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo 会告诉你今天日历里有什么，以及你什么时候有空。你的日历会保留在设备上。";
+"New question" = "新问题";
+"Do my Melo tasks" = "执行我的 Melo 任务";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo 会在设备上执行现在到期的任务。把它放进自动化，就能让任务准时运行。";
+"Do a Melo task" = "执行一个 Melo 任务";
+"Melo does this task now, on the device." = "Melo 现在就在设备上执行这个任务。";
+"Task" = "任务";
+"New Melo task" = "新建 Melo 任务";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "给 Melo 一个任务，比如每天早上 7:30：今天有什么？";
+"Melo task" = "Melo 任务";
+"Do my tasks" = "执行我的任务";
+"New task" = "新建任务";

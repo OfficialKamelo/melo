@@ -1,0 +1,10 @@
+/* Zinnen voor Siri en Spotlight (VraagIntent.swift) */
+"Vraag ${applicationName}" = "Vraag ${applicationName}";
+"Stel ${applicationName} een vraag" = "Stel ${applicationName} een vraag";
+
+/* Zinnen voor Siri en Spotlight (TakenIntents.swift) */
+"Wat staat er vandaag in ${applicationName}" = "Wat staat er vandaag in ${applicationName}";
+"Mijn dag in ${applicationName}" = "Mijn dag in ${applicationName}";
+"Doe mijn ${applicationName}-taken" = "Doe mijn ${applicationName}-taken";
+"Nieuwe ${applicationName}-taak" = "Nieuwe ${applicationName}-taak";
+"Geef ${applicationName} een taak" = "Geef ${applicationName} een taak";

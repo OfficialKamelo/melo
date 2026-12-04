@@ -1,0 +1,21 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "Melo için yeni soru";
+"Opens Melo with an empty question." = "Melo’yu boş bir soruyla açar.";
+"Ask Melo" = "Melo’ya sor";
+"Ask Melo something. Melo answers right here, on the device." = "Melo’ya bir şey sor. Melo burada, cihazın üzerinde yanıtlar.";
+"Question" = "Soru";
+"What do you want to ask Melo?" = "Melo’ya ne sormak istiyorsun?";
+"Ask Melo ${vraag}" = "Melo’ya ${vraag} sor";
+"What's on today" = "Bugün ne var";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo, bugün takviminde neler olduğunu ve ne zaman vaktin olduğunu söyler. Takvimin cihazda kalır.";
+"New question" = "Yeni soru";
+"Do my Melo tasks" = "Melo görevlerimi yap";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo, zamanı gelen görevleri cihazın üzerinde yapar. Bir görevi tam zamanında çalıştırmak için bunu bir otomasyona koy.";
+"Do a Melo task" = "Bir Melo görevi yap";
+"Melo does this task now, on the device." = "Melo bu görevi şimdi, cihazın üzerinde yapar.";
+"Task" = "Görev";
+"New Melo task" = "Yeni Melo görevi";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Melo’ya bir görev ver, örneğin her sabah 7:30’da: bugün ne var?";
+"Melo task" = "Melo görevi";
+"Do my tasks" = "Görevlerimi yap";
+"New task" = "Yeni görev";

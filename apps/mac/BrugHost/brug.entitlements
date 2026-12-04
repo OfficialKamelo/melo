@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- melo-brug in de App Sandbox (verplicht voor de Mac App Store), zonder netwerk. Alleen de gedeelde map van Melo. -->
+<plist version="1.0"><dict>
+  <key>com.apple.security.app-sandbox</key><true/>
+  <key>com.apple.security.application-groups</key><array><string>XXXXXXXXXX.eu.kamelo.melo</string></array>
+</dict></plist>

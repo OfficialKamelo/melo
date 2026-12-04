@@ -1,0 +1,6 @@
+Here are the three plans side by side. The prices are examples, so check the current rates before you choose.
+
+```openui-lang
+root = Kaarten([plans])
+plans = Kaart("Phone plans compared", [Tabel(["Plan", "Data", "Minutes", "Contract", "Per month"], [["Basic", "5 GB", "Unlimited", "1 month", "€ 12"], ["Plus", "20 GB", "Unlimited", "12 months", "€ 18"], ["Max", "Unlimited", "Unlimited", "24 months", 27]])], "Example prices")
+```

@@ -1,0 +1,13 @@
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "Zo kan alleen jij zien en wissen wat Melo over je weet.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Zo kan Melo afspraken in je agenda zetten die jij goedkeurt.";
+"NSCalendarsFullAccessUsageDescription" = "Zo kan Melo je afspraken lezen en plannen.";
+"NSRemindersFullAccessUsageDescription" = "Zo kan Melo herinneringen zetten die jij goedkeurt.";
+"NSCameraUsageDescription" = "Zo kun je een foto maken en Melo erover vragen.";
+"NSContactsUsageDescription" = "Zo kan Melo zeggen wanneer iemand jarig is, of zijn nummer of adres opzoeken als jij daarom vraagt.";
+"NSPhotoLibraryUsageDescription" = "Zo kan Melo een foto voor je terugvinden, zoals die van een bon. Melo bekijkt je foto's op je iPhone en stuurt ze nergens heen.";
+"NSLocationWhenInUseUsageDescription" = "Zo kan Melo uitrekenen hoe lang je onderweg bent, of het weer zeggen waar je bent. Alleen Apple krijgt de plek, Kamelo niet.";
+"NSAppleMusicUsageDescription" = "Zo kan Melo muziek uit je bibliotheek afspelen als jij daarom vraagt.";
+"NSMicrophoneUsageDescription" = "Zo kun je tegen Melo praten. Wat je zegt, wordt op je iPhone omgezet naar tekst.";
+"NSAlarmKitUsageDescription" = "Zo kan Melo een wekker zetten als jij daarom vraagt.";
+"NSHomeKitUsageDescription" = "Zo kan Melo je lampen aan- of uitzetten als jij daarom vraagt, pas nadat je op Ja tikt.";

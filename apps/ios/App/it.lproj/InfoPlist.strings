@@ -1,0 +1,14 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "Così solo tu puoi vedere e cancellare ciò che Melo sa di te.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Così Melo può aggiungere al tuo calendario gli eventi che approvi.";
+"NSCalendarsFullAccessUsageDescription" = "Così Melo può vedere quando hai tempo, e spostare o annullare un appuntamento quando lo chiedi e tocchi Sì. Il tuo calendario resta sul tuo iPhone.";
+"NSRemindersFullAccessUsageDescription" = "Così Melo può impostare i promemoria che approvi. Restano sul tuo iPhone.";
+"NSCameraUsageDescription" = "Così puoi scattare una foto e chiedere a Melo informazioni su di essa. La foto resta sul tuo iPhone.";
+"NSContactsUsageDescription" = "Così Melo può dirti quando è il compleanno di qualcuno o cercare il suo numero o indirizzo quando lo chiedi. I tuoi contatti restano sul tuo iPhone.";
+"NSPhotoLibraryUsageDescription" = "Così Melo può trovare una foto per te, come quella di uno scontrino. Melo guarda le tue foto sul tuo iPhone e non le invia da nessuna parte.";
+"NSLocationWhenInUseUsageDescription" = "Così Melo può calcolare quanto ci metti ad arrivare o dirti il meteo dove sei. Solo Apple riceve la posizione, non Kamelo.";
+"NSAppleMusicUsageDescription" = "Così Melo può riprodurre musica dalla tua libreria quando lo chiedi.";
+"NSMicrophoneUsageDescription" = "Così puoi parlare con Melo. Quello che dici viene trasformato in testo sul tuo iPhone e non va da nessuna parte.";
+"NSAlarmKitUsageDescription" = "Così Melo può impostare una sveglia quando glielo chiedi.";
+"NSHomeKitUsageDescription" = "Così Melo può accendere o spegnere le tue luci quando lo chiedi, solo dopo che tocchi Sì.";

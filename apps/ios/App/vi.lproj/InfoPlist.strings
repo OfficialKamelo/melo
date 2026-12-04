@@ -1,0 +1,14 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "Để chỉ mình bạn xem và xóa được những gì Melo biết về bạn.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Để Melo thêm vào lịch những sự kiện bạn đã duyệt.";
+"NSCalendarsFullAccessUsageDescription" = "Để Melo biết khi nào bạn rảnh. Lịch của bạn vẫn ở trên iPhone.";
+"NSRemindersFullAccessUsageDescription" = "Để Melo đặt những lời nhắc bạn đã duyệt. Chúng vẫn ở trên iPhone.";
+"NSCameraUsageDescription" = "Để bạn chụp ảnh và hỏi Melo về ảnh đó. Ảnh vẫn ở trên iPhone.";
+"NSContactsUsageDescription" = "Để Melo cho bạn biết sinh nhật của ai đó, hoặc tra số điện thoại hay địa chỉ khi bạn hỏi. Danh bạ của bạn vẫn ở trên iPhone.";
+"NSPhotoLibraryUsageDescription" = "Để Melo tìm giúp bạn một bức ảnh, chẳng hạn ảnh hóa đơn. Melo xem ảnh của bạn trên iPhone và không gửi đi đâu cả.";
+"NSLocationWhenInUseUsageDescription" = "Để Melo tính thời gian di chuyển hoặc cho bạn biết thời tiết nơi bạn đang ở. Chỉ Apple nhận vị trí, Kamelo thì không.";
+"NSAppleMusicUsageDescription" = "Để Melo phát nhạc từ thư viện của bạn khi bạn yêu cầu.";
+"NSMicrophoneUsageDescription" = "Để bạn nói chuyện với Melo. Những gì bạn nói được chuyển thành văn bản trên iPhone và không đi đâu cả.";
+"NSAlarmKitUsageDescription" = "Để Melo đặt báo thức khi bạn yêu cầu.";
+"NSHomeKitUsageDescription" = "Để Melo bật hoặc tắt đèn khi bạn yêu cầu, chỉ sau khi bạn chạm Có.";

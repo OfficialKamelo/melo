@@ -1,0 +1,8 @@
+Met de bedragen die je noemde hou je in november 310 euro over. Na de huur gaat het meeste naar boodschappen.
+
+```openui-lang
+root = Kaarten([maand])
+maand = Kaart("Je maand in november", [verdeling, totaal], "Uit de bedragen die je gaf")
+verdeling = Grafiek("staaf", ["Huur", "Boodschappen", "Vervoer", "Abonnementen", "Overig"], [950, 340, 120, 65, 115], "€")
+totaal = Feiten([Feit("Inkomen", "€ 1.900"), Feit("Uitgaven", "€ 1.590"), Feit("Over", 310)])
+```

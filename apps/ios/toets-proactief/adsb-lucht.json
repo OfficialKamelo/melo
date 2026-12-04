@@ -1,0 +1,25 @@
+{
+ "ac": [
+  {
+   "hex": "4851f6",
+   "type": "adsb_icao",
+   "flight": "KLM133  ",
+   "r": "PH-BVS",
+   "t": "B77W",
+   "alt_baro": 4725,
+   "alt_geom": 5000,
+   "gs": 263.9,
+   "track": 331.98,
+   "lat": 52.257889,
+   "lon": 4.532242,
+   "seen_pos": 0.341,
+   "seen": 0.1,
+   "messages": 7182
+  }
+ ],
+ "msg": "No error",
+ "now": 1794156216500,
+ "total": 1,
+ "ctime": 1794156216500,
+ "ptime": 0
+}

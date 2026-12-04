@@ -1,0 +1,159 @@
+<!-- Nagemaakte winkelpagina voor de toets van Openingstijden. Zelfde opbouw (microdata) als een echte
+     winkelpagina van een keten, maar met verzonnen tekst. Tijden en straat horen bij de toets. -->
+<div class="store-locator-detail" itemscope itemtype="http://schema.org/LocalBusiness">
+  <div class="cms-sections">
+    <div class="cms-block cms-block-image-content">
+      <div class="cms-image-wrapper">
+        <img src="voorbeeld.jpg" alt="Voorbeeldwinkel Gelderlandplein" loading="eager" itemprop="photo">
+      </div>
+      <div class="content-wrapper">
+        <h1 class="cms-header" itemprop="name">
+          Voorbeeldwinkel Amsterdam Gelderlandplein
+        </h1>
+      </div>
+      <div class="content-wrapper">
+        <div class="cms-html-content" itemprop="description">
+          Dit is een verzonnen winkel in een overdekt winkelcentrum.<br><br><b>
+Een avond met makers op 8 november</b><br>
+Op 8 november is er een avond met makers in de winkel. Kom kijken en stel je vragen.<br>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="container-store-info">
+    <div class="row">
+      <div class="col-12 col-lg-4">
+        <h2 class="store-detail-heading">
+          Adres en contactgegevens
+        </h2>
+        <div class="store-detail-adres-contact">
+          <div class="store-detail-adres-contact__address"
+               itemprop="address"
+               itemscope
+               itemtype="http://schema.org/PostalAddress">
+            <span class="icon icon-logo"></span>
+            <span itemprop="streetAddress">Gelderlandplein  12-14</span><br>
+            <span itemprop="postalCode">1082 LA</span>
+            <span itemprop="addressLocality">Amsterdam</span><br>
+            <span itemprop="addressCountry">Nederland</span>
+          </div>
+          <div class="store-detail-adres-contact__open">
+            <span class="icon icon-clock"></span>
+            Zaterdag van
+            09:30 - 18:00
+          </div>
+          <div class="store-detail-adres-contact__phone">
+            <span class="icon icon-phone"></span>
+            <a href="tel:+31 (0)20 000 0000" itemprop="telephone">
+              +31 (0)20 000 0000
+            </a>
+          </div>
+        </div>
+      </div>
+      <div role="alert" class="alert alert-info">
+        <div class="alert-content-container">
+          Opening times are shown in the store's time zone(Europe/Amsterdam). You have a different time zone().
+        </div>
+      </div>
+      <div class="col-12 col-lg-4">
+        <div class="business-hours-week">
+          <h2 class="store-detail-heading">
+            Openingstijden
+          </h2>
+          <dl class="d-flex flex-wrap mb-0">
+            <dt class="col-6">Maandag</dt>
+            <dd class="col-6 text-end"
+                itemprop="openingHours"
+                content="Mo 11:00-18:00">
+              11:00 - 18:00
+            </dd>
+            <dt class="col-6">Dinsdag</dt>
+            <dd class="col-6 text-end"
+                itemprop="openingHours"
+                content="Tu 09:30-18:00">
+              09:30 - 18:00
+            </dd>
+            <dt class="col-6">Woensdag</dt>
+            <dd class="col-6 text-end"
+                itemprop="openingHours"
+                content="We 09:30-18:00">
+              09:30 - 18:00
+            </dd>
+            <dt class="col-6">Donderdag</dt>
+            <dd class="col-6 text-end"
+                itemprop="openingHours"
+                content="Th 09:30-18:00">
+              09:30 - 18:00
+            </dd>
+            <dt class="col-6">Vrijdag</dt>
+            <dd class="col-6 text-end"
+                itemprop="openingHours"
+                content="Fr 09:30-18:00">
+              09:30 - 18:00
+            </dd>
+            <dt class="col-6 active">Zaterdag</dt>
+            <dd class="col-6 text-end active"
+                itemprop="openingHours"
+                content="Sa 09:30-18:00">
+              09:30 - 18:00
+            </dd>
+            <dt class="col-6">Zondag</dt>
+            <dd class="col-6 text-end"
+                itemprop="openingHours"
+                content="Su 12:00-17:00">
+              12:00 - 17:00
+            </dd>
+          </dl>
+        </div>
+      </div>
+      <div class="col-12 col-lg-4 special-times">
+        <div class="business-hours-open-special"
+             itemprop="specialOpeningHoursSpecification"
+             itemscope
+             itemtype="https://schema.org/OpeningHoursSpecification">
+          <label class="label-special-opentimes" for="special-opentimes">
+            <span class="icon icon-chevron-down"></span>
+            <span class="d-inline-block">Bekijk speciale openingstijden</span>
+          </label>
+          <input type="checkbox" id="special-opentimes" value="1">
+          <div class="wrapper-special-opentimes">
+            <h2 class="store-detail-heading">Aangepaste openingstijden:</h2>
+          </div>
+        </div>
+        <div class="business-hours-closed-special"
+             itemprop="specialOpeningHoursSpecification"
+             itemscope
+             itemtype="https://schema.org/OpeningHoursSpecification">
+          <div class="wrapper-special-closedtimes">
+            <h2 class="store-detail-heading">Dagen waarop we gesloten zijn:</h2>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="html-content" itemprop="additionalType" itemtype="https://schema.org/Store">
+    <div itemprop="description">
+      <div class="cms-sections">
+        <div class="cms-block cms-block-html">
+          <div id="appointments"></div>
+        </div>
+        <div class="cms-block cms-block-product-highlight">
+          <div class="text-content text-center">
+            <h3 class="subtitle">Maak een afspraak</h3>
+            <div class="product-slider-header">
+              <h2><span class="title">Soorten afspraken</span></h2>
+            </div>
+            <div class="cms-html-content">
+              <p>Kies hieronder een afspraak.</p>
+              <p>Met meer dan drie personen? Neem dan contact op met de winkel.<br></p>
+            </div>
+          </div>
+          <div class="navigation-wrapper">
+            <div class="swiper-button-prev"><span class="icon icon-chevron-left"></span></div>
+            <div class="swiper-button-next"><span class="icon icon-chevron-right"></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

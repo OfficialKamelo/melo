@@ -1,0 +1,36 @@
+{
+ "flights": [
+  {
+   "flightName": "KL1234",
+   "flightNumber": 1234,
+   "prefixIATA": "KL",
+   "prefixICAO": "KLM",
+   "mainFlight": "KL1234",
+   "flightDirection": "D",
+   "scheduleDate": "2026-11-09",
+   "scheduleTime": "10:05:00",
+   "scheduleDateTime": "2026-11-09T10:05:00.000+01:00",
+   "route": {
+    "destinations": [
+     "BCN"
+    ],
+    "eu": "S",
+    "visa": false
+   },
+   "terminal": 2,
+   "gate": "D7",
+   "publicFlightState": {
+    "flightStates": [
+     "DEL",
+     "GTO"
+    ]
+   },
+   "codeshares": {
+    "codeshares": [
+     "DL9604"
+    ]
+   },
+   "publicEstimatedOffBlockTime": "2026-11-09T10:30:00.000+01:00"
+  }
+ ]
+}

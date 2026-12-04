@@ -1,0 +1,6 @@
+Hier zijn drie ideeën voor het verjaardagsfeest van Noor.
+
+```openui-lang
+root = Kaarten([ideeen, plan])
+ideeen = Kaart("Ideeën", [Lijst(["Picknick in het park", "Speurtocht door de buurt", "Pannenkoeken bakken"])])
+plan = Kaart("Planning", [Stappen(["Uitnodigingen sturen", "Boodschappen do

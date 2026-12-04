@@ -1,0 +1,17 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"Vraag Melo" = "Hỏi Melo";
+"Melo beantwoordt je vraag, met alles wat Melo in de app kan. Het gesprek staat daarna in Melo." = "Melo trả lời câu hỏi của bạn với mọi thứ Melo làm được trong ứng dụng. Sau đó cuộc trò chuyện nằm trong Melo.";
+"Vraag" = "Câu hỏi";
+"Wat wil je Melo vragen?" = "Bạn muốn hỏi Melo điều gì?";
+"Wat staat er vandaag" = "Hôm nay có gì";
+"Melo leest je agenda op deze Mac en vat je dag samen." = "Melo đọc lịch của bạn trên máy Mac này và tóm tắt ngày của bạn.";
+"Doe mijn Melo-taken" = "Làm các tác vụ Melo của tôi";
+"Melo doet de taken die nu klaarstaan, op deze Mac. Zet dit in een automatisering om een taak precies op tijd te doen." = "Melo làm những tác vụ đến hạn ngay bây giờ, trên máy Mac này. Hãy đặt việc này vào một tự động hóa để chạy tác vụ đúng giờ.";
+"Doe een Melo-taak" = "Làm một tác vụ Melo";
+"Melo doet deze taak nu, op deze Mac." = "Melo làm tác vụ này ngay bây giờ, trên máy Mac này.";
+"Taak" = "Tác vụ";
+"Nieuwe Melo-taak" = "Tác vụ Melo mới";
+"Geef Melo een taak, zoals elke ochtend om 7:30: wat staat er vandaag?" = "Giao cho Melo một tác vụ, ví dụ mỗi sáng lúc 7:30: hôm nay có gì?";
+"Melo-taak" = "Tác vụ Melo";
+"Doe mijn taken" = "Làm các tác vụ của tôi";
+"Nieuwe taak" = "Tác vụ mới";

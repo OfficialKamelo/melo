@@ -1,0 +1,28 @@
+# Bouwen (xcodebuild, TestFlight-archief)
+build/
+build-dev/
+DerivedData/
+*.xcarchive
+*.ipa
+# Xcode per gebruiker
+xcuserdata/
+*.xcuserstate
+.DS_Store
+# Sleutels horen in ~/.kamelo/, nooit hier
+*.p8
+*.p12
+*.mobileprovision
+# Ruwe logs van zoek-proef.sh (de samenvatting staat in zoek-proef/uitslag-*.txt)
+zoek-proef/uitslag/
+zoek-proef/uitslag-alles.txt
+laatste-build.txt
+meting.txt
+lancering.txt
+meting/
+# Screenshots van de top 5 (22 okt), alleen lokaal
+bewijs-top5/
+# Bewijs van de launch-toetsen 1.1 (uitvoer, screenshots)
+bewijs-launch/
+harnas/groot-data/fotos/
+harnas/uitslagen/groot-app-fotos*/*.png
+.toets/

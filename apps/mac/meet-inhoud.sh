@@ -1,0 +1,10 @@
+#!/bin/sh
+# Meet de inhoud van Melo's antwoorden op adviesvragen met de echte AI van Apple (inhoudtoets/, vragen in
+# KAMELO/tests/inhoud/vragen.json). Uitslag in inhoudtoets/uitslag.txt. Duurt een paar minuten.
+#   sh meet-inhoud.sh [--zonder-kennis] [--keer N]
+set -e
+cd "$(dirname "$0")"
+mkdir -p .toets
+swiftc -O -parse-as-library -enable-bare-slash-regex -target arm64-apple-macos26.0 inhoudtoets/meet.swift Beweging.swift MailTerug.swift Melo.swift Buitenschoon.swift Geheimfilter.swift Antwoordlinks.swift Veldinvoer.swift EerderZoeken.swift OpenVraag.swift Notitie.swift NotitiesMac.swift AppleNotities.swift MailAppleScript.swift MailMac.swift Koppelingen.swift AppleMuziek.swift Spraak.swift MeloNaam.swift Stem.swift Voorlezen.swift Plannen.swift AgendaKiezer.swift BronZin.swift Vorm.swift Geheugen.swift Sleutelkast.swift Vervangen.swift MeloGezicht.swift Talen.swift BerichtAan.swift BerichtAanMac.swift Zoeken.swift DuckDuckGo.swift Rekenen.swift Schrijfstijl.swift Gespreksvorm.swift Kennis.swift Beeld.swift Nakijken.swift OverJouBron.swift Documenten.swift Bijlage.swift PadInTekst.swift Budget.swift Antwoord.swift Gesprekken.swift Mappen.swift Betalen.swift Sessie.swift Stappen.swift Goedkeuring.swift GoedkeuringRegels.swift MeloKleur.swift Bezig.swift MeloOrb.swift MailRegels.swift TreinRit.swift Connectors.swift Google.swift AgendaActies.swift MailPeriode.swift Herkomst.swift Reizen.swift Openingstijden.swift OpeningstijdenZoek.swift Bestanden.swift BestandenPdf.swift BestandenOffice.swift Bijlagen.swift PlaatjeVraag.swift Plaatjes.swift AIMerk.swift MeloMap.swift Rit.swift MeloMapMelo.swift Artefacten.swift Poort.swift Uitgang.swift Startpoort.swift JouwRegels.swift MeloRegio.swift Geschiedenis.swift MuseOpslag.swift Keurder.swift
+  Beweging.swift Zoeken.swift DuckDuckGo.swift Rekenen.swift Schrijfstijl.swift Gespreksvorm.swift Kennis.swift Beeld.swift OverJouBron.swift Nakijken.swift Documenten.swift Budget.swift -o .toets/meet-inhoud
+./.toets/meet-inhoud "$@"

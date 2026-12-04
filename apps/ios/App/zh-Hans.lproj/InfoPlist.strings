@@ -1,0 +1,14 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "这样只有你能查看和删除 Melo 对你的了解。";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "这样 Melo 就能把你批准的事件添加到日历。";
+"NSCalendarsFullAccessUsageDescription" = "这样 Melo 就能看到你什么时候有空。你的日历会保留在 iPhone 上。";
+"NSRemindersFullAccessUsageDescription" = "这样 Melo 就能设置你批准的提醒事项。它们会保留在 iPhone 上。";
+"NSCameraUsageDescription" = "这样你就能拍照并向 Melo 询问照片的内容。照片会保留在 iPhone 上。";
+"NSContactsUsageDescription" = "这样 Melo 就能告诉你某人的生日，或在你询问时查找对方的号码或地址。你的通讯录会保留在 iPhone 上。";
+"NSPhotoLibraryUsageDescription" = "这样 Melo 就能帮你找照片，比如收据的照片。Melo 只会查看 iPhone 上的照片，不会把它们发送到任何地方。";
+"NSLocationWhenInUseUsageDescription" = "这样 Melo 就能算出路上要多久，或告诉你所在地的天气。只有 Apple 会收到位置，Kamelo 不会。";
+"NSAppleMusicUsageDescription" = "这样 Melo 就能在你提出要求时播放资料库中的音乐。";
+"NSMicrophoneUsageDescription" = "这样你就能和 Melo 说话。你说的话会在 iPhone 上转成文字，不会发送到任何地方。";
+"NSAlarmKitUsageDescription" = "这样你要求时，Melo 可以设置闹钟。";
+"NSHomeKitUsageDescription" = "这样在你提出要求、并点按“是”之后，Melo 才能开关你的灯。";

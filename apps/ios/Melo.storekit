@@ -1,0 +1,97 @@
+{
+  "identifier": "8F3C2B1A",
+  "nonRenewingSubscriptions": [],
+  "products": [],
+  "settings": {
+    "_failTransactionsEnabled": false,
+    "_locale": "nl_NL",
+    "_storefront": "NLD",
+    "_storeKitErrors": []
+  },
+  "subscriptionGroups": [
+    {
+      "id": "21500001",
+      "localizations": [],
+      "name": "Melo Pro",
+      "subscriptions": [
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "9.99",
+          "familyShareable": true,
+          "groupNumber": 1,
+          "internalID": "6750000001",
+          "introductoryOffer": {
+            "internalID": "6750000100",
+            "numberOfPeriods": 1,
+            "paymentMode": "free",
+            "subscriptionPeriod": "P1W"
+          },
+          "localizations": [
+            {
+              "description": "Zoeken met Brave en mails maken.",
+              "displayName": "Melo Pro per maand",
+              "locale": "nl_NL"
+            },
+            {
+              "description": "Search with Brave and write emails.",
+              "displayName": "Melo Pro monthly",
+              "locale": "en_US"
+            },
+            {
+              "description": "Suchen mit Brave und E-Mails schreiben.",
+              "displayName": "Melo Pro monatlich",
+              "locale": "de_DE"
+            }
+          ],
+          "productID": "eu.kamelo.melo.pro.maand",
+          "recurringSubscriptionPeriod": "P1M",
+          "referenceName": "Melo Pro maand",
+          "subscriptionGroupID": "21500001",
+          "type": "RecurringSubscription"
+        },
+        {
+          "adHocOffers": [],
+          "codeOffers": [],
+          "displayPrice": "99.99",
+          "familyShareable": true,
+          "groupNumber": 1,
+          "internalID": "6750000002",
+          "introductoryOffer": {
+            "displayPrice": "59.99",
+            "internalID": "6750000101",
+            "numberOfPeriods": 1,
+            "paymentMode": "payUpFront",
+            "subscriptionPeriod": "P1Y"
+          },
+          "localizations": [
+            {
+              "description": "Zoeken met Brave en mails maken.",
+              "displayName": "Melo Pro per jaar",
+              "locale": "nl_NL"
+            },
+            {
+              "description": "Search with Brave and write emails.",
+              "displayName": "Melo Pro yearly",
+              "locale": "en_US"
+            },
+            {
+              "description": "Suchen mit Brave und E-Mails schreiben.",
+              "displayName": "Melo Pro jährlich",
+              "locale": "de_DE"
+            }
+          ],
+          "productID": "eu.kamelo.melo.plus.jaar",
+          "recurringSubscriptionPeriod": "P1Y",
+          "referenceName": "Melo Pro jaar",
+          "subscriptionGroupID": "21500001",
+          "type": "RecurringSubscription"
+        }
+      ]
+    }
+  ],
+  "version": {
+    "major": 3,
+    "minor": 0
+  }
+}

@@ -1,0 +1,131 @@
+{
+ "payload": [
+  {
+   "code": "AMF",
+   "land": "NL",
+   "lat": 52.1538887023926,
+   "lng": 5.37055540084839,
+   "namen": {
+    "lang": "Amersfoort Centraal",
+    "middel": "Amersfoort C.",
+    "kort": "Amersfrt C"
+   },
+   "synoniemen": [
+    "Amersfoort CS",
+    "Amersfoort"
+   ]
+  },
+  {
+   "code": "ASD",
+   "land": "NL",
+   "lat": 52.3788871765137,
+   "lng": 4.90027761459351,
+   "namen": {
+    "lang": "Amsterdam Centraal",
+    "middel": "Amsterdam C.",
+    "kort": "Amsterdm C"
+   },
+   "synoniemen": [
+    "Amsterdam CS",
+    "Amsterdam"
+   ]
+  },
+  {
+   "code": "ASS",
+   "land": "NL",
+   "lat": 52.3888893127441,
+   "lng": 4.83777761459351,
+   "namen": {
+    "lang": "Amsterdam Sloterdijk",
+    "middel": "Sloterdijk",
+    "kort": "Sloterdijk"
+   },
+   "synoniemen": []
+  },
+  {
+   "code": "ASDZ",
+   "land": "NL",
+   "lat": 52.338889,
+   "lng": 4.872356,
+   "namen": {
+    "lang": "Amsterdam Zuid",
+    "middel": "Amsterdam Zuid",
+    "kort": "Amsterdm Z"
+   },
+   "synoniemen": []
+  },
+  {
+   "code": "GVC",
+   "land": "NL",
+   "lat": 52.0802764892578,
+   "lng": 4.32499980926514,
+   "namen": {
+    "lang": "Den Haag Centraal",
+    "middel": "Den Haag C.",
+    "kort": "Den Haag C"
+   },
+   "synoniemen": [
+    "Den Haag CS",
+    "Den Haag",
+    "'s-Gravenhage"
+   ]
+  },
+  {
+   "code": "RTD",
+   "land": "NL",
+   "lat": 51.9249992370605,
+   "lng": 4.46888875961304,
+   "namen": {
+    "lang": "Rotterdam Centraal",
+    "middel": "Rotterdam C.",
+    "kort": "Rotterdm C"
+   },
+   "synoniemen": [
+    "Rotterdam CS",
+    "Rotterdam"
+   ]
+  },
+  {
+   "code": "SHL",
+   "land": "NL",
+   "lat": 52.3094444274902,
+   "lng": 4.76194429397583,
+   "namen": {
+    "lang": "Schiphol Airport",
+    "middel": "Schiphol Airport",
+    "kort": "Schiphol",
+    "festive": "Schiphol Airport ✈"
+   },
+   "synoniemen": [
+    "Amsterdam Airport"
+   ]
+  },
+  {
+   "code": "UTT",
+   "land": "NL",
+   "lat": 52.1000753,
+   "lng": 5.0439547,
+   "namen": {
+    "lang": "Utrecht Terwijde",
+    "middel": "Terwijde",
+    "kort": "Terwijde"
+   },
+   "synoniemen": []
+  },
+  {
+   "code": "UT",
+   "land": "NL",
+   "lat": 52.0888900756836,
+   "lng": 5.11027765274048,
+   "namen": {
+    "lang": "Utrecht Centraal",
+    "middel": "Utrecht C.",
+    "kort": "Utrecht C"
+   },
+   "synoniemen": [
+    "Utrecht CS",
+    "Utrecht"
+   ]
+  }
+ ]
+}

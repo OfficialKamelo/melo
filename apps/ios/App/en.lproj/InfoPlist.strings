@@ -1,0 +1,13 @@
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "So only you can see and erase what Melo knows about you.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "So Melo can add events you approve to your calendar.";
+"NSCalendarsFullAccessUsageDescription" = "So Melo can read and plan your events.";
+"NSRemindersFullAccessUsageDescription" = "So Melo can set reminders you approve.";
+"NSCameraUsageDescription" = "So you can take a photo and ask Melo about it.";
+"NSContactsUsageDescription" = "So Melo can tell you when someone's birthday is, or look up their number or address when you ask.";
+"NSPhotoLibraryUsageDescription" = "So Melo can find a photo for you, like the one of a receipt. Melo looks at your photos on your iPhone and sends them nowhere.";
+"NSLocationWhenInUseUsageDescription" = "So Melo can work out how long it takes to get somewhere, or tell you the weather where you are. Only Apple gets the location, not Kamelo.";
+"NSAppleMusicUsageDescription" = "So Melo can play music from your library when you ask.";
+"NSMicrophoneUsageDescription" = "So you can talk to Melo. What you say is turned into text on your iPhone.";
+"NSAlarmKitUsageDescription" = "So Melo can set an alarm when you ask for one.";
+"NSHomeKitUsageDescription" = "So Melo can turn your lights on or off when you ask, only after you tap Yes.";

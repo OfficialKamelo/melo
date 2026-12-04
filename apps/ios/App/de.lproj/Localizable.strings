@@ -1,0 +1,33 @@
+/* Teksten van de App Intents (App/Intenties.swift, Widget/NieuweVraag.swift; top 5, 22 okt 2026). De sleutel is het Engels. */
+"New question for Melo" = "Neue Frage an Melo";
+"Opens Melo with an empty question." = "Öffnet Melo mit einer neuen Frage.";
+"Ask Melo" = "Frag Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Frag Melo etwas. Melo antwortet hier, auf dem Gerät.";
+"Question" = "Frage";
+"What do you want to ask Melo?" = "Was möchtest du Melo fragen?";
+"Ask Melo ${vraag}" = "Frag Melo ${vraag}";
+"What's on today" = "Was steht heute an";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo sagt dir, was heute in deinem Kalender steht und wann du Zeit hast. Dein Kalender bleibt auf dem Gerät.";
+"New question" = "Neue Frage";
+/* Melo-taken (Plus, App/TakenIntents.swift). */
+"Do my Melo tasks" = "Erledige meine Melo-Aufgaben";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo erledigt die Aufgaben, die jetzt fällig sind, auf dem Gerät. Nimm das in eine Automation, damit eine Aufgabe pünktlich läuft.";
+"Do a Melo task" = "Erledige eine Melo-Aufgabe";
+"Melo does this task now, on the device." = "Melo erledigt diese Aufgabe jetzt, auf dem Gerät.";
+"Task" = "Aufgabe";
+"New Melo task" = "Neue Melo-Aufgabe";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Gib Melo eine Aufgabe, etwa: jeden Morgen um 7:30, was steht heute an?";
+"Melo task" = "Melo-Aufgabe";
+"Do my tasks" = "Meine Aufgaben";
+"New task" = "Neue Aufgabe";
+/* Bilder (App/PlaatjeOveral.swift, 6 nov). */
+"Make a picture with Melo" = "Mach ein Bild mit Melo";
+"Melo makes a picture on your phone. Nothing goes to a server. Melo opens for a moment, because pictures are only made with the app in front." = "Melo macht ein Bild auf deinem Handy. Nichts geht an einen Server. Melo öffnet sich kurz, denn Bilder macht dein Handy nur mit der App im Vordergrund.";
+"Picture of" = "Bild von";
+"Style" = "Stil";
+"Make a picture of ${onderwerp} in ${stijl}" = "Mach ein Bild von ${onderwerp} als ${stijl}";
+"Animation" = "Animation";
+"Illustration" = "Illustration";
+"Sketch" = "Skizze";
+"Photo" = "Foto";
+"Make a picture" = "Bild machen";

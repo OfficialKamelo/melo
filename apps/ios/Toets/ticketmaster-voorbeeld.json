@@ -1,0 +1,11 @@
+{"_embedded":{"events":[
+ {"name":"Dua Lipa","type":"event","id":"Z698xZ2qZa1","url":"https://www.ticketmaster.nl/event/dua-lipa-tickets/123",
+  "images":[{"ratio":"3_2","url":"https://s1.ticketm.net/a.jpg","width":640,"height":427},{"ratio":"16_9","url":"https://s1.ticketm.net/b.jpg","width":1024,"height":576},{"ratio":"16_9","url":"https://s1.ticketm.net/c.jpg","width":2048,"height":1152}],
+  "dates":{"start":{"localDate":"2026-12-05","localTime":"20:30:00"},"status":{"code":"onsale"}},
+  "priceRanges":[{"type":"standard","currency":"EUR","min":45.0,"max":89.5}],
+  "_embedded":{"venues":[{"name":"Ziggo Dome","city":{"name":"Amsterdam"}}]}},
+ {"name":"Dua Lipa - extra show","id":"Z698xZ2qZa2","url":"https://www.ticketmaster.nl/event/456",
+  "dates":{"start":{"localDate":"2026-12-06"},"status":{"code":"cancelled"}},
+  "_embedded":{"venues":[{"name":"Ziggo Dome","city":{"name":"Amsterdam"}}]}},
+ {"name":"kapot","id":"x"}
+]},"page":{"size":5,"totalElements":2}}

@@ -1,0 +1,13 @@
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "So kannst nur du sehen und löschen, was Melo über dich weiß.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Damit Melo Termine, die du bestätigst, in deinen Kalender eintragen kann.";
+"NSCalendarsFullAccessUsageDescription" = "Damit Melo deine Termine lesen und planen kann.";
+"NSRemindersFullAccessUsageDescription" = "Damit Melo Erinnerungen setzen kann, die du bestätigst.";
+"NSCameraUsageDescription" = "So kannst du ein Foto machen und Melo dazu fragen.";
+"NSContactsUsageDescription" = "So kann Melo dir sagen, wann jemand Geburtstag hat, oder Nummer und Adresse nachsehen, wenn du fragst.";
+"NSPhotoLibraryUsageDescription" = "So kann Melo ein Foto für dich wiederfinden, etwa das von einem Kassenbon. Melo schaut sich deine Fotos auf dem iPhone an und schickt sie nirgendwohin.";
+"NSLocationWhenInUseUsageDescription" = "So kann Melo ausrechnen, wie lange du unterwegs bist, oder dir das Wetter vor Ort sagen. Nur Apple bekommt den Ort, nicht Kamelo.";
+"NSAppleMusicUsageDescription" = "So kann Melo Musik aus deiner Mediathek abspielen, wenn du fragst.";
+"NSMicrophoneUsageDescription" = "So kannst du mit Melo sprechen. Was du sagst, wird auf deinem iPhone in Text umgewandelt.";
+"NSAlarmKitUsageDescription" = "Damit Melo einen Wecker stellen kann, wenn du darum bittest.";
+"NSHomeKitUsageDescription" = "So kann Melo deine Lampen ein- oder ausschalten, wenn du fragst, erst nachdem du auf Ja tippst.";

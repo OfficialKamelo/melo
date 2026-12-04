@@ -1,0 +1,19 @@
+/* Vraag Melo als opdracht (VraagIntent.swift) */
+"Vraag Melo" = "Vraag Melo";
+"Melo beantwoordt je vraag, met alles wat Melo in de app kan. Het gesprek staat daarna in Melo." = "Melo beantwoordt je vraag, met alles wat Melo in de app kan. Het gesprek staat daarna in Melo.";
+"Vraag" = "Vraag";
+"Wat wil je Melo vragen?" = "Wat wil je Melo vragen?";
+
+/* Melo-taken als opdracht (TakenIntents.swift) */
+"Wat staat er vandaag" = "Wat staat er vandaag";
+"Melo leest je agenda op deze Mac en vat je dag samen." = "Melo leest je agenda op deze Mac en vat je dag samen.";
+"Doe mijn Melo-taken" = "Doe mijn Melo-taken";
+"Melo doet de taken die nu klaarstaan, op deze Mac. Zet dit in een automatisering om een taak precies op tijd te doen." = "Melo doet de taken die nu klaarstaan, op deze Mac. Zet dit in een automatisering om een taak precies op tijd te doen.";
+"Doe een Melo-taak" = "Doe een Melo-taak";
+"Melo doet deze taak nu, op deze Mac." = "Melo doet deze taak nu, op deze Mac.";
+"Taak" = "Taak";
+"Nieuwe Melo-taak" = "Nieuwe Melo-taak";
+"Geef Melo een taak, zoals elke ochtend om 7:30: wat staat er vandaag?" = "Geef Melo een taak, zoals elke ochtend om 7:30: wat staat er vandaag?";
+"Melo-taak" = "Melo-taak";
+"Doe mijn taken" = "Doe mijn taken";
+"Nieuwe taak" = "Nieuwe taak";

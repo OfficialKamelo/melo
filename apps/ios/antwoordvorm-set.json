@@ -1,0 +1,20 @@
+[
+ ["Wat is de hoofdstad van Australië?", "kort"], ["How many grams in a cup of flour?", "kort"], ["Hoeveel is 15% van 240?", "kort"],
+ ["Translate \"see you tomorrow\" into Spanish", "kort"], ["Is het \"hun hebben\" of \"zij hebben\"?", "kort"],
+ ["Maak deze zin korter: \"Ik wil je heel graag bedanken voor alles wat je hebt gedaan.\"", "kort"], ["Wat is de stelling van Pythagoras?", "kort|leerkaart"],
+ ["Explain how inflation works", "uitleg"], ["Waarom is de lucht blauw?", "uitleg"], ["Leg uit wat een API is, zonder opsommingen graag", "uitleg"],
+ ["Should I lease or buy a car? I drive 30k km a year", "uitleg"], ["Welke is beter voor een beginner, Python of JavaScript?", "uitleg"],
+ ["Wat zijn de voor- en nadelen van een warmtepomp?", "uitleg|lijst"], ["Wat is het verschil tussen een virus en een bacterie?", "uitleg|tabel"],
+ ["Explain the difference between artificial intelligence, machine learning and deep learning. Give practical examples of each.", "uitleg|tabel"],
+ ["Leg fotosynthese uit, ik heb morgen een toets", "leerkaart"], ["Explain the causes of WWI, I'm studying for my history exam", "leerkaart"],
+ ["Kun je me overhoren over de Franse Revolutie?", "oefenen"], ["Give me 5 practice problems on quadratic equations", "oefenen"],
+ ["Ik snap breuken delen niet, wil je met me oefenen?", "oefenen"], ["Vergelijk iPhone 17 en Pixel 11 op camera, batterij en prijs", "tabel"],
+ ["Compare three savings accounts: rate, fees, access", "tabel"], ["Zet de planeten naast elkaar: grootte, afstand tot de zon, aantal manen", "tabel"],
+ ["Hoe reset ik mijn AirPods?", "stappen"], ["How do I change a bike tyre?", "stappen"], ["Hoe vraag ik een uittreksel bij de KvK aan?", "stappen"],
+ ["Schrijf een Python-functie die controleert of een getal priem is", "code"], ["Why doesn't my SwiftUI list update when the array changes?", "code"],
+ ["Wat heb ik morgen op de agenda?", "kaart"], ["Wordt het zaterdag droog in Utrecht?", "kaart|kort"], ["Zet tandarts donderdag om 14:00 in mijn agenda", "kaart"],
+ ["Ik voel me zo alleen sinds de verhuizing", "gesprek"], ["My dog died this morning", "gesprek"],
+ ["Ik ben zo gestrest over mijn examens en moet ook nog alles plannen", "gesprek"], ["hoi! hoe gaat ie", "gesprek"], ["lol that's hilarious 😂", "gesprek"],
+ ["Geef me 10 namen voor een kat", "lijst"], ["Boodschappenlijst voor lasagne voor 4 personen", "lijst"], ["Plan a 3-day trip to Rome", "lijst"],
+ ["Ik moet 4 hoofdstukken leren in 6 dagen, maak een planning", "lijst|tabel"]
+]

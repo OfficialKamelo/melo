@@ -1,0 +1,21 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "Câu hỏi mới cho Melo";
+"Opens Melo with an empty question." = "Mở Melo với một câu hỏi trống.";
+"Ask Melo" = "Hỏi Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Hỏi Melo điều gì đó. Melo trả lời ngay tại đây, trên thiết bị.";
+"Question" = "Câu hỏi";
+"What do you want to ask Melo?" = "Bạn muốn hỏi Melo điều gì?";
+"Ask Melo ${vraag}" = "Hỏi Melo ${vraag}";
+"What's on today" = "Hôm nay có gì";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo cho bạn biết hôm nay lịch của bạn có gì và khi nào bạn rảnh. Lịch của bạn vẫn ở trên thiết bị.";
+"New question" = "Câu hỏi mới";
+"Do my Melo tasks" = "Làm các tác vụ Melo của tôi";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo làm những tác vụ đến hạn ngay bây giờ, trên thiết bị. Hãy đặt việc này vào một tự động hóa để chạy tác vụ đúng giờ.";
+"Do a Melo task" = "Làm một tác vụ Melo";
+"Melo does this task now, on the device." = "Melo làm tác vụ này ngay bây giờ, trên thiết bị.";
+"Task" = "Tác vụ";
+"New Melo task" = "Tác vụ Melo mới";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Giao cho Melo một tác vụ, ví dụ mỗi sáng lúc 7:30: hôm nay có gì?";
+"Melo task" = "Tác vụ Melo";
+"Do my tasks" = "Làm các tác vụ của tôi";
+"New task" = "Tác vụ mới";

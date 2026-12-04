@@ -1,0 +1,7 @@
+Dit is je week met de vaste dingen die je noemde. Woensdagavond is nog vrij.
+
+```openui-lang
+root = Kaarten([week])
+// de dagen staan in volgorde
+week = Kaart("Je week", [Tabel(["Dag", "Overdag", "Avond"], [["Maandag", "Werk", "Sporten"], ["Dinsdag", "Werk", "Koken met Noor"], ["Woensdag", "Thuiswerken"], ["Donderdag", "Werk", "Zwemles"], ["Vrijdag", "Vrij", "Eten bij Sanne de Vries"]])])
+```

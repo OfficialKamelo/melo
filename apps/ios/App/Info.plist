@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>BGTaskSchedulerPermittedIdentifiers</key>
+	<array>
+		<string>eu.kamelo.melo.taken</string>
+		<string>eu.kamelo.melo.mijnmappen</string>
+		<string>eu.kamelo.melo.doorwerken.*</string>
+	</array>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>Melo</string>
+	<key>CFBundleDocumentTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleTypeName</key>
+			<string>Bankafschrift</string>
+			<key>CFBundleTypeRole</key>
+			<string>Viewer</string>
+			<key>LSHandlerRank</key>
+			<string>Alternate</string>
+			<key>LSItemContentTypes</key>
+			<array>
+				<string>public.comma-separated-values-text</string>
+				<string>public.tab-separated-values-text</string>
+				<string>public.xml</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>en</string>
+		<string>nl</string>
+		<string>de</string>
+		<string>fr</string>
+		<string>es</string>
+		<string>it</string>
+		<string>pt</string>
+		<string>da</string>
+		<string>sv</string>
+		<string>nb</string>
+		<string>tr</string>
+		<string>ja</string>
+		<string>ko</string>
+		<string>zh-Hans</string>
+		<string>vi</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>eu.kamelo.melo</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>melo</string>
+				<string>com.googleusercontent.apps.363408671689-tqciah377n23m4o19r4bg4sphbbrjj05</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSSupportsOpeningDocumentsInPlace</key>
+	<true/>
+	<key>MeloGoogleClientID</key>
+	<string>$(MELO_GOOGLE_CLIENT_ID)</string>
+	<key>MeloTMDBKey</key>
+	<string>$(MELO_TMDB_KEY)</string>
+	<key>MeloTicketmasterKey</key>
+	<string>$(MELO_TICKETMASTER_KEY)</string>
+	<key>NSAlarmKitUsageDescription</key>
+	<string>Zo kan Melo een wekker zetten als jij daarom vraagt.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>Zo kan Melo muziek uit je bibliotheek afspelen als jij daarom vraagt.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_melo-koppel._tcp</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Zo kan Melo je afspraken lezen en plannen. Alles blijft op deze iPhone.</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>Zo kan Melo afspraken in je agenda zetten die jij goedkeurt.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Zo kun je een foto maken en Melo erover vragen. De foto blijft op je iPhone.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Zo kan Melo zeggen wanneer iemand jarig is, of zijn nummer of adres opzoeken als jij daarom vraagt. Je contacten blijven op je iPhone.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Zo kan alleen jij zien en wissen wat Melo over je weet.</string>
+	<key>NSHealthShareUsageDescription</key>
+	<string>Zo kan Melo je vertellen hoe je sliep, hoeveel je liep en hoe vaak je sportte. Melo leest alleen en het blijft op je iPhone.</string>
+	<key>NSHealthUpdateUsageDescription</key>
+	<string>Melo vraagt nooit om iets in Gezondheid te zetten. Het leest alleen je slaap, stappen en sporten, en dat blijft op je iPhone.</string>
+	<key>NSHomeKitUsageDescription</key>
+	<string>Zo kan Melo je lampen aan- of uitzetten als jij daarom vraagt, pas nadat je op Ja tikt.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Zo vindt Melo je Mac op je eigen wifi, en praat hij met je eigen AI-server als je die koppelt.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Zo kan Melo uitrekenen hoe lang je onderweg bent, of het weer zeggen waar je bent. Alleen Apple krijgt de plek, Kamelo niet.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Zo kun je tegen Melo praten. Wat je zegt, wordt op je iPhone omgezet en gaat nergens heen.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Zo kan Melo een plaatje dat het voor je maakte in Foto's zetten, alleen als jij op Bewaar in Foto's tikt.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Zo kan Melo een foto voor je terugvinden, zoals die van een bon. Melo bekijkt je foto's op je iPhone en stuurt ze nergens heen.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Zo kan Melo herinneringen zetten die jij goedkeurt. Ze blijven op je iPhone.</string>
+	<key>NSSupportsLiveActivities</key>
+	<true/>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>audio</string>
+		<string>processing</string>
+	</array>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>Laadachtergrond</string>
+		<key>UIImageName</key>
+		<string>KameloLogo</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+</dict>
+</plist>

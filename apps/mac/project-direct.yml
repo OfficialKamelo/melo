@@ -1,0 +1,77 @@
+# Melo voor Mac, de versie van kamelo.eu (23 okt 2026). Alles uit project.yml, plus wat alleen buiten de App Store mag:
+# geen zandbak en meelezen (MELO_DIRECT, Melo-direct.entitlements) en automatische updates met Sparkle (Updates.swift;
+# De maker: "bouw eerst automatische updates in"). De App Store-versie (project.yml, winkel.sh) krijgt hier niets van mee:
+# een eigen updater mag niet in de Mac App Store.
+# Maken: xcodegen generate --spec project-direct.yml (bouw-direct.sh en winkel-direct.sh doen dat).
+include: [project.yml]
+packages:
+  Sparkle:
+    url: https://github.com/sparkle-project/Sparkle
+    exactVersion: 2.10.0
+  # Gemma 4 E4B op deze Mac (Gemma.swift, 27 okt): dezelfde versies als het proefwerk van 17 okt (melo-ios geparkeerd/lokale-ai-17okt).
+  MLXSwiftLM: { url: https://github.com/ml-explore/mlx-swift-lm, revision: 38d14938da9cd58fc1e693229ba8a03813f3e147 }   # 3.32.3 + 18 commits t/m #654: EmbeddingGemma in twee richtingen (10 nov, Mijn mappen)
+  SwiftHuggingFace: { url: https://github.com/huggingface/swift-huggingface, from: 0.9.0 }
+  SwiftTransformers: { url: https://github.com/huggingface/swift-transformers, from: 1.3.0 }
+  # Het eigen beeldmodel (6 nov, EigenBeeld.swift): FLUX.2 [klein] 4B op MLX. Apache-2.0; deelt mlx-swift (0.32.3) en
+  # swift-transformers met Gemma.
+  # 2.1.0 staat in Pakketten/ met twee kleine reparaties voor mlx-swift 0.32 (Pakketten/flux-2-swift-mlx/WIJZIGINGEN.md).
+  Flux2Swift: { path: Pakketten/flux-2-swift-mlx }
+  # Spraak naar tekst met Voz voor dicteer overal (9 nov, VozOor.swift): Parakeet 0.6B van Desert Ant, zoals op de iPhone.
+  DesertAnt: { url: https://github.com/Desert-Ant-Labs/desert-ant-core, exactVersion: 4.3.0 }
+  # De natuurlijke stem (10 nov, Supertonic.swift): Supertonic 3 op ONNX Runtime (MIT), zoals op de iPhone. Alleen in deze
+  # bouw; de App Store-bouw (project.yml) heeft het niet en leest voor met de stem van Apple (SupertonicModel.beschikbaar).
+  OnnxRuntime: { path: Pakketten/onnxruntime-swift-package-manager }   # de repo van Microsoft bestaat niet meer (18 nov): kopie van 1.20.0, zie HERKOMST.md (zoals melo-ios ff1f7a1)
+targets:
+  Melo:
+    sources:
+      - Updates.swift  # Sparkle: één keer per dag kijken op kamelo.eu/mac/appcast.xml, ondertekend met EdDSA
+      - MCP.swift      # MCP-servers als connectors, proef (5 nov): tools voor Gemma 4
+      - Gemma.swift    # Gemma 4 E4B op deze Mac: ophalen, laden, Melo's tools (keuze in Instellingen, 27 okt)
+      - Herkenner.swift    # EmbeddingGemma: waar gaat je vraag over (altijd aan, 0,2 GB), 10 nov
+      - Veiligheid.swift   # Qwen3Guard: klein veiligheidsfilter (altijd aan, 0,3 GB), 10 nov
+      - MijnMappen.swift      # Mijn mappen: lezen, knippen, EmbeddingGemma + FTS5 in één SQLite, zoeken (10 nov)
+      - MijnMappenMelo.swift  # Mijn mappen in Melo voor Mac: mappen, FSEvents, bron onder het antwoord
+      - MijnMappenChat.swift  # bij je vraag: stukken, bronnen, filter, phishing en de vier leestools (zelfde als melo-ios)
+      - MijnMappenScherm.swift # Instellingen › Mijn mappen
+      - Specialisten.swift # Melo kiest per vraag: Alledaagse dingen, Moeilijk redeneren, Wiskunde (Phi-4), 10 nov
+      - Afmelden.swift # nieuwsbrieven afmelden zoals Gmail › Abonnementen (3 nov)
+      - NaarApps.swift # bij de eerste start uit Downloads of een DMG: "Zet Melo in Apps?" (27 okt)
+      - EigenBeeld.swift # het eigen beeldmodel: foto-echt en tekst in beeld, FLUX.2 klein 4B (6 nov)
+      - Dicteren.swift     # dicteer overal: Fn vasthouden, praten, loslaten, nette tekst in elke app (9 nov)
+      - DicteerToets.swift # welke toets, en wanneer dat begint of niet telt (los te toetsen: toets-dicteren.sh)
+      - VozOor.swift       # Voz als oor op deze Mac (zoals App/VozOor.swift op de iPhone)
+      - Opschonen.swift    # gedicteerde tekst netjes (zelfde bestand als Gedeeld/Opschonen.swift op de iPhone)
+      # De NSFW-classifier voor het eigen beeldmodel (Falconsai/nsfw_image_detection, Apache-2.0, 82 MB). Niet in git: maak
+      # hem met zet-nsfw-om.sh (bouw-direct.sh stopt als hij ontbreekt).
+      # Uit in de site-versie (MELO_ZONDER_PLAATJES, 10 nov): 82 MB past niet op kamelo.eu en Plaatjes gaat nog niet uit.
+      # - { path: Modellen/NSFW.mlpackage, buildPhase: resources }
+    dependencies:
+      - package: Sparkle
+      - { package: MLXSwiftLM, product: MLXLLM }
+      - { package: MLXSwiftLM, product: MLXGuidedGeneration }   # afgedwongen JSON voor de takenmotor (17 nov)
+      - { package: MLXSwiftLM, product: MLXEmbedders }   # EmbeddingGemma, Herkenner.swift (10 nov)
+      - { package: MLXSwiftLM, product: MLXLMCommon }
+      - { package: MLXSwiftLM, product: MLXHuggingFace }
+      - { package: SwiftHuggingFace, product: HuggingFace }
+      - { package: SwiftTransformers, product: Tokenizers }
+      - { package: Flux2Swift, product: Flux2Core }
+      - { package: Flux2Swift, product: FluxTextEncoders }
+      - { package: DesertAnt, product: Voz }
+      - { package: OnnxRuntime, product: onnxruntime }
+    settings:
+      base:
+        CODE_SIGN_ENTITLEMENTS: Melo-direct.entitlements
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: $(inherited) MELO_DIRECT MELO_WHATSAPP MELO_ZONDER_PLAATJES   # WhatsApp: WhatsApp.swift
+    info:
+      path: Info-direct.plist
+      properties:
+        # Waar Melo kijkt of er een nieuwe versie is. Sparkle stuurt daarbij niets over je Mac mee (SUEnableSystemProfiling
+        # staat uit); kamelo.eu logt niets (huisregel).
+        SUFeedURL: https://kamelo.eu/mac/appcast.xml
+        # Publieke sleutel: Melo installeert alleen een update die met de geheime sleutel van Kamelo is ondertekend
+        # (die staat in de sleutelhanger van de Mac van de maker, account kamelo-melo; nooit in git).
+        SUPublicEDKey: yNoo7WA3jkhZY5sePsSlSwADG73FgtJtkeIycw33Fjk=
+        SUEnableAutomaticChecks: true
+        SUAutomaticallyUpdate: true
+        SUEnableSystemProfiling: false
+        SUScheduledCheckInterval: 14400   # elke 4 uur (27 okt; was 1 dag)

@@ -1,0 +1,14 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "Para que só você possa ver e apagar o que o Melo sabe sobre você.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Para que o Melo possa adicionar ao seu calendário os eventos que você aprovar.";
+"NSCalendarsFullAccessUsageDescription" = "Para que o Melo veja quando você tem tempo. Seu calendário fica no seu iPhone.";
+"NSRemindersFullAccessUsageDescription" = "Para que o Melo possa criar os lembretes que você aprovar. Eles ficam no seu iPhone.";
+"NSCameraUsageDescription" = "Para que você possa tirar uma foto e perguntar ao Melo sobre ela. A foto fica no seu iPhone.";
+"NSContactsUsageDescription" = "Para que o Melo possa dizer quando é o aniversário de alguém ou procurar o número ou endereço quando você pedir. Seus contatos ficam no seu iPhone.";
+"NSPhotoLibraryUsageDescription" = "Para que o Melo possa encontrar uma foto para você, como a de um recibo. O Melo olha suas fotos no iPhone e não as envia para lugar nenhum.";
+"NSLocationWhenInUseUsageDescription" = "Para que o Melo calcule quanto tempo demoras a chegar ou te diga o tempo onde estás. Só a Apple recebe a localização, não a Kamelo.";
+"NSAppleMusicUsageDescription" = "Para que o Melo possa tocar músicas da sua biblioteca quando você pedir.";
+"NSMicrophoneUsageDescription" = "Para que você possa falar com o Melo. O que você diz vira texto no seu iPhone e não vai para lugar nenhum.";
+"NSAlarmKitUsageDescription" = "Para que a Melo defina um alarme quando você pedir.";
+"NSHomeKitUsageDescription" = "Para que o Melo ligue ou desligue as tuas luzes quando pedires, só depois de tocares em Sim.";

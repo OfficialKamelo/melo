@@ -1,0 +1,22 @@
+/* Teksten van de App Intents (App/Intenties.swift, Widget/NieuweVraag.swift; top 5, 22 okt 2026). De sleutel is het Engels. */
+"New question for Melo" = "New question for Melo";
+"Opens Melo with an empty question." = "Opens Melo with an empty question.";
+"Ask Melo" = "Ask Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Ask Melo something. Melo answers right here, on the device.";
+"Question" = "Question";
+"What do you want to ask Melo?" = "What do you want to ask Melo?";
+"Ask Melo ${vraag}" = "Ask Melo ${vraag}";
+"What's on today" = "What's on today";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device.";
+"New question" = "New question";
+/* Melo-taken (Plus, App/TakenIntents.swift). */
+"Do my Melo tasks" = "Do my Melo tasks";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time.";
+"Do a Melo task" = "Do a Melo task";
+"Melo does this task now, on the device." = "Melo does this task now, on the device.";
+"Task" = "Task";
+"New Melo task" = "New Melo task";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Give Melo a task, like every morning at 7:30: what’s on today?";
+"Melo task" = "Melo task";
+"Do my tasks" = "Do my tasks";
+"New task" = "New task";

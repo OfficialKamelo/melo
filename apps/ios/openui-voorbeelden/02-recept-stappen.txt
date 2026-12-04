@@ -1,0 +1,8 @@
+Pannenkoeken voor vier personen. Laat het beslag even rusten, dan worden ze luchtiger.
+
+```openui-lang
+root = Kaarten([recept])
+recept = Kaart("Pannenkoeken", [boodschappen, bereiden], "Voor 4 personen")
+boodschappen = Lijst(["250 g bloem", "500 ml melk", "2 eieren", "Snufje zout", "Boter om te bakken"])
+bereiden = Stappen(["Doe de bloem en het zout in een kom.", "Klop de eieren erdoor met de helft van de melk.", "Roer de rest van de melk erbij tot het beslag glad is.", "Laat het beslag 30 minuten rusten.", "Bak de pannenkoeken in een hete pan met een klontje boter."])
+```

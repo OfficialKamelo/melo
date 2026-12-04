@@ -1,0 +1,33 @@
+/* Teksten van de App Intents (App/Intenties.swift, Widget/NieuweVraag.swift; top 5, 22 okt 2026). De sleutel is het Engels. */
+"New question for Melo" = "Nieuwe vraag aan Melo";
+"Opens Melo with an empty question." = "Opent Melo op een nieuwe vraag.";
+"Ask Melo" = "Vraag Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Vraag Melo iets. Melo antwoordt hier, op het toestel.";
+"Question" = "Vraag";
+"What do you want to ask Melo?" = "Wat wil je Melo vragen?";
+"Ask Melo ${vraag}" = "Vraag Melo ${vraag}";
+"What's on today" = "Wat staat er vandaag";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo zegt wat er vandaag in je agenda staat en wanneer je tijd hebt. Je agenda blijft op het toestel.";
+"New question" = "Nieuwe vraag";
+/* Melo-taken (Plus, App/TakenIntents.swift). */
+"Do my Melo tasks" = "Doe mijn Melo-taken";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo doet de taken die nu klaarstaan, op het toestel. Zet dit in een automatisering om een taak precies op tijd te doen.";
+"Do a Melo task" = "Doe een Melo-taak";
+"Melo does this task now, on the device." = "Melo doet deze taak nu, op het toestel.";
+"Task" = "Taak";
+"New Melo task" = "Nieuwe Melo-taak";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Geef Melo een taak, zoals: elke ochtend om 7:30, wat staat er vandaag?";
+"Melo task" = "Melo-taak";
+"Do my tasks" = "Doe mijn taken";
+"New task" = "Nieuwe taak";
+/* Plaatjes (App/PlaatjeOveral.swift, 6 nov). */
+"Make a picture with Melo" = "Maak een plaatje met Melo";
+"Melo makes a picture on your phone. Nothing goes to a server. Melo opens for a moment, because pictures are only made with the app in front." = "Melo maakt een plaatje op je telefoon. Er gaat niets naar een server. Melo opent even, want plaatjes maakt je telefoon alleen met de app vooraan.";
+"Picture of" = "Plaatje van";
+"Style" = "Stijl";
+"Make a picture of ${onderwerp} in ${stijl}" = "Maak een plaatje van ${onderwerp} als ${stijl}";
+"Animation" = "Animatie";
+"Illustration" = "Illustratie";
+"Sketch" = "Schets";
+"Photo" = "Foto";
+"Make a picture" = "Maak een plaatje";

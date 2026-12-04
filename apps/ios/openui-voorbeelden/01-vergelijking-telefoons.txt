@@ -1,0 +1,9 @@
+De twee toestellen lijken veel op elkaar. Het verschil zit vooral in de accu en de camera.
+
+```openui-lang
+root = Kaarten([vergelijk], vragen)
+vergelijk = Kaart("Toestel A of toestel B", [Vergelijking([a, b])], "Prijzen zijn een indicatie")
+a = Optie("Toestel A", ["Accu haalt makkelijk anderhalve dag", "Scherm van 6,1 inch", "Twee camera's achter"], "Beste accu")
+b = Optie("Toestel B", ["Betere foto's bij weinig licht", "Scherm van 6,7 inch", "Laadt sneller"], "Beste camera")
+vragen = Keuzes(["Welke past bij een klein budget?", "Hoe lang krijgen ze updates?"])
+```

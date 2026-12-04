@@ -1,0 +1,32 @@
+Melo
+Copyright 2026 Kamelo
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The names "Melo" and "Kamelo" and the chameleon logo are not licensed under
+the Apache License. See TRADEMARKS.md.
+
+Third-party code and models
+---------------------------
+The apps include or can download third-party software and models. Their
+licenses are listed in apps/ios/App/Licenties.txt, apps/mac/Licenties.txt and
+apps/*/licenties-modellen.txt. In short:
+
+- Gemma 4 (optional local model, downloaded by the app): Apache License 2.0.
+- EmbeddingGemma and FunctionGemma (downloaded by the app): Gemma Terms of Use,
+  https://ai.google.dev/gemma/terms, including the Gemma Prohibited Use Policy.
+  If you redistribute these models, you must pass these terms on.
+- Phi-4-mini (optional): MIT License.
+- Supertonic 3 voice model: BigScience Open RAIL-M; Supertonic sample code: MIT.
+- ONNX Runtime Swift package (apps/*/Pakketten): MIT License.
+
+No model weights are included in this repository.
+
+Images
+------
+Photos, the onboarding film and the logos and icons of other companies and
+apps are not in this repository. Their licenses do not allow it. The files
+with those names here are plain grey (or white) placeholders, so the apps
+still build. Only the Melo app icon, the chameleon, the orb and the test
+screenshots are our own images; they fall under TRADEMARKS.md where they show
+the Melo or Kamelo brand.

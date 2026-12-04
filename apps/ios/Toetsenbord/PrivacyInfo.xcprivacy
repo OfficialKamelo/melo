@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Privacymanifest van het Melo-toetsenbord (17 okt 2026): geen tracking, geen verzamelde gegevens, geen netwerk,
+     geen volledige toegang. Het leest de woordenlijsten in zijn eigen bundel.
+     21 okt: "vaak gebruikte emoji" staan in de UserDefaults van het toetsenbord zelf (reden CA92.1: alleen voor deze app,
+     op de iPhone). Woorden die je de autocorrectie leert bewaart iOS zelf (UITextChecker). -->
+<plist version="1.0">
+<dict>
+	<key>NSPrivacyTracking</key><false/>
+	<key>NSPrivacyTrackingDomains</key><array/>
+	<key>NSPrivacyCollectedDataTypes</key><array/>
+	<key>NSPrivacyAccessedAPITypes</key>
+	<array>
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key><string>NSPrivacyAccessedAPICategoryUserDefaults</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key><array><string>CA92.1</string></array>
+		</dict>
+	</array>
+</dict>
+</plist>

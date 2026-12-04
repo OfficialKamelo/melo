@@ -1,0 +1,12 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"Ask ${applicationName}" = "${applicationName}に聞く";
+"Ask ${applicationName} something" = "${applicationName}に何か聞く";
+"Ask ${applicationName} a question" = "${applicationName}に質問する";
+"What's on today in ${applicationName}" = "${applicationName}で今日の予定";
+"${applicationName}, what's on today" = "${applicationName}、今日の予定は";
+"My day in ${applicationName}" = "${applicationName}での私の一日";
+"New question in ${applicationName}" = "${applicationName}で新しい質問";
+"Open ${applicationName} chat" = "${applicationName}のチャットを開く";
+"Do my ${applicationName} tasks" = "${applicationName}のタスクを実行";
+"New ${applicationName} task" = "新しい${applicationName}タスク";
+"Give ${applicationName} a task" = "${applicationName}にタスクを渡す";

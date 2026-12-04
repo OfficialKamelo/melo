@@ -1,0 +1,6 @@
+Ik heb de afspraak klaargezet. Kijk even of de tijd klopt voordat je hem toevoegt.
+
+```openui-lang
+root = Kaarten([afspraak])
+afspraak = Actie("agenda", "Tandarts", "dinsdag 10:30")
+```

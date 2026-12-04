@@ -1,0 +1,15 @@
+/* Zinnen voor Siri en Spotlight (App/Intenties.swift, MeloSnelkoppelingen). */
+"Ask ${applicationName}" = "Ask ${applicationName}";
+"Ask ${applicationName} something" = "Ask ${applicationName} something";
+"Ask ${applicationName} a question" = "Ask ${applicationName} a question";
+"What's on today in ${applicationName}" = "What's on today in ${applicationName}";
+"${applicationName}, what's on today" = "${applicationName}, what's on today";
+"My day in ${applicationName}" = "My day in ${applicationName}";
+"New question in ${applicationName}" = "New question in ${applicationName}";
+"Open ${applicationName} chat" = "Open ${applicationName} chat";
+/* Melo-taken (Plus, App/TakenIntents.swift). */
+"Do my ${applicationName} tasks" = "Do my ${applicationName} tasks";
+"New ${applicationName} task" = "New ${applicationName} task";
+"Give ${applicationName} a task" = "Give ${applicationName} a task";
+"Make a picture with ${applicationName}" = "Make a picture with ${applicationName}";
+"Draw something with ${applicationName}" = "Draw something with ${applicationName}";

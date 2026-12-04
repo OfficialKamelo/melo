@@ -1,0 +1,6 @@
+Je hebt deze week twee afspraken. De rest van de week is rustig.
+
+```openui-lang
+root = Kaarten([week])
+week = Kaart("Deze week", ["Twee afspraken, verder niets gepland.", Tijdlijn("Maandag kapper", "Donderdag eten met Sanne")])
+```

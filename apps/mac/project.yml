@@ -1,0 +1,453 @@
+# Melo voor Mac als Xcode-project (17 okt 2026: klaar voor de Mac App Store). Maken: xcodegen generate (bouw.sh doet dat).
+# Zelfde bundel-ID als Melo voor iPhone (eu.kamelo.melo): één app in App Store Connect voor iPhone en Mac (universal purchase).
+name: Melo
+options:
+  bundleIdPrefix: eu.kamelo
+  deploymentTarget: { macOS: "26.0" }
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.2"
+    CURRENT_PROJECT_VERSION: "1"
+    DEVELOPMENT_TEAM: XXXXXXXXXX
+    CODE_SIGN_STYLE: Automatic
+    CODE_SIGN_IDENTITY: "Apple Development"
+    ENABLE_HARDENED_RUNTIME: YES
+    DEAD_CODE_STRIPPING: YES
+    ARCHS: arm64
+# Melo Kluis (28 nov): tinfoil-swift exact vastgezet. Onder 1.0 kan elke minor de API breken (README), dus alleen met de hand ophogen.
+packages:
+  Tinfoil:
+    url: https://github.com/tinfoilsh/tinfoil-swift.git
+    exactVersion: 0.9.0-rc.7
+targets:
+  Melo:
+    type: application
+    platform: macOS
+    sources:
+      - App.swift
+      - Instellingen.swift # ⌘, zoals de Claude-app: groepen in de zijbalk, een pagina per onderdeel (5 nov)
+      - MeloOrb.swift      # de orb naast "Melo denkt na…": kleurt mee met wat Melo doet (14 nov, gelijk aan melo-ios Gedeeld/MeloOrb.swift)
+      - Beweging.swift     # één bron voor beweging: snel, groei, rust (23 nov, gelijk aan melo-ios Gedeeld/Beweging.swift)
+      - MeloKleur.swift    # de kleuren van de borden van 23 nov, licht en donker (gelijk aan melo-ios App/MeloKleur.swift)
+      - OpenUILang.swift   # OpenUI Lang lezen (2 dec, thesysdev/openui 2d9a646f0018, MIT); gelijk aan melo-ios App/OpenUILang.swift
+      - MeloUICatalogus.swift # de vaste kaarten voor OpenUI (gelijk aan melo-ios App/)
+      - MeloUIAntwoord.swift  # tekst + kaarten van één antwoord, platte tekst voor kopiëren (gelijk aan melo-ios App/)
+      - MeloUIPrompt.swift    # gemaakt door maak-openui-prompt.sh (gelijk aan melo-ios App/)
+      - MeloUIVlak.swift      # de kaarten in SwiftUI (gelijk aan melo-ios App/)
+      - MeloStappen.swift     # Wat Melo doet: de stappen van één vraag (2 dec, gelijk aan melo-ios App/)
+      - MeloStappenVlak.swift # de live regel en "4 stappen · 6 s" (gelijk aan melo-ios App/)
+      - MeloStappenBewaard.swift # de stappen bewaard bij het bericht (gelijk aan melo-ios App/)
+      - Streepjes.swift       # geen gedachtestreepjes in antwoorden: het vangnet (2 dec, gelijk aan melo-ios App/)
+      - GoedkeuringRegels.swift  # welke actie een kaart vraagt, de kop en Nee/Ja (gelijk aan melo-ios Gedeeld/GoedkeuringRegels.swift)
+      - Bezig.swift        # wat Melo al deed terwijl hij werkt (gelijk aan melo-ios App/Bezig.swift)
+      - Bon.swift          # de bon met Zet terug en de balk van 8 seconden (gelijk aan melo-ios App/Bon.swift)
+      - StartDag.swift    # het startscherm: datum, groet, één kaart over je dag, drie knoppen (gelijk aan melo-ios App/StartDag.swift)
+      - MailTerug.swift   # wat de bon onthoudt en hoe het terug kan (uit Melo.swift)
+      - Groei.swift        # wat je aanklikt groeit uit tot het nieuwe scherm (15 nov)
+      - EerderZoeken.swift # Melo zoekt in eerdere gesprekken bij "weet je nog" (22 nov, gelijk aan melo-ios Gedeeld/EerderZoeken.swift)
+      - StrakKeuze.swift   # Jouw AI en Abonnement zoals Notion (canvas v107, 29 nov), gelijk met melo-ios App/StrakKeuze.swift
+      - MacOnboarding.swift # de onboarding uit het canvas Melo strakker, Mac 1-5 (29 nov), alleen met -welkom
+      - { path: Onboarding, type: folder, buildPhase: resources }   # orb, foto en de twee films van de onboarding
+      - EersteStart.swift  # de eerste start: binnen 30 seconden één echte taak (17 nov, port van melo-ios onboarding)
+      - MeloToegang.swift  # de toestemmingen op één plek, tegels en "staat uit" met Zet aan (17 nov)
+      - ProEenKeer.swift   # Melo Pro één keer na de eerste taak; alleen met MELO_PLUS (17 nov)
+      - TaalRegio.swift    # taal en land: pil op het welkomscherm en in Instellingen › Algemeen (17 nov)
+      - MeloRegio.swift    # het land van Melo: zoeken en connectors volgen het (17 nov)
+      - NieuwInMelo.swift  # "Nieuw in Melo" na een update en TipKit op de Mac (17 nov)
+      - FunctieTips.swift  # de tips van de iPhone ook op de Mac, als popover, één tegelijk (17 nov)
+      - Kolom.swift        # iconenkolom, kameleontje, balkje boven de invoer, AI-kiezer, praatknop (5 nov, zoals Codex)
+      - Gesprekken.swift   # gesprekken blijven staan, versleuteld op deze Mac (24 okt)
+      - Mappen.swift       # Melo zet een gesprek zelf in de passende map (26 okt)
+      - Meldingen.swift    # rechtsboven: de bel en je profiel (26 okt)
+      - StartTegels.swift  # startscherm met zes fototegels (canvas Melo strakker, 29 nov)
+      - Startscherm.swift  # leeg gesprek: begroeting, kaarten, Vandaag, knop Zoeken (24 okt)
+      - Ochtend.swift      # Je ochtend: regels voor mail en delen, gelijk aan melo-ios Gedeeld/Ochtend.swift (18 nov)
+      - JeOchtend.swift    # Je ochtend: het scherm, bovenaan in de zijbalk (18 nov)
+      - Patronen.swift     # je ritme, alleen de regels (gelijk aan melo-ios Gedeeld/Patronen.swift; Automatiseren gebruikt ze)
+      - Automatiseren.swift # vraag je iets vaak: "Zal ik dit elke ochtend doen?" (29 nov, gelijk aan melo-ios Gedeeld/Automatiseren.swift)
+      - AutomatiseerKaart.swift # de kaart en wie de klus aanzet (29 nov)
+      - Ochtendnieuws.swift # Je nieuws: interesses, kiezen op de Mac, ophaalmoment (29 nov, gelijk aan melo-ios Gedeeld/Ochtendnieuws.swift)
+      - Nieuws.swift       # de NOS-feeds lezen (29 nov, uit melo-ios App/Nieuws.swift)
+      - JeNieuws.swift     # Je nieuws: de pagina, Interesses kiezen, Meer lezen, Aanpassen (29 nov)
+      - StartWidgets.swift # leeg gesprek: groet en widgets Agenda, Weer, Herinneringen, zoals de iPhone (14 nov)
+      - TreinKaart.swift   # NS-ritten als kaart, kiezen, herinnering om te gaan, trein in de gaten houden (14 nov, zoals de iPhone)
+      - VluchtKaart.swift  # vlucht als instapkaart met Volg (agenda + adsb.lol) (14 nov, zoals de iPhone)
+      - Vlucht.swift       # vluchten herkennen en volgen, regels zonder netwerk (gelijk aan melo-ios Gedeeld/Vlucht.swift)
+      - Dringend.swift     # welke meldingen door een Focus heen mogen (gelijk aan melo-ios Gedeeld/Dringend.swift)
+      - KaartTaal.swift    # kaarten in de taal van de vraag (gelijk aan melo-ios Gedeeld/KaartTaal.swift)
+      - ContactKaart.swift # iemand uit Contacten als kaart onder het antwoord: Bel, WhatsApp, Route, Kopieer (14 nov, zoals de iPhone)
+      - Interactief.swift # oefentoets en flitskaarten: herkennen, lezen, nakijken (uit melo-ios App/, 14 nov)
+      - InteractiefKaart.swift # de kaart in het antwoord + maken met Gemma (14 nov, zoals de iPhone)
+      - Geld.swift # bankafschrift lezen (csv, CAMT.053), categorieën, vaste lasten, tot je salaris (uit melo-ios Gedeeld/, 14 nov)
+      - GeldScherm.swift # de pagina Geld (14 nov, zoals de iPhone)
+      - PraatGesprek.swift # praten zonder klikken: luisteren, antwoord voorlezen, weer luisteren (14 nov, zoals de iPhone)
+      - Lessen.swift # leren van 👎: de les gaat mee bij een vergelijkbare vraag (14 nov, zoals de iPhone)
+      - Allergie.swift # allergieën herkennen, onthouden en meegeven bij eten (uit melo-ios Gedeeld/, 14 nov)
+      - Vorm.swift         # invoer die tijdens het typen een kaart wordt en de kaarten van plannen
+      - Ruimte.swift       # vaste ruimtes 4/8/16/32/48: wat bij elkaar hoort staat dichter bij elkaar (15 nov)
+      - Voorstellen.swift  # Melo meldt zich zelf: botsingen, vluchten, pakketjes, abonnementen, Ja / Niet doen (26 okt)
+      - MeloMenu.swift     # de menubalk volgens de Apple-richtlijnen (25 okt)
+      - Melo.swift
+      - SnelheidProef.swift  # -snelheidProef: tijd tot het eerste woord (29 nov)
+      - GezinLeeftijd.swift  # wie 18 wordt in een gezin: eigen Pro, ouders zien niets meer (30 nov)
+      - GeheugenKaart.swift  # Geheugen als kaart (canvas v167, 29 nov)
+      - GeheugenGroepen.swift  # het nieuwe Geheugen: groepen, bron, zoeken (canvas v181, 1 dec)
+      - GeheugenNieuw.swift  # het nieuwe Geheugen: het scherm (canvas v181, 1 dec)
+      - ImportKort.swift  # import kort samengevat door het model in de kluis (1 dec)
+      - GeheugenRegels.swift  # onthoud dit niet, einddatum, klopt dit nog (1 dec)
+      - GeheugenOnderwerpen.swift  # onderwerpen per groep voor de kaart (1 dec)
+      - GeheugenZoomKaart.swift  # de kaart met inzoomen (canvas v185, 1 dec)
+      - AIExport.swift  # Export van ChatGPT/Claude als zip in je geheugen (30 nov)
+      - Uitleg.swift  # Visuele antwoorden bij huiswerk (30 nov)
+      - UitlegKaart.swift
+      - TaakModel.swift
+      - Rooster.swift  # Schoolrooster via de agenda-link (30 nov)
+      - RoosterKaart.swift
+      - Zoekbewijs.swift  # het Pro-bewijs in de sleutelhanger (29 nov, pen test)
+      - KluisToegang.swift  # Melo Cloud: abonnement of TestFlight-proef naar een bewijs bij de relay (2 dec)
+      - Antwoordvorm.swift  # de vorm van een antwoord kiest het model zelf, zoals Claude (2 dec)
+      - SnelAntwoord.swift  # "wat kan je" en een groet meteen, zonder model (29 nov)
+      - Hulplijn.swift     # de hulplijn en het noodnummer per land (15 nov, zelfde bestand als melo-ios Gedeeld/)
+      - Schuiven.swift     # waar een gesprek heen schuift: een antwoord begint bovenaan, zelf scrollen wint (16 nov, zelfde als melo-ios Gedeeld/)
+      - OpenVraag.swift      # een kort antwoord op een vraag van de app wordt weer een hele vraag (13 nov)
+      - Gespreksvorm.swift   # gesprekken als een gesprek: geen lijst tenzij gevraagd, bedankjes op het snelste model (14 nov)
+      - PlaatjeVraag.swift # plaatjes maken: "maak een plaatje van …" herkennen (6 nov)
+      - Plaatjes.swift     # plaatjes maken op deze Mac met Image Playground van Apple (6 nov)
+      - AIMerk.swift       # gemaakte plaatjes dragen het merk "door AI gemaakt" (EU AI Act art. 50, 15 nov; gelijk aan melo-ios)
+      - BerichtAan.swift     # een bericht aan iemand: afspraak, reistijd en nummer erbij (28 okt)
+      - BerichtAanMac.swift  # idem: Agenda, Contacten, Kaarten en de knoppen WhatsApp, Berichten, Mail
+      - Sessie.swift   # de AI achter een gesprek: Apple, of Gemma als die er is (27 okt)
+      - Plannen.swift  # tools agenda en plan (22 okt, zoals App/Plannen.swift op de iPhone)
+      - BronZin.swift  # de zin uit de brief naast de kaart (6 nov, zoals Gedeeld/BronZin.swift op de iPhone)
+      - Betaaldag.swift  # rekening of brief met een datum wordt een agendakaart (18 nov, zoals Gedeeld/Betaaldag.swift op de iPhone)
+      - Abonnement.swift     # abonnementen uit mail: naam, prijs, verlenging, opzegtermijn (18 nov, zoals Gedeeld/Abonnement.swift)
+      - MailVondsten.swift   # rekeningen en abonnementen in je mail (18 nov, zoals Gedeeld/MailVondsten.swift)
+      - Abonnementen.swift   # de lijst Abonnementen met Zeg op, en de kaart met mailvondsten (18 nov)
+      - Taken.swift        # Melo-taken (Plus, 22 okt): de taak en de stappen (gelijk aan App/Taken.swift op de iPhone)
+      - TakenLijst.swift   # opslag, uitvoeren, Wat Melo deed, meldingen, de wekker zolang Melo loopt
+      - TakenScherm.swift  # de kaart in de chat, de pagina Taken, het menu in de menubalk
+      - NieuweAutomatisering.swift # een nieuwe taak in drie stappen, zoals op de iPhone (5 nov)
+      - TakenIntents.swift # Wat staat er vandaag, Doe mijn taken, Doe taak, Nieuwe taak (Opdrachten, Spotlight, Siri)
+      - Plus.swift         # Melo Plus op de Mac: nog uit (StoreKit komt), -plus alleen in DEBUG
+      - ProGrens.swift     # Free en Pro: grenzen en tellers (17 nov, gelijk aan melo-ios Gedeeld/ProGrens.swift)
+      - WhatsApp.swift     # Melo op WhatsApp, beantwoord door deze Mac (alleen met MELO_WHATSAPP, kamelo.eu-versie)
+      - WhatsAppKluis.swift
+      - WhatsAppZelf.swift # Melo appt jou eerst: je dag, herinneringen, rekeningen (Pro, 24 okt)
+      - RemoteControl.swift # Remote control: je Mac thuis doet het werk, jij appt (Pro, 31 okt)
+      - Taal               # Localizable.strings, AppShortcuts.strings en ServicesMenu.strings per taal (de opdrachten, de dienst)
+      - Talen.swift        # de taal van Melo en L(): alle talen van het model van Apple (27 okt)
+      - Spreektekst.swift  # de natuurlijke stem: getallen, datums en codes in woorden (10 nov, zoals Gedeeld/Spreektekst.swift)
+      - Supertonic.swift   # de natuurlijke stem: Supertonic 3 op ONNX Runtime, ophalen na een vraag (10 nov)
+      - Stembron.swift     # Supertonic of de stem van Apple, en de Voorlezer (10 nov)
+      - SupertonicProef.swift # alleen Debug: de natuurlijke stem meten zonder luidspreker
+      - Licenties.txt      # Supertonic (MIT + OpenRAIL-M) en ONNX Runtime (MIT), Instellingen › Over Melo
+      - Talen              # vertaaltabellen voor L() naast nl en en (maken: python3 vertalen/maak.py mac . in melo-ios)
+      - Geheugen.swift
+      - Sleutelkast.swift  # alle SecItem-aanroepen; in een toets alleen in het geheugen (17 nov)
+      - Vervangen.swift
+      - Ophalen.swift
+      - AllesZoeken.swift  # één zoeker over mail, bestanden, agenda en geheugen (BM25 + exact + vector, RRF; Laya-idee 29 nov)
+      - Samenhang.swift    # kenmerken en verbanden tussen dingen, voor de geheugenkaart (Laya-idee 29 nov)
+      - Voorkeuren.swift   # regels uit je correcties en chatzinnen, met Zet terug (Laya-idee 29 nov)
+      - KlaarKaart.swift   # antwoord al klaar voor een goedgekeurde mail; Ja = concept in Mail (Laya-idee 29 nov)
+      - VoorkeurKaart.swift # de kaart Nee / Ja en de bon "Onthouden als regel" (29 nov)
+      - SamenhangVullen.swift # vult SamenhangOpslag na elke ronde mail en agenda van Voorstellen (29 nov)
+      - Samenvoegen.swift
+      - GegevensWissen.swift # Instellingen → Privacy → Delete data: alles van jou van deze Mac (28 okt)
+      - OverJouBron.swift  # bron en gevoelig per feit, gesprek zonder Over jou (top 5, 22 okt)
+      - OverJouKnoppen.swift
+      - Sneltoets.swift     # één toets van je vraag af (Carbon RegisterEventHotKey, geen toegankelijkheidsrechten)
+      - VraagVenster.swift  # het kleine vraagvenster van de sneltoets en de dienst
+      - Dienst.swift        # Diensten → Vraag Melo voor geselecteerde tekst
+      - VraagIntent.swift   # Vraag Melo in Opdrachten en Spotlight (App Shortcut)
+      - Overnemen.swift  # overnemen uit ChatGPT, Claude of Gemini (zelfde bestand als App/Overnemen.swift op de iPhone)
+      - MeloGezicht.swift
+      - Formules.swift  # formules in antwoorden (zelfde bestand als App/Formules.swift op de iPhone)
+      - Icoontjes.swift # lijn-icoontjes bij kopjes in antwoorden (zelfde bestand als App/Icoontjes.swift op de iPhone, 9 nov)
+      - Brug.swift      # de vraag uit de extensie (zelfde bestand als in melo-brug en de Safari-extensie)
+      - Browsers.swift  # Instellingen → Browsers
+      - Zoeken.swift    # zoeken op het web, standaard uit: met Pro via de relay (Brave), anders zelf
+      - DuckDuckGo.swift # zelf zoeken vanaf de Mac, zonder relay (27 okt)
+      - ZoekKaart.swift
+      - Kennis.swift    # nagekeken kennis per onderwerp uit chat/kennis.js (één bron met de extensie, 22 okt)
+      - Schrijfstijl.swift  # per vraag een aanwijzing voor de schrijfstijl (zoals June, 22 okt; gelijk aan Gedeeld/Schrijfstijl.swift)
+      - Koppelingen.swift # Contacten, Foto's, Kaarten en Muziek op deze Mac (27 okt)
+      - Rit.swift # van A naar B op een tijd via Kaarten (9 nov; zelfde bestand als Gedeeld/Rit.swift op de iPhone)
+      - ConnectorsOverzicht.swift # alle connectors op één pagina, zoals de Plug-ins van Codex (5 nov)
+      - TreinRit.swift    # één treinrit van NS (5 nov, zelfde bestand als melo-ios Gedeeld/)
+      - MailRegels.swift  # labels voor mail van Outlook (5 nov, zelfde bestand als melo-ios Gedeeld/)
+      - AgendaKiezer.swift # in welke agenda een nieuwe afspraak komt (5 nov, zelfde bestand als melo-ios Gedeeld/)
+      - Herkomst.swift    # tekst van buiten stuurt geen stappen (CaMeL, 5 nov, zelfde bestand als melo-ios Gedeeld/)
+      - Connectors.swift  # Outlook: je mail rechtstreeks bij Microsoft, gelezen op deze Mac (2 nov)
+      - Google.swift      # Google Agenda en Google Drive: één Google-login, alleen lezen (17 nov)
+      - MailPeriode.swift # mail uit een tijdvak, overzicht in groepen (15 nov, zelfde bestand als melo-ios Gedeeld/)
+      - BestandActies.swift # OneDrive en Dropbox na jouw ja (15 nov, zelfde bestand als melo-ios Gedeeld/)
+      - GitHubActies.swift  # GitHub na jouw ja (15 nov, zelfde bestand als melo-ios Gedeeld/)
+      - AgendaActies.swift # agenda en taken na jouw ja (15 nov, zelfde bestand als melo-ios Gedeeld/)
+      - MailActies.swift  # mail ordenen na jouw ja: Outlook en Mail.app naar Ongewenst (15 nov, zoals melo-ios Gedeeld/)
+      - Oordeel.swift     # goed of slecht onder een antwoord, alleen op deze Mac (28 okt; gelijk aan melo-ios Gedeeld/)
+      - Artefacten.swift  # wat Melo maakte, uit je gesprekken (28 okt; gelijk aan melo-ios Gedeeld/)
+      - ArtefactenPagina.swift # Artefacten in de zijbalk (28 okt)
+      - Spraak.swift      # praten met Melo en voorlezen, op deze Mac (27 okt)
+      - MeloNaam.swift    # "Mello" wordt Melo na spraakherkenning (9 nov)
+      - Stem.swift        # de beste stem die er staat, nooit Eloquence (9 nov, zoals Gedeeld/Stem.swift op de iPhone)
+      - Voorlezen.swift   # wat Melo hardop zegt: geen opmaak, emoji of links, pauzes tussen kopje en punt (9 nov)
+      - Opname.swift      # een opname uitschrijven en samenvatten, op deze Mac (28 okt)
+      - FotoBekijken.swift # gevonden foto's groot openen, bewaren, delen, slepen, in Foto's (28 okt)
+      - Rekenen.swift   # de tool reken: het model kiest, de app rekent (zelfde bestand als Gedeeld/Rekenen.swift op de iPhone)
+      - Nakijken.swift  # nakijken van antwoorden en lange teksten (test 22 okt)
+      - Bijlage.swift   # een afbeelding bij je vraag: de +, ⌘V en slepen
+      - PadInTekst.swift # een schermafbeelding op het invoerveld gesleept of geplakt: pad wordt bijlage (27 okt)
+      - Beeld.swift     # afbeeldingen lezen met Vision op de Mac (zelfde bestand als Gedeeld/Beeld.swift op de iPhone)
+      - Documenten.swift  # meer pagina's en PDF's: lezen, tellen, samenvatten (top 5, 22 okt)
+      - Antwoord.swift    # antwoorden op een bericht om uit te kiezen (your-ai, 22 okt; gelijk aan Gedeeld/Antwoord.swift op de iPhone)
+      - Meelezen.swift    # WhatsApp, Berichten, Slack, Mail lezen na ⌃⌥M (alleen kamelo.eu-versie, MELO_DIRECT)
+      - Facturen.swift    # facturen ordenen in een map die jij kiest (your-ai, 23 okt)
+      - Budget.swift      # bankafschrift (.csv) uitrekenen (your-ai, 22 okt; gelijk aan Gedeeld/Budget.swift op de iPhone)
+      - Oplichting.swift  # oplichting herkennen zonder model, ook in screenshots (13 nov; gelijk aan de iPhone)
+      - ICloudRegels.swift # iCloud-sync: samenvoegen van geheugen en Melo-map (12 nov; gelijk aan de iPhone)
+      - ICloudOpslag.swift # iCloud-sync: lezen en schrijven in iCloud, alleen als je het aanzet (gelijk aan de iPhone)
+      - ICloudSync.swift   # iCloud-sync: de schakelaar in Privacy (standaard uit) en wanneer er gesynchroniseerd wordt
+      - Webkoppeling.swift # links naar kamelo.eu/open openen Melo (12 nov; gelijk aan de iPhone)
+      - Betalen.swift     # rekening: bedrag, termijn, rekening en kenmerk boven het antwoord (23 okt; gelijk aan de iPhone)
+      - Zelftoets.swift  # leeg, behalve in zandbak-toets.sh (-D ZELFTOETS)
+      - Winkelfotos.swift  # leeg, behalve in winkelfotos.sh (-D WINKELFOTOS)
+      - MeloMap.swift         # de Melo-map: één map waarin Melo werkt, vaste indeling (11 nov)
+      - MeloMapMelo.swift     # wat Melo maakt komt erin; tools maak_bestand, maak_map, wijzig_in_melo_map
+      - Notitie.swift         # notities herkennen en Markdown schrijven (13 nov, zelfde als melo-ios Gedeeld/Notitie.swift)
+      - AppleNotities.swift   # de AppleScript-teksten voor Notities (13 nov)
+      - NotitiesMac.swift     # "zet dit in mijn notities": Notities (map Melo) of de Melo-map, Ongedaan maken (13 nov)
+      - MailAppleScript.swift # Mail.app: de scripts (lezen en concept, nooit versturen), 13 nov
+      - MailMac.swift         # Mail.app in het gesprek: selectie, laatste van, vandaag, beantwoord als concept (13 nov)
+      - MailOrdenenMac.swift  # mail ordenen in het gesprek: afvinken, nakijken, Zet terug in Inbox (15 nov)
+      - AgendaOrdenenMac.swift  # agenda en taken in het gesprek: uitnodigingen, vrij moment, To Do (15 nov)
+      - AppleMuziek.swift # Apple Music via MusicKit: speel, playlist, wat luister ik; toestemming alleen na een tik (17 nov, gelijk aan melo-ios Gedeeld/)
+      - ConnectorRegio.swift # de volgorde van de connectors per land, zes boven Meer (17 nov, gelijk aan melo-ios Gedeeld/)
+      - ChatRoute.swift  # de routebeslissing van mail, agenda, taken, GitHub en bestanden, zonder scherm (16 nov)
+      - KoppelKaart.swift # de kaart "Koppel <connector>": stand en stroom, zonder scherm (17 nov, gelijk aan melo-ios Gedeeld/)
+      - KoppelKaartView.swift # de kaart zelf en de koppeling achter Koppel (17 nov)
+      - Intentie.swift  # intentie eerst: de soorten gegevens en acties, gelijk met melo-ios Gedeeld/Intentie.swift (16 nov)
+      - RouteModelGemma.swift  # Gemma als terugval voor de route, alleen lezen of één vraag (16 nov)
+      - BestandOrdenen.swift  # bestanden en GitHub in het gesprek: afvinken, nakijken, terugzetten (15 nov)
+      - Stappen.swift         # "Bezig geweest 2m · 7 stappen" onder een antwoord (12 nov)
+      - Goedkeuring.swift     # de Doe het-kaart vóór versturen, verwijderen of overschrijven (12 nov)
+      - JouwRegels.swift      # jouw regels voor Melo, apart van Over jou, met status en geschiedenis (15 nov, gelijk aan melo-ios Gedeeld/)
+      - MLXVeilig.swift       # MLX laat Melo nooit crashen: eigen ErrorHandler (15 nov, gelijk met de iPhone)
+      - ModelBudget.swift     # hoeveel taalmodellen tegelijk op deze Mac: de helft van het geheugen (15 nov)
+      - Poort.swift           # de harde controle vóór elke actie die iets verandert, Geheim en KluisUitkomst (15 nov, gelijk aan melo-ios Gedeeld/)
+      - Buitenschoon.swift    # onzichtbare tekens en verborgen HTML uit tekst van buiten (28 nov, pen test)
+      - Antwoordlinks.swift   # links in een besmet gesprek alleen als het adres in jouw woorden of de bron stond (28 nov)
+      - Uitgang.swift         # wat het toestel verlaat: geen geheimen, niet te veel, geen adres van buiten (28 nov)
+      - Veldinvoer.swift      # het invoerveld weet wat geplakt of uit een link kwam (28 nov)
+      - Invoerrust.swift      # lange tekst plakken soepel: zwaar werk op de tekst ontdubbeld en buiten de hoofddraad (2 dec)
+      - Vraagveld.swift       # het vraagveld in een eigen klein model, lange tekst als regel erboven (2 dec)
+      - Rekeningcheck.swift   # nep-rekening: een IBAN die Melo niet kent van deze afzender (28 nov)
+      - Geheimfilter.swift    # wachtwoord- en sleutelbestanden herkennen, geheime waarden als ••• (28 nov)
+      - Intentpoort.swift     # Siri en Opdrachten: tekst van buiten, iets doen pas na je ja (29 nov)
+      - BuitenDeApp.swift     # buiten de app: agenda meteen met Terugdraaien, versturen/wissen/betalen na ja, korte tekst (2 dec)
+      - MeloIngang.swift      # één ingang voor Opdrachten, Siri, vraagvenster, Diensten en Fn-dicteren (2 dec)
+      - Startpoort.swift      # alleen jouw eigen woorden starten een taak; geplakte, gedeelde of doorgestuurde tekst niet (17 nov, gelijk aan melo-ios Gedeeld/)
+      - Keurder.swift         # de keurder: geen geheimen, rekeningnummers of inbox naar buiten, verborgen tekst uit mail (28 nov, gelijk aan melo-ios Gedeeld/)
+      - MacKoppeling.swift    # iPhone en Mac koppelen met één scan: QR, koppelverzoek, versleutelde lijn (17 nov, gelijk aan melo-ios Gedeeld/)
+      - MacLijnNet.swift      # de lijn over het lokale netwerk (Bonjour), geen server ertussen (17 nov, gelijk aan melo-ios Gedeeld/)
+      - IPhoneKoppeling.swift # Instellingen › iPhone: QR-blad, luisteren, voorstellen alleen met jouw getekende tik (17 nov)
+      - RegelsScherm.swift    # Instellingen > Regels: wat geldt, + en Eerder met Zet terug (15 nov)
+      - Taakmotor.swift       # de takenmotor: taken kiezen, controleren, uitvoeren via Wereld (12 nov, fase 1)
+      - TaakmotorGemma.swift  # de takenmotor op Gemma 4 E4B en EmbeddingGemma
+      - TaakmodelApple.swift  # Apple Intelligence als model achter de takenmotor (17 nov, TaakModelKeuze)
+      - AltijdKluis.swift     # elk chatantwoord via de kluis of je eigen AI, nooit stil via deze Mac (29 nov, toets-altijdkluis)
+      - Denkplek.swift        # waar Melo denkt: Melo Kluis, eigen Tinfoil, eigen server of toestel (28 nov, toets-denkplek)
+      - EigenServer.swift     # Ollama, LM Studio, llama.cpp of vLLM als denkplek, alleen Mac (28 nov)
+      - KluisLijnTinfoil.swift # Melo Kluis via tinfoil-swift: relay zoek.kamelo.eu/kluis, of je eigen Tinfoil-sleutel (28 nov)
+      - DenkplekApp.swift     # de lijnen, sleutels (Sleutelkast) en de zin over de kluis; aangesloten op de takenmotor (28 nov)
+      - DenkplekMelder.swift  # de zin over de kluis bij het volgende antwoord, één keer (zonder Tinfoil, ook in de toetsen)
+      - Profielen.swift       # meer mensen op één Mac: eigen map, Pro-bewijs en denkplek per profiel (28 nov)
+      - ProfielScherm.swift   # "Wie ben jij?" met Touch ID of code, en Instellingen › Profielen (28 nov)
+      - DenkplekScherm.swift  # Instellingen › Waar Melo denkt, het groene label boven het gesprek en het bewijsblad (28 nov)
+      - Taakvoorstel.swift    # één onveranderlijk, ondertekend actievoorstel voor kaart en uitvoerder (17 nov)
+      - Taakjournaal.swift    # taakjournaal in SQLite: hervatten, één keer uitvoeren (17 nov)
+      # Muse-functies (28 nov, plan "Muse-functies", MUSE-FUNCTIES.md): elk een logica-bestand (alleen Foundation, getoetst) en een scherm.
+      - MuseOpslag.swift      # Bewaarplek: in de app versleuteld (MuseKluis), in een toets in het geheugen
+      - MuseKluis.swift       # de echte plek: KluisLijst in de map van het profiel
+      - MuseVorm.swift        # pagina, kop, rij met haarlijn, tabs als tekst, knop, blad (Grok-regels)
+      - Geschiedenis.swift    # stap 1: geschiedenis van goedkeuringen en de statusregel
+      - AgentPagina.swift     # stap 1/9: de pagina Agent
+      - GesprekZoeken.swift   # stap 2: zoeken in gesprekken, zonder accenten of hoofdletters, niets op schijf
+      - ZoekTreffersLijst.swift # stap 2: treffers in de zijbalk, klik opent het bericht
+      - Ideeen.swift          # stap 3: ideeën per onderwerp, Meer zoals dit / Niet voor mij
+      - IdeeenPagina.swift    # stap 3: de pagina, Wat zit erin, Doe maar, de taakkaart in het gesprek
+      - Feed.swift            # stap 4: feed uit mailkoppen en nieuws, instructie per editie, de tekst van de ochtendkrant
+      - FeedPagina.swift      # stap 4: de pagina Feed, Bespreek, de krant elke ochtend als pdf
+      - Doelen.swift          # stap 5: doelen uit het gesprek, gelijk doel eerst, plan, check-in, reeks
+      - DoelenPagina.swift    # stap 5: de kaart in het gesprek, de pagina Doelen, de melding
+      - Media.swift           # stap 6: de plaatjes in de Melo-map
+      - MediaPagina.swift     # stap 6: tab Media in Artefacten, Bewaar in Foto's na jouw tik
+      - InboxTelt.swift       # stap 7: mail op volgorde, nieuwsbrieven stil, verdacht eruit
+      - InboxSectie.swift     # stap 7: Mail die telt bovenaan de Feed, alleen lezen
+      - Kennismaken.swift     # stap 8: een eigen naam voor Melo (standaard Melo)
+      - NaamKiezer.swift      # stap 8: Instellingen › Algemeen › Naam
+      - Agent.swift           # stap 9: activiteit en sleutels (alleen namen) voor de pagina Agent
+      - RechtenSectie.swift   # stap 10: rechten per koppeling (de regels zelf staan in Poort.swift, Rechten)
+      - Kaartbetalen.swift    # betalen met je kaart (28 nov): regels, invullen, de betaling stap voor stap
+      - BetaalKaart.swift     # de betaalkaart (Weiger / Betaal € X) en Instellingen › Betalen
+      - Gegevensexport.swift  # stap 13: alles wat Melo bewaart als Markdown en JSON
+      - GegevensDownload.swift # stap 13: Instellingen › Privacy › Download je gegevens
+      - Melden.swift          # stap 14: probleem melden: wat weggaat, meldingsnummer
+      - MeldenBlad.swift      # stap 14: het blad in Instellingen › Over Melo
+      - TweeStapTip.swift     # stap 15: tip tweestapsverificatie, één keer per account
+      - TweeStapTipRij.swift  # stap 15: de rij in het blad van een koppeling
+      - WebLiveKaart.swift    # stap 11: live meekijken (Open browser, Stop taak, Neem over), Melo wacht op jou-balk
+      - Tafel.swift           # tafel reserveren van begin tot eind; Mac als uitvoerder komt in stap 3 (17 nov)
+      - Mandje.swift          # geld in centen, mandje met bezorging en statiegeld (17 nov)
+      - TaakWereld.swift      # de echte wereld: Agenda, Herinneringen, Contacten, Mail, Opdrachten, Mee bezig
+      - DoeHetWereld.swift    # elke schrijfactie van de takenmotor eerst Doe het, zoals de iPhone (15 nov)
+      - MotorVoorrang.swift   # wat de app zelf kan gaat vóór de takenmotor (basis-toets 15 nov, zelfde als melo-ios Gedeeld/)
+      - Webregels.swift       # webklusjes: grens, keurder, prijs, opdracht (15 nov, proef; alleen Foundation)
+      - Webzandbak.swift      # de onzichtbare browser (WebKit), eigen opslag, alleen openbaar internet
+      - Webklusjes.swift      # prijzen volgen, facturen ophalen, inloggen
+      - WebklusjesApp.swift   # Doe het, Melo-map, meldingen
+      - Kluis.swift
+      - KluisInvullen.swift
+      - KluisScherm.swift
+      - Termijnen.swift       # termijnen en clausules uitrekenen (zelfde bestand als melo-ios Gedeeld/Termijnen.swift)
+      - Bestanden.swift       # bestanden maken: pdf, Word, PowerPoint, Excel, csv (8 nov; zelfde bestand als melo-ios App/Bestanden.swift)
+      - BestandenPdf.swift    # pdf met CoreText (zelfde bestand als de iPhone)
+      - BestandenOffice.swift # docx, pptx, xlsx in een eigen zip (zelfde bestand als de iPhone)
+      - BestandKaart.swift    # de kaart: Bekijk, Bewaar als…, Toon in Finder, Deel, slepen (Mac)
+      - Bijlagen.swift        # bestanden en klaar-kaarten bij een bewaard gesprek, versleuteld (8 nov, zoals ronde 1 B)
+      - Reizen.swift          # reizen, tafels en kaartjes klaarzetten; jij boekt (zelfde bestand als melo-ios Gedeeld/)
+      - ReisKaart.swift       # de kaarten (uit melo-ios App/, met MacKleuren.swift)
+      - Openingstijden.swift  # openingstijden lezen en rekenen (zelfde bestand als melo-ios Gedeeld/)
+      - OpeningstijdenZoek.swift  # Kaarten, de site van de winkel, OpenStreetMap, DuckDuckGo (uit melo-ios App/)
+      - OpeningstijdenKaart.swift # de lijst met kaartje en vestigingen (uit melo-ios App/)
+      - MacKleuren.swift      # UIImage, Color(.label) en meeschalend van de iPhone op de Mac
+      - Assets.xcassets
+      - Melo.icon  # icoon (27 okt: "add the kamelo logo on this as liquid glass"): wit glazen kameleon op effen merkblauw #1A8CFF, gelijk aan de iPhone
+      # macOS zet bij de eerste start in de sandbox ~/Library/Application Support/Melo in de container (Over jou + sleutel).
+      - { path: container-migration.plist, buildPhase: resources }
+      # Privacymanifest (22 okt): geen tracking, niets verzameld, UserDefaults voor eigen instellingen.
+      - { path: PrivacyInfo.xcprivacy, buildPhase: resources }
+      # Formules (22 okt): dezelfde opmaak als de extensie, uit ~/KAMELO/chat/rich.js.
+      - { path: ../../chat/rich.js, buildPhase: resources }
+      - { path: ../../chat/kennis.js, buildPhase: resources }
+    # Melo in je browser (22 okt 2026): melo-brug voor Chrome, Edge en Firefox in Contents/MacOS, de Safari-extensie in PlugIns.
+    dependencies:
+      - package: Tinfoil
+        product: Tinfoil
+      - target: melo-brug
+        copy: { destination: executables }
+      - target: MeloSafari
+        embed: true
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo
+        PRODUCT_NAME: Melo
+        ASSETCATALOG_COMPILER_APPICON_NAME: Melo
+        CODE_SIGN_ENTITLEMENTS: Melo.entitlements
+        # Nieuw in Melo (NieuwInMelo.swift): Regen en Een taak plannen alleen als weer-regen en taak-plannen-mac erin zitten (bouw 90).
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) MELO_REGEN MELO_TAAKPLANNEN"
+        # Google Agenda en Google Drive (17 nov, Google.swift): de client-ID van een OAuth-client in het Google Cloud-project van
+        # Kamelo (dezelfde als de iPhone kan, de bundel-ID is gelijk). Leeg = de rijen zeggen "komt eraan". Geen geheim.
+        # Of bij het bouwen: xcodebuild … MELO_GOOGLE_CLIENT_ID_MAC=<id>.apps.googleusercontent.com
+        MELO_GOOGLE_CLIENT_ID_MAC: "363408671689-tqciah377n23m4o19r4bg4sphbbrjj05.apps.googleusercontent.com"
+    info:
+      path: Info.plist
+      properties:
+        CFBundleName: Melo
+        CFBundleDisplayName: Melo
+        # Versie en bouwnummer uit de build settings (22 okt, zoals op de iPhone): xcodegen zet anders vast "1.0" en "1" in
+        # Info.plist, en dan weigert App Store Connect elke volgende upload, ook met `sh winkel.sh 2`.
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDevelopmentRegion: nl
+        # iPhone koppelen (17 nov, MacLijnNet.swift): luisteren op je lokale netwerk met Bonjour, alleen als je koppelt of een
+        # iPhone gekoppeld is.
+        NSLocalNetworkUsageDescription: Zo praat Melo rechtstreeks met Melo op je iPhone, via je eigen wifi.
+        NSBonjourServices: [_melo-koppel._tcp]
+        # Elke taal die het model van Apple doet (27 okt, Talen.swift). Een eigen taal voor Melo kies je in Systeeminstellingen ›
+        # Algemeen › Taal en regio › Apps.
+        CFBundleLocalizations: [nl, en, de, fr, es, it, pt, da, sv, nb, tr, ja, ko, zh-Hans, vi]
+        LSApplicationCategoryType: public.app-category.productivity
+        NSHumanReadableCopyright: "© 2026 Kamelo"
+        # Alleen de versleuteling van macOS zelf (CryptoKit, voor Over jou op deze Mac): geen exportvraag bij elke upload.
+        ITSAppUsesNonExemptEncryption: false
+        # Plannen (22 okt, Plannen.swift): lezen om een tijd te kiezen, schrijven pas na jouw "Zet erin". Alles blijft op deze Mac.
+        NSCalendarsFullAccessUsageDescription: Zo kan Melo zien wanneer je tijd hebt. Je agenda blijft op deze Mac.
+        NSCalendarsWriteOnlyAccessUsageDescription: Zo kan Melo afspraken in je agenda zetten die jij goedkeurt.
+        NSRemindersFullAccessUsageDescription: Zo kan Melo herinneringen zetten die jij goedkeurt. Ze blijven op deze Mac.
+        # Koppelingen (27 okt, Koppelingen.swift en Spraak.swift): pas als jij ernaar vraagt, alles blijft op deze Mac.
+        NSContactsUsageDescription: Zo kan Melo zeggen wanneer iemand jarig is, of zijn nummer of adres opzoeken als jij daarom vraagt. Je contacten blijven op deze Mac.
+        NSPhotoLibraryAddUsageDescription: Zo kan Melo een plaatje dat het voor je maakte in Foto's zetten, alleen als jij op Bewaar in Foto's tikt.
+        NSPhotoLibraryUsageDescription: Zo kan Melo een foto voor je terugvinden, zoals die van een bon. Melo bekijkt je foto's op deze Mac en stuurt ze nergens heen.
+        NSLocationUsageDescription: Zo kan Melo uitrekenen hoe lang je onderweg bent, of het weer zeggen waar je bent. Alleen Apple krijgt de plek, Kamelo niet.
+        NSLocationWhenInUseUsageDescription: Zo kan Melo uitrekenen hoe lang je onderweg bent, of het weer zeggen waar je bent. Alleen Apple krijgt de plek, Kamelo niet.
+        NSMicrophoneUsageDescription: Zo kun je tegen Melo praten. Wat je zegt, zet deze Mac zelf om in tekst; het gaat nergens heen.
+        # Mail lezen en een concept klaarzetten: ⌃⌥M (Meelezen.swift, alleen kamelo.eu) en sinds 13 nov ook in het gesprek (MailMac.swift, beide versies).
+        # Apple Music (17 nov, AppleMuziek.swift): alleen afspelen uit je bibliotheek of Apple Music, na jouw vraag.
+        NSAppleMusicUsageDescription: Zo kan Melo muziek uit je bibliotheek of Apple Music afspelen en zeggen wat er speelt, als jij daarom vraagt.
+        NSAppleEventsUsageDescription: Zo kan Melo muziek afspelen in Muziek, een notitie bewaren in Notities als je daarom vraagt, een mail lezen die jij noemt of selecteert, het bericht lezen dat je in Mail selecteert en een antwoord klaarzetten, een gevonden foto openen in Foto's, en (als je dat aanzet) aan het onderwerp van een mail zien dat er een pakketje of een abonnement aankomt. Versturen doe jij. Er gaat niets van je Mac af.
+        # melo://vraag: de extensie (via melo-brug of Safari) heeft een vraag klaargelegd (Brug.swift). Het adres draagt geen tekst.
+        # Diensten → Vraag Melo (Dienst.swift): geselecteerde tekst uit elke app, als bijlage in het vraagvenster.
+        NSServices:
+          - NSMenuItem: { default: Vraag Melo }
+            NSMessage: vraagMelo
+            NSPortName: Melo
+            NSSendTypes: [public.utf8-plain-text, NSStringPboardType]
+            NSRequiredContext: {}
+        CFBundleURLTypes:
+          - CFBundleURLName: eu.kamelo.melo
+            CFBundleURLSchemes: [melo, com.googleusercontent.apps.363408671689-tqciah377n23m4o19r4bg4sphbbrjj05]
+        MeloGoogleClientID: $(MELO_GOOGLE_CLIENT_ID_MAC)
+
+  # Wat Chrome, Edge en Firefox starten bij "Vraag Melo" (native messaging). Zie BrugHost/main.swift.
+  melo-brug:
+    type: tool
+    platform: macOS
+    sources:
+      - BrugHost/main.swift
+      - Brug.swift
+    settings:
+      base:
+        PRODUCT_NAME: melo-brug
+        PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.brug
+        CODE_SIGN_ENTITLEMENTS: BrugHost/brug.entitlements
+        # Een los programma heeft geen bundel: de Info.plist zit in het programma zelf (nodig voor de sandbox).
+        CREATE_INFOPLIST_SECTION_IN_BINARY: YES
+        SKIP_INSTALL: YES
+    info:
+      path: BrugHost/Info.plist
+      properties:
+        CFBundleIdentifier: eu.kamelo.melo.brug
+        CFBundleName: melo-brug
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+
+  # De Melo-extensie voor Safari. De extensie zelf komt uit ~/KAMELO (tools/pack.mjs --safari, bouw.sh zet hem in safari-extensie/).
+  MeloSafari:
+    type: app-extension
+    platform: macOS
+    sources:
+      - MeloSafari/SafariWebExtensionHandler.swift
+      - Brug.swift
+    settings:
+      base:
+        PRODUCT_NAME: MeloSafari
+        PRODUCT_BUNDLE_IDENTIFIER: eu.kamelo.melo.safari
+        CODE_SIGN_ENTITLEMENTS: MeloSafari/safari.entitlements
+        ENABLE_USER_SCRIPT_SANDBOXING: NO
+    info:
+      path: MeloSafari/Info.plist
+      properties:
+        CFBundleDisplayName: Melo
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        NSHumanReadableCopyright: "© 2026 Kamelo"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.Safari.web-extension
+          NSExtensionPrincipalClass: $(PRODUCT_MODULE_NAME).SafariWebExtensionHandler
+    postCompileScripts:
+      - name: Melo-extensie erin
+        script: |
+          [ -f "$SRCROOT/safari-extensie/manifest.json" ] || { echo "error: safari-extensie/ ontbreekt (sh bouw.sh maakt hem)"; exit 1; }
+          ditto "$SRCROOT/safari-extensie" "$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH"

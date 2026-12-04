@@ -1,0 +1,34 @@
+[
+ {
+  "id": "6b158242-eebf-499c-96c7-9d8956f3caa5",
+  "isActive": true,
+  "title": "Werkzaamheden Rotterdam Centraal op zaterdag 7 en zondag 8 november",
+  "topic": "disruption_6b158242-eebf-499c-96c7-9d8956f3caa5_nl",
+  "type": "CALAMITY",
+  "description": "Door werkzaamheden op zaterdag 7 en zondag 8 november rijden er geen treinen van, naar en via Rotterdam Centraal.",
+  "priority": "PRIO_3",
+  "lastUpdated": "2026-11-02T09:00:00+0100",
+  "bodyItems": [
+   {
+    "type": "TEXT",
+    "content": {
+     "text": "<p>Maak gebruik van de NS-bussen of de metro. De metrolijnen zijn toegankelijk voor NS-reizigers (behalve tussen Rotterdam Centraal en Den Haag Centraal). Plan je reis vooraf. <a href=\"https://www.ns.nl/reizen/betere-reis/werkzaamheden-rotterdam\">Meer informatie</a>.</p>"
+    }
+   }
+  ],
+  "buttons": {
+   "position": [
+    "BOTTOM"
+   ],
+   "items": [
+    {
+     "label": "Plan je reis",
+     "type": "PLANNER",
+     "accessibilityLabel": "Plan je reis",
+     "url": "https://www.ns.nl/reisplanner/#/"
+    }
+   ]
+  },
+  "url": "https://www.ns.nl/reizen/berichten/werkzaamheden-rond-rotterdam-centraal"
+ }
+]

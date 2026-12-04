@@ -1,0 +1,8 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"Vraag ${applicationName}" = "Spør ${applicationName}";
+"Stel ${applicationName} een vraag" = "Still ${applicationName} et spørsmål";
+"Wat staat er vandaag in ${applicationName}" = "Hva skjer i dag i ${applicationName}";
+"Mijn dag in ${applicationName}" = "Dagen min i ${applicationName}";
+"Doe mijn ${applicationName}-taken" = "Gjør ${applicationName}-oppgavene mine";
+"Nieuwe ${applicationName}-taak" = "Ny ${applicationName}-oppgave";
+"Geef ${applicationName} een taak" = "Gi ${applicationName} en oppgave";

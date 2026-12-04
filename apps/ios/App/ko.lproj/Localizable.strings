@@ -1,0 +1,21 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "Melo에게 새 질문";
+"Opens Melo with an empty question." = "빈 질문으로 Melo를 열어요.";
+"Ask Melo" = "Melo에게 물어보기";
+"Ask Melo something. Melo answers right here, on the device." = "Melo에게 뭔가 물어보세요. Melo는 바로 여기, 기기에서 답해요.";
+"Question" = "질문";
+"What do you want to ask Melo?" = "Melo에게 무엇을 물어볼까요?";
+"Ask Melo ${vraag}" = "Melo에게 ${vraag} 물어보기";
+"What's on today" = "오늘 일정";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo가 오늘 캘린더에 무엇이 있는지, 언제 시간이 비는지 알려줘요. 캘린더는 기기에만 있어요.";
+"New question" = "새 질문";
+"Do my Melo tasks" = "내 Melo 작업 실행";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo가 지금 해야 할 작업을 기기에서 실행해요. 작업을 정확한 시간에 실행하려면 자동화에 넣으세요.";
+"Do a Melo task" = "Melo 작업 실행";
+"Melo does this task now, on the device." = "Melo가 이 작업을 지금 기기에서 실행해요.";
+"Task" = "작업";
+"New Melo task" = "새 Melo 작업";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Melo에게 작업을 주세요. 예를 들면 매일 아침 7:30에: 오늘 일정이 뭐야?";
+"Melo task" = "Melo 작업";
+"Do my tasks" = "내 작업 실행";
+"New task" = "새 작업";

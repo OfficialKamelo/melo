@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Melo in de App Sandbox (verplicht voor de Mac App Store). Geen toegang tot bestanden buiten de eigen container.
+     network.client sinds 22 okt 2026: alleen voor Zoeken op het web (Zoeken.swift, het enige bestand met netwerkcode),
+     standaard uit, en elke zoekterm pas na jouw klik. Tot dan was Melo zonder netwerk.
+     keychain-access-groups: de sleutel van Over jou in de data protection keychain (zie SLEUTEL.md).
+     application-groups: de gedeelde map met melo-brug en de Safari-extensie (Brug.swift). temporary-exception: alleen de
+     mappen waar Chrome, Edge en Firefox lezen welk programma de extensie mag starten (Browsers.swift), pas na een klik.
+     files.user-selected.read-write sinds 23 okt (was read-only): de afbeelding die jij kiest (Beeld.swift), en de map die jij kiest bij Facturen ordenen (Facturen.swift), waar Melo pas na jouw klik hernoemt. -->
+<plist version="1.0"><dict>
+  <key>com.apple.security.app-sandbox</key><true/>
+  <key>com.apple.security.network.client</key><true/>
+  <!-- network.server sinds 17 nov 2026: alleen voor iPhone koppelen (MacLijnNet.swift), Bonjour op je lokale netwerk. -->
+  <key>com.apple.security.network.server</key><true/>
+  <key>com.apple.security.files.user-selected.read-write</key><true/>
+  <key>com.apple.security.application-groups</key><array><string>XXXXXXXXXX.eu.kamelo.melo</string></array>
+  <key>com.apple.security.temporary-exception.files.home-relative-path.read-write</key><array>
+    <string>/Library/Application Support/Google/Chrome/NativeMessagingHosts/</string>
+    <string>/Library/Application Support/Microsoft Edge/NativeMessagingHosts/</string>
+    <string>/Library/Application Support/Mozilla/</string>
+  </array>
+  <!-- Plannen (22 okt): Agenda en Herinneringen via EventKit. macOS vraagt de gebruiker eerst om toestemming. -->
+  <key>com.apple.security.personal-information.calendars</key><true/>
+  <key>keychain-access-groups</key><array><string>$(AppIdentifierPrefix)eu.kamelo.melo</string></array>
+  <!-- Koppelingen (27 okt, Koppelingen.swift en Spraak.swift): Contacten, Foto's, locatie voor de reistijd en de microfoon. -->
+  <key>com.apple.security.personal-information.addressbook</key><true/>
+  <key>com.apple.security.personal-information.photos-library</key><true/>
+  <key>com.apple.security.personal-information.location</key><true/>
+  <key>com.apple.security.device.audio-input</key><true/>
+  <!-- Muziek afspelen (Koppelingen.swift, AppleScript naar de app Muziek) en notities bewaren (NotitiesMac.swift, 13 nov: AppleScript naar Notities) en mail lezen en een concept klaarzetten (MailMac.swift, 13 nov). -->
+  <key>com.apple.security.automation.apple-events</key><true/>
+  <key>com.apple.security.temporary-exception.apple-events</key><array><string>com.apple.Music</string><string>com.apple.Notes</string><string>com.apple.mail</string></array>
+  <!-- Weer (3 nov, Koppelingen.swift): WeatherKit van Apple, alleen de plek gaat naar Apple. Het profiel krijgt het recht
+       via de App Store Connect-sleutel (xcodebuild -authenticationKey…, zoals testflight.sh); Xcode zelf heeft geen account. -->
+  <key>com.apple.developer.weatherkit</key><true/>
+  <!-- Time Sensitive (12 nov, Dringend.swift): een rekening die binnen 3 dagen betaald moet zijn komt door een Focus heen. -->
+  <key>com.apple.developer.usernotifications.time-sensitive</key><true/>
+  <!-- Links naar kamelo.eu/open openen Melo (12 nov, Webkoppeling.swift). Het bestand staat in kamelo-website (.well-known/). -->
+  <key>com.apple.developer.associated-domains</key><array><string>applinks:kamelo.eu</string></array>
+  <!-- iCloud-sync (12 nov, ICloudSync.swift): Over jou en de Melo-map, alleen als je het aanzet in Privacy (standaard uit). -->
+  <key>com.apple.developer.icloud-container-identifiers</key><array><string>iCloud.eu.kamelo.melo</string></array>
+  <key>com.apple.developer.ubiquity-container-identifiers</key><array><string>iCloud.eu.kamelo.melo</string></array>
+  <key>com.apple.developer.icloud-services</key><array><string>CloudDocuments</string></array>
+</dict></plist>

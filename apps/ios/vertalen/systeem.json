@@ -1,0 +1,87 @@
+{
+ "melo-ios/App/en.lproj/InfoPlist.strings": {
+  "CFBundleDisplayName": "Melo",
+  "NSFaceIDUsageDescription": "So only you can see and erase what Melo knows about you.",
+  "NSCalendarsWriteOnlyAccessUsageDescription": "So Melo can add events you approve to your calendar.",
+  "NSCalendarsFullAccessUsageDescription": "So Melo can see when you have time. Your calendar stays on your iPhone.",
+  "NSRemindersFullAccessUsageDescription": "So Melo can set reminders you approve. They stay on your iPhone.",
+  "NSCameraUsageDescription": "So you can take a photo and ask Melo about it. The photo stays on your iPhone.",
+  "NSHealthShareUsageDescription": "So Melo can tell you how you slept, how much you walked and how often you worked out. Melo only reads, and it stays on your iPhone.",
+  "NSHealthUpdateUsageDescription": "Melo writes nothing to Health. It only reads, with your permission, and everything stays on your iPhone.",
+  "NSContactsUsageDescription": "So Melo can tell you when someone's birthday is, or look up their number or address when you ask. Your contacts stay on your iPhone.",
+  "NSPhotoLibraryUsageDescription": "So Melo can find a photo for you, like the one of a receipt. Melo looks at your photos on your iPhone and sends them nowhere.",
+  "NSLocationWhenInUseUsageDescription": "So Melo can work out how long it takes to get somewhere, or tell you the weather where you are. Only Apple gets the location, not Kamelo.",
+  "NSAppleMusicUsageDescription": "So Melo can play music from your library when you ask.",
+  "NSMicrophoneUsageDescription": "So you can talk to Melo. What you say is turned into text on your iPhone and goes nowhere.",
+  "NSHomeKitUsageDescription": "So Melo can turn your lights on or off when you ask, only after you tap Yes."
+ },
+ "melo-ios/App/en.lproj/AppShortcuts.strings": {
+  "Ask ${applicationName}": "Ask ${applicationName}",
+  "Ask ${applicationName} something": "Ask ${applicationName} something",
+  "Ask ${applicationName} a question": "Ask ${applicationName} a question",
+  "What's on today in ${applicationName}": "What's on today in ${applicationName}",
+  "${applicationName}, what's on today": "${applicationName}, what's on today",
+  "My day in ${applicationName}": "My day in ${applicationName}",
+  "New question in ${applicationName}": "New question in ${applicationName}",
+  "Open ${applicationName} chat": "Open ${applicationName} chat",
+  "Do my ${applicationName} tasks": "Do my ${applicationName} tasks",
+  "New ${applicationName} task": "New ${applicationName} task",
+  "Give ${applicationName} a task": "Give ${applicationName} a task"
+ },
+ "melo-ios/App/en.lproj/Localizable.strings": {
+  "New question for Melo": "New question for Melo",
+  "Opens Melo with an empty question.": "Opens Melo with an empty question.",
+  "Ask Melo": "Ask Melo",
+  "Ask Melo something. Melo answers right here, on the device.": "Ask Melo something. Melo answers right here, on the device.",
+  "Question": "Question",
+  "What do you want to ask Melo?": "What do you want to ask Melo?",
+  "Ask Melo ${vraag}": "Ask Melo ${vraag}",
+  "What's on today": "What's on today",
+  "Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device.": "Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device.",
+  "New question": "New question",
+  "Do my Melo tasks": "Do my Melo tasks",
+  "Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time.": "Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time.",
+  "Do a Melo task": "Do a Melo task",
+  "Melo does this task now, on the device.": "Melo does this task now, on the device.",
+  "Task": "Task",
+  "New Melo task": "New Melo task",
+  "Give Melo a task, like every morning at 7:30: what’s on today?": "Give Melo a task, like every morning at 7:30: what’s on today?",
+  "Melo task": "Melo task",
+  "Do my tasks": "Do my tasks",
+  "New task": "New task"
+ },
+ "melo-ios/Widget/en.lproj/Localizable.strings": {
+  "New question for Melo": "New question for Melo",
+  "Opens Melo with an empty question.": "Opens Melo with an empty question."
+ },
+ "melo-mac/Taal/en.lproj/AppShortcuts.strings": {
+  "Vraag ${applicationName}": "Ask ${applicationName}",
+  "Stel ${applicationName} een vraag": "Ask ${applicationName} a question",
+  "Wat staat er vandaag in ${applicationName}": "What’s on today in ${applicationName}",
+  "Mijn dag in ${applicationName}": "My day in ${applicationName}",
+  "Doe mijn ${applicationName}-taken": "Do my ${applicationName} tasks",
+  "Nieuwe ${applicationName}-taak": "New ${applicationName} task",
+  "Geef ${applicationName} een taak": "Give ${applicationName} a task"
+ },
+ "melo-mac/Taal/en.lproj/Localizable.strings": {
+  "Vraag Melo": "Ask Melo",
+  "Opent het vraagvenster van Melo, met je vraag erin. Alles blijft op deze Mac.": "Opens Melo's question window with your question in it. Everything stays on this Mac.",
+  "Vraag": "Question",
+  "Wat wil je Melo vragen?": "What do you want to ask Melo?",
+  "Wat staat er vandaag": "What’s on today",
+  "Melo leest je agenda op deze Mac en vat je dag samen.": "Melo reads your calendar on this Mac and sums up your day.",
+  "Doe mijn Melo-taken": "Do my Melo tasks",
+  "Melo doet de taken die nu klaarstaan, op deze Mac. Zet dit in een automatisering om een taak precies op tijd te doen.": "Melo does the tasks that are due now, on this Mac. Put this in an automation to run a task right on time.",
+  "Doe een Melo-taak": "Do a Melo task",
+  "Melo doet deze taak nu, op deze Mac.": "Melo does this task now, on this Mac.",
+  "Taak": "Task",
+  "Nieuwe Melo-taak": "New Melo task",
+  "Geef Melo een taak, zoals elke ochtend om 7:30: wat staat er vandaag?": "Give Melo a task, like every morning at 7:30: what’s on today?",
+  "Melo-taak": "Melo task",
+  "Doe mijn taken": "Do my tasks",
+  "Nieuwe taak": "New task"
+ },
+ "melo-mac/Taal/en.lproj/ServicesMenu.strings": {
+  "Vraag Melo": "Ask Melo"
+ }
+}

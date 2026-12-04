@@ -1,0 +1,8 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"Vraag ${applicationName}" = "${applicationName}에게 물어보기";
+"Stel ${applicationName} een vraag" = "${applicationName}에게 질문하기";
+"Wat staat er vandaag in ${applicationName}" = "${applicationName}에서 오늘 일정";
+"Mijn dag in ${applicationName}" = "${applicationName}에서 내 하루";
+"Doe mijn ${applicationName}-taken" = "내 ${applicationName} 작업 실행";
+"Nieuwe ${applicationName}-taak" = "새 ${applicationName} 작업";
+"Geef ${applicationName} een taak" = "${applicationName}에게 작업 주기";

@@ -1,0 +1,14 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "Melo’nun senin hakkında bildiklerini yalnızca sen görüp silebilesin diye.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Melo’nun onayladığın etkinlikleri takvimine ekleyebilmesi için.";
+"NSCalendarsFullAccessUsageDescription" = "Melo’nun ne zaman boş vaktin olduğunu görebilmesi için. Takvimin iPhone’unda kalır.";
+"NSRemindersFullAccessUsageDescription" = "Melo’nun onayladığın anımsatıcıları ayarlayabilmesi için. Bunlar iPhone’unda kalır.";
+"NSCameraUsageDescription" = "Fotoğraf çekip Melo’ya sorabilmen için. Fotoğraf iPhone’unda kalır.";
+"NSContactsUsageDescription" = "Melo’nun birinin doğum gününü söyleyebilmesi veya sorduğunda numarasına ya da adresine bakabilmesi için. Kişilerin iPhone’unda kalır.";
+"NSPhotoLibraryUsageDescription" = "Melo’nun senin için bir fotoğraf, örneğin bir fişin fotoğrafını bulabilmesi için. Melo, iPhone’undaki fotoğraflarına bakar ve onları hiçbir yere göndermez.";
+"NSLocationWhenInUseUsageDescription" = "Böylece Melo yolculuğunun ne kadar süreceğini hesaplayabilir ya da bulunduğun yerdeki havayı söyleyebilir. Konumu yalnızca Apple alır, Kamelo almaz.";
+"NSAppleMusicUsageDescription" = "Melo’nun istediğinde kitaplığındaki müziği çalabilmesi için.";
+"NSMicrophoneUsageDescription" = "Melo ile konuşabilmen için. Söylediklerin iPhone’unda metne dönüştürülür ve hiçbir yere gitmez.";
+"NSAlarmKitUsageDescription" = "Melo, istediğinde alarm kurabilsin diye.";
+"NSHomeKitUsageDescription" = "Böylece Melo, sen istediğinde ve ancak Evet’e dokunduktan sonra ışıklarını açıp kapatabilir.";

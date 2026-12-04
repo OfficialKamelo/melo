@@ -1,0 +1,17 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"Vraag Melo" = "Melo에게 물어보기";
+"Melo beantwoordt je vraag, met alles wat Melo in de app kan. Het gesprek staat daarna in Melo." = "Melo가 앱에서 할 수 있는 모든 기능으로 질문에 답해요. 대화는 그 후 Melo에 남아요.";
+"Vraag" = "질문";
+"Wat wil je Melo vragen?" = "Melo에게 무엇을 물어볼까요?";
+"Wat staat er vandaag" = "오늘 일정";
+"Melo leest je agenda op deze Mac en vat je dag samen." = "Melo가 이 Mac의 캘린더를 읽고 하루를 요약해줘요.";
+"Doe mijn Melo-taken" = "내 Melo 작업 실행";
+"Melo doet de taken die nu klaarstaan, op deze Mac. Zet dit in een automatisering om een taak precies op tijd te doen." = "Melo가 지금 해야 할 작업을 이 Mac에서 실행해요. 작업을 정확한 시간에 실행하려면 자동화에 넣으세요.";
+"Doe een Melo-taak" = "Melo 작업 실행";
+"Melo doet deze taak nu, op deze Mac." = "Melo가 이 작업을 지금 이 Mac에서 실행해요.";
+"Taak" = "작업";
+"Nieuwe Melo-taak" = "새 Melo 작업";
+"Geef Melo een taak, zoals elke ochtend om 7:30: wat staat er vandaag?" = "Melo에게 작업을 주세요. 예를 들면 매일 아침 7:30에: 오늘 일정이 뭐야?";
+"Melo-taak" = "Melo 작업";
+"Doe mijn taken" = "내 작업 실행";
+"Nieuwe taak" = "새 작업";

@@ -1,0 +1,17 @@
+{
+ "ac": [
+  {
+   "hex": "484f6e",
+   "flight": "KLM1234 ",
+   "alt_baro": "ground",
+   "gs": 12.1,
+   "lat": 41.2974,
+   "lon": 2.0833,
+   "seen_pos": 3.2,
+   "seen": 1.0
+  }
+ ],
+ "msg": "No error",
+ "now": 1794156209501,
+ "total": 1
+}

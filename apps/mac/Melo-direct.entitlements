@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Melo voor Mac, versie van kamelo.eu (23 okt 2026, koers: "ik wil dat we alleen deze versie hebben"). Zonder zandbak, zodat
+     Melo na ⌃⌥M met jouw toestemming WhatsApp, Berichten, Slack en Mail kan lezen (Meelezen.swift: toegankelijkheid en Apple
+     Events). Hardened runtime blijft aan (notarisatie door Apple); daarom de twee uitzonderingen hieronder. -->
+<plist version="1.0"><dict>
+  <key>com.apple.security.automation.apple-events</key><true/>
+  <key>com.apple.security.personal-information.calendars</key><true/>
+  <key>com.apple.security.application-groups</key><array><string>XXXXXXXXXX.eu.kamelo.melo</string></array>
+  <!-- Zelfde sleutelhangergroep als de App Store-versie (17 nov, SLEUTEL.md): zonder dit gebruikte de data protection keychain
+       de application-identifier als standaardgroep (ook XXXXXXXXXX.eu.kamelo.melo), nu staat het vast. Het profiel "Melo
+       Developer ID kamelo.eu 17nov" staat XXXXXXXXXX.* toe. -->
+  <key>keychain-access-groups</key><array><string>XXXXXXXXXX.eu.kamelo.melo</string></array>
+  <!-- Koppelingen (27 okt, Koppelingen.swift en Spraak.swift): Contacten, Foto's, locatie voor de reistijd en de microfoon. -->
+  <key>com.apple.security.personal-information.addressbook</key><true/>
+  <key>com.apple.security.personal-information.photos-library</key><true/>
+  <key>com.apple.security.personal-information.location</key><true/>
+  <key>com.apple.security.device.audio-input</key><true/>
+  <!-- Weer (3 nov, Koppelingen.swift): WeatherKit van Apple, alleen de plek gaat naar Apple. Het profiel krijgt het recht
+       via de App Store Connect-sleutel (xcodebuild -authenticationKey…, zoals testflight.sh); Xcode zelf heeft geen account. -->
+  <key>com.apple.developer.applesignin</key>
+	<array>
+		<string>Default</string>
+	</array>
+	<key>com.apple.developer.weatherkit</key><true/>
+  <!-- Time Sensitive (12 nov, Dringend.swift): een rekening die binnen 3 dagen betaald moet zijn komt door een Focus heen. -->
+  <key>com.apple.developer.usernotifications.time-sensitive</key><true/>
+  <!-- Links naar kamelo.eu/open openen Melo (12 nov, Webkoppeling.swift). Het bestand staat in kamelo-website (.well-known/). -->
+  <key>com.apple.developer.associated-domains</key><array><string>applinks:kamelo.eu</string></array>
+  <!-- iCloud-sync (12 nov, ICloudSync.swift): Over jou en de Melo-map, alleen als je het aanzet in Privacy (standaard uit). -->
+  <key>com.apple.developer.icloud-container-identifiers</key><array><string>iCloud.eu.kamelo.melo</string></array>
+  <key>com.apple.developer.ubiquity-container-identifiers</key><array><string>iCloud.eu.kamelo.melo</string></array>
+  <key>com.apple.developer.icloud-services</key><array><string>CloudDocuments</string></array>
+</dict></plist>

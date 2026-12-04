@@ -1,0 +1,21 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "Ny fråga till Melo";
+"Opens Melo with an empty question." = "Öppnar Melo med en tom fråga.";
+"Ask Melo" = "Fråga Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Fråga Melo något. Melo svarar här, på enheten.";
+"Question" = "Fråga";
+"What do you want to ask Melo?" = "Vad vill du fråga Melo?";
+"Ask Melo ${vraag}" = "Fråga Melo ${vraag}";
+"What's on today" = "Vad händer i dag";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo berättar vad som står i din kalender i dag och när du har tid. Din kalender stannar på enheten.";
+"New question" = "Ny fråga";
+"Do my Melo tasks" = "Gör mina Melo-uppgifter";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo gör de uppgifter som ska göras nu, på enheten. Lägg det i en automation för att köra en uppgift i rätt tid.";
+"Do a Melo task" = "Gör en Melo-uppgift";
+"Melo does this task now, on the device." = "Melo gör den här uppgiften nu, på enheten.";
+"Task" = "Uppgift";
+"New Melo task" = "Ny Melo-uppgift";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Ge Melo en uppgift, till exempel varje morgon kl. 7:30: vad händer i dag?";
+"Melo task" = "Melo-uppgift";
+"Do my tasks" = "Gör mina uppgifter";
+"New task" = "Ny uppgift";

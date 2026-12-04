@@ -1,0 +1,127 @@
+doel	taal	soort	zin
+outlook	nl	c	Wat staat er nieuw in mijn Outlook?
+outlook	nl	c	heb ik nog mail gehad in outlok
+outlook	en	c	What's new in my Outlook inbox?
+outlook	en	c	any emails from Priya in outlook
+outlook	de	c	Was ist neu in meinem Outlook?
+outlook	nl	c	Welke mails in Outlook moet ik nog beantwoorden?
+outlook	nl	a	Wat is Outlook?
+outlook	en	a	Is Outlook safe to use?
+outlook	de	a	Was kostet Outlook?
+agenda	nl	c	Wat heb ik morgen in mijn Outlook-agenda?
+agenda	nl	c	staat er iets in mn werkagenda vandaag
+agenda	en	c	What's on my work calendar tomorrow?
+agenda	en	c	any teams meetings this week?
+agenda	de	c	Was steht morgen in meinem Outlook-Kalender?
+agenda	nl	c	welke afspraken heb ik in outlook deze week
+agenda	nl	a	Wat is een werkagenda?
+agenda	en	a	How does Outlook calendar sharing work?
+gmail	nl	c	Wat staat er nieuw in mijn Gmail?
+gmail	nl	c	heb ik mail van de bank in gmial
+gmail	en	c	Any new emails in my Gmail?
+gmail	en	c	what did Noor send me on gmail
+gmail	de	c	Was ist neu in meinem Gmail?
+gmail	nl	a	Wat is Gmail?
+gmail	en	a	Gmail vs Outlook, which is better?
+gmail	de	a	Ist Gmail sicher?
+icloud	nl	c	Wat staat er nieuw in mijn iCloud-mail?
+icloud	nl	c	heb ik mail gehad op icloud
+icloud	en	c	Any new emails in my iCloud mail?
+icloud	en	c	show my icloud mail from today
+icloud	de	c	Was ist neu in meiner iCloud-Mail?
+icloud	nl	a	Wat is iCloud?
+icloud	en	a	How much does iCloud cost?
+onedrive	nl	c	Zoek mijn huurcontract in OneDrive
+onedrive	nl	c	wat staat er in mijn onedrive
+onedrive	en	c	Find the March invoice in my OneDrive
+onedrive	en	c	where is my presentation on ondrive
+onedrive	de	c	Such meinen Mietvertrag in OneDrive
+onedrive	nl	c	open de offerte van Jansen op one drive
+onedrive	nl	a	Wat is OneDrive?
+onedrive	en	a	Is OneDrive better than Google Drive?
+onedrive	de	a	Wie funktioniert OneDrive?
+todo	nl	c	Wat staat er nog op mijn to-do-lijst?
+todo	nl	c	wat moet ik nog doen in microsoft to do
+todo	en	c	What's on my Microsoft To Do list?
+todo	en	c	show my todo list
+todo	de	c	Was steht noch auf meiner To-do-Liste?
+todo	nl	a	Wat is Microsoft To Do?
+todo	en	a	Microsoft To Do vs Todoist, which is better?
+dropbox	nl	c	Zoek de factuur van maart in Dropbox
+dropbox	nl	c	wat staat er in mijn dropbx
+dropbox	en	c	Find my passport scan in Dropbox
+dropbox	en	c	whats in my dropbox
+dropbox	de	c	Such die Rechnung von März in Dropbox
+dropbox	nl	c	waar is mijn cv in dorpbox
+dropbox	nl	a	Wat is Dropbox?
+dropbox	en	a	Is Dropbox safe?
+dropbox	de	a	Was kostet Dropbox?
+dropbox	nl	a	Hoe deel ik een map in Dropbox?
+dropbox	nl	a	Mijn Dropbox is vol, wat nu?
+github	nl	c	Welke pull requests wachten op mij?
+github	nl	c	heb ik nog PR's openstaan
+github	en	c	Any PRs waiting for my review?
+github	en	c	show my open issues
+github	de	c	Welche Pull Requests warten auf mich?
+github	nl	c	wat staat er in mijn githbu
+github	nl	c	welke issues zijn aan mij toegewezen
+github	nl	a	Wat is GitHub?
+github	en	a	What is a pull request?
+github	de	a	Wer hat GitHub gegründet?
+ns	nl	c	Hoe laat gaat de trein van Utrecht naar Amsterdam?
+ns	nl	c	trein naar Utrecht
+ns	en	c	When does the next train from Utrecht to Amsterdam leave?
+ns	en	c	any train disruptions today?
+ns	de	c	Wann fährt der Zug von Utrecht nach Amsterdam?
+ns	nl	c	zijn er storingen bij de treinen
+ns	nl	c	treinn van Leiden naar Den Haag
+ns	nl	a	Wat is de NS?
+ns	en	a	How to train for a marathon?
+ns	de	a	Was kostet ein Zugticket?
+pakketten	nl	c	Waar is mijn pakket?
+pakketten	nl	c	waar blijft mn pakketje
+pakketten	en	c	Where is my package?
+pakketten	en	c	when does my parcel arrive
+pakketten	de	c	Wo ist mein Paket?
+pakketten	nl	c	wanneer komt mijn bestelling
+pakketten	nl	a	Wat kost een pakket versturen?
+pakketten	en	a	How much does it cost to send a parcel?
+notities	nl	c	notitie: sleutels liggen bij de buren
+notities	nl	c	zet dit in mijn notities
+notities	en	c	note: call the plumber on Friday
+notities	en	c	make a note that the wifi password changed
+notities	de	c	Notiz: Schlüssel sind bei den Nachbarn
+notities	nl	c	maak een notitie dat ik de huur heb betaald
+notities	nl	a	Schrijf een notitie over fotosynthese
+notities	en	a	What is a note?
+mail	nl	c	Wat staat er nieuw in mijn mail?
+mail	nl	c	heb ik nog belangrijke mials gehad
+mail	en	c	Any important emails this week?
+mail	en	c	what's in my inbox
+mail	de	c	Was ist neu in meinem Posteingang?
+mail	nl	c	Welke mails moet ik nog beantwoorden?
+mail	nl	a	Wat is een e-mail?
+mail	en	a	How do I write a good email?
+mail	nl	a	Schrijf een mail aan mijn huisbaas over de lekkage
+googleagenda	nl	c	Wat staat er morgen in mijn Google Agenda?
+googleagenda	nl	c	wanneer heb ik deze week een uur vrij in mn google agenda
+googleagenda	nl	c	wanneer is de tandarts in mijn google agenda
+googleagenda	en	c	What is on my Google Calendar next week?
+googleagenda	en	c	when is my dentist appointment in google calendar
+googleagenda	de	c	Was steht morgen in meinem Google Kalender?
+googleagenda	nl	c	wat heb ik vrijdag in google agenda
+googleagenda	nl	a	Wat is Google Agenda?
+googleagenda	en	a	Is Google Calendar safe?
+googleagenda	nl	a	Hoe deel ik mijn Google Agenda met mijn partner?
+googleagenda	de	a	Was kostet Google Kalender?
+googledrive	nl	c	Zoek de offerte in mijn Google Drive
+googledrive	nl	c	wat zijn mijn recente bestanden in google drvie
+googledrive	en	c	Find my passport scan in Google Drive
+googledrive	en	c	whats in my google drive
+googledrive	de	c	Such die Rechnung in meinem Google Drive
+googledrive	nl	c	waar is mijn cv in google docs
+googledrive	nl	a	Wat is Google Drive?
+googledrive	en	a	Is Google Drive safe?
+googledrive	de	a	Was kostet Google Drive?
+googledrive	nl	a	Mijn Google Drive is vol, wat nu?
+googledrive	en	a	How do I share a folder in Google Drive?

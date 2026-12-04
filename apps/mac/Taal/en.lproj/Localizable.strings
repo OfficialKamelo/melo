@@ -1,0 +1,19 @@
+/* Ask Melo as a shortcut (VraagIntent.swift) */
+"Vraag Melo" = "Ask Melo";
+"Melo beantwoordt je vraag, met alles wat Melo in de app kan. Het gesprek staat daarna in Melo." = "Melo answers your question with everything Melo can do in the app. The conversation is in Melo afterwards.";
+"Vraag" = "Question";
+"Wat wil je Melo vragen?" = "What do you want to ask Melo?";
+
+/* Melo tasks as shortcuts (TakenIntents.swift) */
+"Wat staat er vandaag" = "What’s on today";
+"Melo leest je agenda op deze Mac en vat je dag samen." = "Melo reads your calendar on this Mac and sums up your day.";
+"Doe mijn Melo-taken" = "Do my Melo tasks";
+"Melo doet de taken die nu klaarstaan, op deze Mac. Zet dit in een automatisering om een taak precies op tijd te doen." = "Melo does the tasks that are due now, on this Mac. Put this in an automation to run a task right on time.";
+"Doe een Melo-taak" = "Do a Melo task";
+"Melo doet deze taak nu, op deze Mac." = "Melo does this task now, on this Mac.";
+"Taak" = "Task";
+"Nieuwe Melo-taak" = "New Melo task";
+"Geef Melo een taak, zoals elke ochtend om 7:30: wat staat er vandaag?" = "Give Melo a task, like every morning at 7:30: what’s on today?";
+"Melo-taak" = "Melo task";
+"Doe mijn taken" = "Do my tasks";
+"Nieuwe taak" = "New task";

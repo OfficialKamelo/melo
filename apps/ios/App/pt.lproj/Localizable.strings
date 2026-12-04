@@ -1,0 +1,21 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "Nova pergunta para o Melo";
+"Opens Melo with an empty question." = "Abre o Melo com uma pergunta vazia.";
+"Ask Melo" = "Perguntar ao Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Pergunte algo ao Melo. O Melo responde aqui mesmo, no dispositivo.";
+"Question" = "Pergunta";
+"What do you want to ask Melo?" = "O que você quer perguntar ao Melo?";
+"Ask Melo ${vraag}" = "Perguntar ao Melo ${vraag}";
+"What's on today" = "O que tem hoje";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "O Melo diz o que tem hoje no seu calendário e quando você tem tempo. Seu calendário fica no dispositivo.";
+"New question" = "Nova pergunta";
+"Do my Melo tasks" = "Fazer minhas tarefas do Melo";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "O Melo faz as tarefas que vencem agora, no dispositivo. Coloque isso em uma automação para executar uma tarefa na hora certa.";
+"Do a Melo task" = "Fazer uma tarefa do Melo";
+"Melo does this task now, on the device." = "O Melo faz esta tarefa agora, no dispositivo.";
+"Task" = "Tarefa";
+"New Melo task" = "Nova tarefa do Melo";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Dê uma tarefa ao Melo, como todas as manhãs às 7:30: o que tem hoje?";
+"Melo task" = "Tarefa do Melo";
+"Do my tasks" = "Fazer minhas tarefas";
+"New task" = "Nova tarefa";

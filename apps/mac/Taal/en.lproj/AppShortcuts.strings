@@ -1,0 +1,10 @@
+/* Phrases for Siri and Spotlight (VraagIntent.swift) */
+"Vraag ${applicationName}" = "Ask ${applicationName}";
+"Stel ${applicationName} een vraag" = "Ask ${applicationName} a question";
+
+/* Phrases for Siri and Spotlight (TakenIntents.swift) */
+"Wat staat er vandaag in ${applicationName}" = "What’s on today in ${applicationName}";
+"Mijn dag in ${applicationName}" = "My day in ${applicationName}";
+"Doe mijn ${applicationName}-taken" = "Do my ${applicationName} tasks";
+"Nieuwe ${applicationName}-taak" = "New ${applicationName} task";
+"Geef ${applicationName} een taak" = "Give ${applicationName} a task";

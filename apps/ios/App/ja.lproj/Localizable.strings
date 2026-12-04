@@ -1,0 +1,21 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "Melo への新しい質問";
+"Opens Melo with an empty question." = "空の質問で Melo を開きます。";
+"Ask Melo" = "Melo に聞く";
+"Ask Melo something. Melo answers right here, on the device." = "Melo に何か聞いてみましょう。Melo はここ、デバイス上で答えます。";
+"Question" = "質問";
+"What do you want to ask Melo?" = "Melo に何を聞きたいですか?";
+"Ask Melo ${vraag}" = "Melo に ${vraag} を聞く";
+"What's on today" = "今日の予定";
+"Melo tells you what's in your calendar today and when you have time. Your calendar stays on the device." = "Melo が、今日のカレンダーの内容と空き時間を教えます。カレンダーはデバイスの中にとどまります。";
+"New question" = "新しい質問";
+"Do my Melo tasks" = "Melo のタスクを実行";
+"Melo does the tasks that are due now, on the device. Put this in an automation to run a task right on time." = "Melo が、今実行する時間のタスクをデバイス上で行います。タスクを時間ぴったりに実行したいときは、オートメーションに入れてください。";
+"Do a Melo task" = "Melo タスクを1つ実行";
+"Melo does this task now, on the device." = "Melo がこのタスクを今、デバイス上で行います。";
+"Task" = "タスク";
+"New Melo task" = "新しい Melo タスク";
+"Give Melo a task, like every morning at 7:30: what’s on today?" = "Melo にタスクを渡しましょう。たとえば毎朝 7:30 に「今日の予定は?」など。";
+"Melo task" = "Melo タスク";
+"Do my tasks" = "タスクを実行";
+"New task" = "新しいタスク";

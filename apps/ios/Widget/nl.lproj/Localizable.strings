@@ -1,0 +1,9 @@
+/* Teksten van de App Intents (App/Intenties.swift, Widget/NieuweVraag.swift; top 5, 22 okt 2026). De sleutel is het Engels. */
+"New question for Melo" = "Nieuwe vraag aan Melo";
+"Opens Melo with an empty question." = "Opent Melo op een nieuwe vraag.";
+/* Vraag Melo als bediening (Widget/VraagMeloIntent.swift, 3 dec 2026). */
+"Ask Melo" = "Vraag Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Vraag Melo iets. Melo antwoordt hier, op het toestel.";
+"Question" = "Vraag";
+"What do you want to ask Melo?" = "Wat wil je Melo vragen?";
+"Ask Melo ${vraag}" = "Vraag Melo ${vraag}";

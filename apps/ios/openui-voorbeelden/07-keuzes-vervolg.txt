@@ -1,0 +1,7 @@
+Een weekend in de Ardennen kan met de auto of met de trein en de bus. Wat wil je eerst weten?
+
+```openui-lang
+root = Kaarten([reis], vragen)
+reis = Kaart("Weekend Ardennen", ["Met de auto ben je onderweg vrijer.", "Met de trein reis je rustiger, maar het laatste stuk gaat met de bus."])
+vragen = Keuzes(["Wat kost het ongeveer met de trein?", "Welke wandelingen passen bij kinderen?", "Waar kun je goed overnachten?"])
+```

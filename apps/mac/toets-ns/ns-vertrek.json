@@ -1,0 +1,56 @@
+{
+ "payload": {
+  "departures": [
+   {
+    "direction": "Rotterdam Centraal",
+    "recognizableDestination": {
+     "code": "ASD",
+     "name": "Amsterdam Centraal"
+    },
+    "name": "NS  1417",
+    "plannedDateTime": "2026-11-04T04:16:00+0100",
+    "plannedTimeZoneOffset": 60,
+    "actualDateTime": "2026-11-04T04:16:00+0100",
+    "actualTimeZoneOffset": 60,
+    "plannedTrack": "15",
+    "actualTrack": "15",
+    "product": {
+     "number": "1417",
+     "categoryCode": "IC",
+     "shortCategoryName": "NS Intercity",
+     "longCategoryName": "Intercity",
+     "operatorName": "NS",
+     "operatorCode": "NS",
+     "type": "TRAIN"
+    },
+    "trainCategory": "IC",
+    "cancelled": false,
+    "routeStations": [
+     {
+      "uicCode": "8400058",
+      "mediumName": "Amsterdam C."
+     },
+     {
+      "uicCode": "8400390",
+      "mediumName": "Leiden C."
+     },
+     {
+      "uicCode": "8400280",
+      "mediumName": "Den Haag HS"
+     },
+     {
+      "uicCode": "8400170",
+      "mediumName": "Delft"
+     }
+    ],
+    "messages": [
+     {
+      "message": "Stopt niet in Amstel, Sloterdijk, Haarlem, Heemstede",
+      "style": "INFO"
+     }
+    ],
+    "departureStatus": "UNKNOWN"
+   }
+  ]
+ }
+}

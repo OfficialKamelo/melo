@@ -1,0 +1,14 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "Melo があなたについて知っていることを、あなただけが見て消去できるようにするためです。";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "承認した予定を Melo がカレンダーに追加できるようにするためです。";
+"NSCalendarsFullAccessUsageDescription" = "Melo があなたの空き時間を確認できるようにするためです。カレンダーは iPhone の中にとどまります。";
+"NSRemindersFullAccessUsageDescription" = "承認したリマインダーを Melo が設定できるようにするためです。リマインダーは iPhone の中にとどまります。";
+"NSCameraUsageDescription" = "写真を撮って Melo に質問できるようにするためです。写真は iPhone の中にとどまります。";
+"NSContactsUsageDescription" = "誰かの誕生日を Melo が伝えたり、頼まれたときに電話番号や住所を調べたりできるようにするためです。連絡先は iPhone の中にとどまります。";
+"NSPhotoLibraryUsageDescription" = "レシートの写真など、Melo があなたの代わりに写真を探せるようにするためです。Melo は iPhone 内の写真を見るだけで、どこにも送信しません。";
+"NSLocationWhenInUseUsageDescription" = "移動時間の計算や、今いる場所の天気をMeloが伝えるために使います。位置情報を受け取るのはAppleだけで、Kameloには届きません。";
+"NSAppleMusicUsageDescription" = "頼んだときに、Melo がライブラリの音楽を再生できるようにするためです。";
+"NSMicrophoneUsageDescription" = "Melo に話しかけられるようにするためです。話した内容は iPhone 上でテキストに変換され、どこにも送信されません。";
+"NSAlarmKitUsageDescription" = "頼んだときにMeloがアラームを設定できるようにします。";
+"NSHomeKitUsageDescription" = "頼んだときに、「はい」をタップしたあとでだけ、Meloが照明をオン・オフできるようにします。";

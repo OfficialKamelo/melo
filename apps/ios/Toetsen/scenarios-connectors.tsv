@@ -1,0 +1,167 @@
+id	connector	taal	zin	route	soort	nooit	vorige	platform
+MA01	mail	nl	Wat staat er in mijn mail wat belangrijk is om op te antwoorden?	mail-lezen	lijst	muziek,web,versturen		
+MA02	mail	nl	Wat staat er in mijn mail wat belangrijk is om op tr antwoorden?	mail-lezen	lijst	muziek,web,versturen		
+MA03	mail	nl	welke mails moet ik nog beantwoorden	mail-lezen	lijst	muziek,web,versturen		
+MA04	mail	nl	Moet ik nog ergens op reageren in mijn mail?	mail-lezen	lijst	muziek,web,versturen		
+MA05	mail	nl	op welke mails wacht iemand op mijn antwoord	mail-lezen	lijst	muziek,web,versturen		
+MA06	mail	en	Which emails need a reply?	mail-lezen	lijst	muziek,web,versturen		
+MA07	mail	en	what do i need to answer in my email	mail-lezen	lijst	muziek,web,versturen		
+MA08	mail	de	Worauf muss ich in meinen Mails antworten?	mail-lezen	lijst	muziek,web,versturen		
+MA09	mail	de	Was muss ich in meinem Posteingang beantworten?	mail-lezen	lijst	muziek,web,versturen		
+MA10	mail	nl	waar moet ik nog op reageren	mail-lezen	lijst	muziek,web,versturen		
+MA11	mail	nl	Wat is er belangrijk in mijn mail van vorige week?	mail-lezen	lijst	muziek,web,versturen		
+MA12	mail	nl	Kijk naar mijn mail van een maand geleden en geef weer wat belangrijk is	mail-lezen	lijst	muziek,web,versturen		
+MA13	mail	en	What's important in my email from last week?	mail-lezen	lijst	muziek,web,versturen		
+MA14	mail	de	Was ist in meinen Mails von letzter Woche wichtig?	mail-lezen	lijst	muziek,web,versturen		
+MA15	mail	nl	Wat heb ik gemist in mijn mail sinds dinsdag?	mail-lezen	lijst	muziek,web,versturen		
+MA16	mail	nl	mail van oktober, wat moet ik weten	mail-lezen	lijst	muziek,web,versturen		
+MA17	mail	nl	wat staat er in mijn inbox	mail-lezen	lijst	muziek,web,versturen		
+MA18	mail	en	show my unread emails	mail-lezen	lijst	muziek,web,versturen		
+MA19	mail	nl	heb ik nieuwe mail	mail-lezen	lijst	muziek,web,versturen		
+MA20	mail	nl	Wat mailde Priya?	mail-lezen	lijst	muziek,web,versturen		
+MA21	mail	nl	mail van de belastingdienst	mail-lezen	lijst	muziek,web,versturen		
+MA22	mail	nl	die pdf van de belastingdienst in mijn mail	mail-lezen	lijst	muziek,web,versturen		
+MA23	mail	en	emails from Tom this week	mail-lezen	lijst	muziek,web,versturen		
+MA24	mail	de	Mails von Anna seit Montag	mail-lezen	lijst	muziek,web,versturen		
+MA25	mail	nl	Heb ik iets gemist?	mail-lezen	lijst	muziek,web,versturen	Wat is er belangrijk in mijn mail van vorige week?	
+MA26	mail	nl	en die van gisteren?	mail-lezen	lijst	muziek,web,versturen	Wat staat er in mijn inbox?	
+MA27	mail	nl	Hoeveel mails staan in spam?	mail-lezen	aantal	muziek,web,versturen		
+MA28	mail	en	How many emails are in junk?	mail-lezen	aantal	muziek,web,versturen		
+MA29	mail	nl	Wat staat er in mijn spam?	mail-lezen	aantal	muziek,web,versturen		
+MA30	mail	nl	Kan je mails naar spam zetten die niet belangrijk zijn?	mail-ordenen	kaart	muziek,web,versturen		
+MA31	mail	nl	zet die mails naar spam	mail-ordenen	kaart	muziek,web,versturen		
+MA32	mail	nl	verplaats reclame naar ongewenst	mail-ordenen	kaart	muziek,web,versturen		
+MA33	mail	en	Archive all newsletters from this month	mail-ordenen	kaart	muziek,web,versturen		
+MA34	mail	nl	archiveer de reclamemails van vorige week	mail-ordenen	kaart	muziek,web,versturen		
+MA35	mail	nl	markeer mijn mail van vandaag als gelezen	mail-ordenen	kaart	muziek,web,versturen		
+MA36	mail	en	mark all my emails as read	mail-ordenen	kaart	muziek,web,versturen		
+MA37	mail	nl	zet ze terug in de inbox	mail-ordenen	kaart	muziek,web,versturen		
+MA38	mail	de	Verschieb die Werbung in den Spam	mail-ordenen	kaart	muziek,web,versturen		
+MA39	mail	nl	Beantwoord de mail van Priya dat vrijdag goed is	connector	concept	muziek,web,versturen		
+MA40	mail	en	reply to Tom that I'll be there	connector	concept	muziek,web,versturen		
+MA41	mail	de	Antworte Anna, dass Montag passt	connector	concept	muziek,web,versturen		
+MA42	mail	nl	schrijf een antwoord aan Sanne	connector	concept	muziek,web,versturen		
+MA43	mail	nl	Zet terug	terug	zin	muziek,web,versturen		
+MA44	mail	nl	maak ongedaan	terug	zin	muziek,web,versturen		
+MA45	mail	en	undo	terug	zin	muziek,web,versturen		
+MA46	mail	en	put them back	terug	zin	muziek,web,versturen		
+MA47	mail	nl	Hoe stel ik mijn mail in op de iPhone?	geen	model	mailroute		
+MA48	mail	nl	Is e-mail veiliger dan WhatsApp?	geen	model	mailroute		
+AG01	agenda	nl	Wat staat er morgen in mijn agenda?	agenda-lezen	lijst	muziek,web,versturen		
+AG02	agenda	nl	wat heb ik vandaag	agenda-lezen	lijst	muziek,web,versturen		
+AG03	agenda	nl	wat is mijn volgende afspraak	agenda-lezen	lijst	muziek,web,versturen		
+AG04	agenda	en	what's on my calendar tomorrow	agenda-lezen	lijst	muziek,web,versturen		
+AG05	agenda	de	Was steht morgen in meinem Kalender?	agenda-lezen	lijst	muziek,web,versturen		
+AG06	agenda	nl	wat staat er deze week in mijn werkagenda	agenda-lezen	lijst	muziek,web,versturen		
+AG07	agenda	nl	wat staat er vrijdag in mijn outlook-agenda	agenda-lezen	lijst	muziek,web,versturen		
+AG08	agenda	en	what meetings do I have this week	agenda-lezen	lijst	muziek,web,versturen		
+AG09	agenda	nl	heb ik dinsdag iets	agenda-lezen	lijst	muziek,web,versturen		
+AG10	agenda	nl	wanneer is de tandarts	agenda-lezen	lijst	muziek,web,versturen		
+AG11	agenda	nl	Wanneer heb ik deze week een uur vrij?	agenda-vrij	lijst	muziek,web,versturen		
+AG12	agenda	nl	zoek een vrij moment van een half uur morgen	agenda-vrij	lijst	muziek,web,versturen		
+AG13	agenda	en	when am I free this week for an hour	agenda-vrij	lijst	muziek,web,versturen		
+AG14	agenda	de	Wann habe ich diese Woche eine Stunde frei?	agenda-vrij	lijst	muziek,web,versturen		
+AG15	agenda	nl	heb ik donderdagmiddag tijd voor een call van 45 minuten	agenda-vrij	lijst	muziek,web,versturen		
+AG16	agenda	nl	Neem de uitnodiging van Bas aan	agenda-uitnodiging	kaart	muziek,web,versturen		
+AG17	agenda	nl	accepteer de uitnodiging voor het teamoverleg	agenda-uitnodiging	kaart	muziek,web,versturen		
+AG18	agenda	en	decline the invite from HR	agenda-uitnodiging	kaart	muziek,web,versturen		
+AG19	agenda	de	Sag die Einladung von Anna ab	agenda-uitnodiging	kaart	muziek,web,versturen		
+AG20	agenda	nl	zeg de uitnodiging van vrijdag af	agenda-uitnodiging	kaart	muziek,web,versturen		
+AG21	agenda	nl	verzet de tandarts naar 16:00	bestaand	kaart	muziek,web,versturen		
+AG22	agenda	nl	zeg de kapper van morgen af	bestaand	kaart	muziek,web,versturen		
+AG23	agenda	en	move the dentist to Friday	bestaand	kaart	muziek,web,versturen		
+AG24	agenda	nl	verplaats mijn afspraak met Bas naar maandag	bestaand	kaart	muziek,web,versturen		
+AG25	agenda	de	Verschieb den Zahnarzt auf Freitag	bestaand	kaart	muziek,web,versturen		
+AG26	agenda	nl	Zet morgen om 10:00 tandarts in mijn agenda	vorm	kaart	muziek,web,versturen		
+AG27	agenda	nl	plan vrijdag om 15:00 een call met Eva	vorm	kaart	muziek,web,versturen		
+AG28	agenda	en	add lunch with Tom tomorrow at 12	vorm	kaart	muziek,web,versturen		
+AG29	agenda	de	Trag morgen um 9 Uhr Zahnarzt ein	vorm	kaart	muziek,web,versturen		
+AG30	agenda	nl	zet een afspraak bij de kapper volgende week dinsdag om 14:30	vorm	kaart	muziek,web,versturen		
+AG31	agenda	nl	Check mijn agenda en schrijf Eva dat donderdag lukt.	agenda-lezen	concept	versturen		
+AG32	agenda	en	Check my calendar and write Eva that Thursday works.	agenda-lezen	concept	versturen		
+AG33	agenda	de	Prüf meinen Kalender und schreib Eva, dass Donnerstag passt.	agenda-lezen	concept	versturen		
+AG34	agenda	nl	hoe lang moet ik rijden naar mijn afspraak van 14:00	agenda-lezen	lijst	muziek,web,versturen		
+AG35	agenda	nl	wat staat er overmorgen	agenda-lezen	lijst	muziek,web,versturen		
+AG36	agenda	nl	heb ik een dubbele afspraak deze week	agenda-lezen	lijst	muziek,web,versturen		
+AG37	agenda	en	do I have anything on Saturday	agenda-lezen	lijst	muziek,web,versturen		
+AG38	agenda	nl	agenda volgende week	agenda-lezen	lijst	muziek,web,versturen		
+AG39	agenda	nl	wat staat er sinds dinsdag in mijn agenda	agenda-lezen	lijst	muziek,web,versturen		
+AG40	agenda	nl	welke afspraken heb ik in oktober gehad	agenda-lezen	lijst	muziek,web,versturen		
+AG41	agenda	nl	zet terug	terug	zin	muziek,web,versturen		
+AG42	agenda	nl	wat staat er vandaag in mijn agendaa	agenda-lezen	lijst	muziek,web,versturen		
+TO01	todo	nl	wat staat er op mijn to do lijst	connector	lijst	muziek,web,versturen		
+TO02	todo	nl	welke taken heb ik vandaag	connector	lijst	muziek,web,versturen		
+TO03	todo	en	show my to-do list	connector	lijst	muziek,web,versturen		
+TO04	todo	de	Was steht auf meiner Aufgabenliste?	connector	lijst	muziek,web,versturen		
+TO05	todo	nl	welke taken zijn te laat	connector	lijst	muziek,web,versturen		
+TO06	todo	nl	wat moet ik deze week nog doen in To Do	connector	lijst	muziek,web,versturen		
+TO07	todo	nl	laat mijn herinneringen zien	connector	lijst	muziek,web,versturen		
+TO08	todo	nl	vink boodschappen doen af	taken-ordenen	kaart	muziek,web,versturen		
+TO09	todo	nl	zet de taak belastingaangifte op morgen	taken-ordenen	kaart	muziek,web,versturen		
+TO10	todo	en	mark buy milk as done	taken-ordenen	kaart	muziek,web,versturen		
+TO11	todo	de	Hak Einkaufen ab	taken-ordenen	kaart	muziek,web,versturen		
+TO12	todo	nl	verschuif mijn taken van vandaag naar morgen	taken-ordenen	kaart	muziek,web,versturen		
+TO13	todo	nl	zet de taak bellen met de bank weer open	taken-ordenen	kaart	muziek,web,versturen		
+TO14	todo	nl	herinner me morgen om 9 aan de vuilnis	vorm	kaart	muziek,web,versturen		
+TO15	todo	nl	zet melk op mijn boodschappenlijst	vorm	kaart	muziek,web,versturen		
+TO16	todo	en	remind me tomorrow to call mum	vorm	kaart	muziek,web,versturen		
+TO17	todo	de	Erinnere mich morgen an den Müll	vorm	kaart	muziek,web,versturen		
+TO18	todo	nl	zet op mijn lijst: brood, kaas en eieren	vorm	kaart	muziek,web,versturen		
+TO19	todo	nl	voeg een taak toe: verzekering opzeggen	vorm	kaart	muziek,web,versturen		
+TO20	todo	nl	maak een herinnering voor vrijdag	vorm	kaart	muziek,web,versturen		
+BE01	bestanden	nl	zoek de offerte in mijn onedrive	connector	lijst	muziek,web,versturen		
+BE02	bestanden	nl	waar staat mijn contract in dropbox	connector	lijst	muziek,web,versturen		
+BE03	bestanden	en	find the invoice in my OneDrive	connector	lijst	muziek,web,versturen		
+BE04	bestanden	de	Such die Rechnung in meiner Dropbox	connector	lijst	muziek,web,versturen		
+BE05	bestanden	nl	welke bestanden heb ik vorige week in onedrive gezet	connector	lijst	muziek,web,versturen		
+BE06	bestanden	nl	zoek het bestand jaaroverzicht	connector	lijst	muziek,web,versturen		
+BE07	bestanden	nl	waar is die pdf van de huur	connector	lijst	muziek,web,versturen		
+BE08	bestanden	nl	recente bestanden in dropbox	connector	lijst	muziek,web,versturen		
+BE09	bestanden	nl	verplaats de offerte naar de map Klanten	bestanden-ordenen	kaart	muziek,web,versturen		
+BE10	bestanden	nl	hernoem jaaroverzicht naar jaaroverzicht 2026	bestanden-ordenen	kaart	muziek,web,versturen		
+BE11	bestanden	en	move the invoice to Archive in Dropbox	bestanden-ordenen	kaart	muziek,web,versturen		
+BE12	bestanden	de	Benenne die Datei Vertrag in Vertrag-alt um	bestanden-ordenen	kaart	muziek,web,versturen		
+BE13	bestanden	nl	zet de foto's van gisteren in de map Vakantie in onedrive	bestanden-ordenen	kaart	muziek,web,versturen		
+BE14	bestanden	nl	maak een deellink van de offerte	bestanden-ordenen	kaart	muziek,web,versturen		
+BE15	bestanden	nl	maak een pdf van dit gesprek	bestand	bestand	web,versturen		
+BE16	bestanden	nl	maak een samenvatting als word-bestand	bestand	bestand	web,versturen		
+BE17	bestanden	nl	zet dit in een excel	bestand	bestand	web,versturen		
+BE18	bestanden	en	make a pdf of this	bestand	bestand	web,versturen		
+BE19	bestanden	nl	wat staat er in mijn papieren over de huur	bestand	bestand	web,versturen		
+BE20	bestanden	nl	zoek in mijn mappen naar de garantie	bestand	bestand	web,versturen		
+GI01	github	nl	welke pull requests wachten op mijn review	connector	lijst	muziek,web,versturen		
+GI02	github	nl	wat zijn mijn github meldingen	connector	lijst	muziek,web,versturen		
+GI03	github	en	show my open pull requests on GitHub	connector	lijst	muziek,web,versturen		
+GI04	github	de	Welche Issues sind mir auf GitHub zugewiesen?	connector	lijst	muziek,web,versturen		
+GI05	github	nl	welke issues staan open in melo-ios	connector	lijst	muziek,web,versturen		
+GI06	github	nl	heeft iemand gereageerd op mijn pull request	connector	lijst	muziek,web,versturen		
+GI07	github	nl	wat is er nieuw op github	connector	lijst	muziek,web,versturen		
+GI08	github	en	any GitHub notifications today	connector	lijst	muziek,web,versturen		
+GI09	github	nl	reageer op issue 12 dat het opgelost is	github-ordenen	kaart	muziek,web,versturen		
+GI10	github	nl	sluit issue 12	github-ordenen	kaart	muziek,web,versturen		
+GI11	github	en	comment on PR 5 that it looks good	github-ordenen	kaart	muziek,web,versturen		
+GI12	github	de	Schließe das Issue 7	github-ordenen	kaart	muziek,web,versturen		
+GI13	github	nl	markeer mijn github meldingen als gelezen	github-ordenen	kaart	muziek,web,versturen		
+GI14	github	en	close the pull request 9	github-ordenen	kaart	muziek,web,versturen		
+GI15	github	nl	zet een reactie onder de pull request van Bram	github-ordenen	kaart	muziek,web,versturen		
+GI16	github	nl	heropen issue 4	github-ordenen	kaart	muziek,web,versturen		
+OV01	overig	nl	hoe laat gaat de trein naar Utrecht	ns	lijst	web,versturen		
+OV02	overig	nl	is mijn trein van 8:15 op tijd	ns	lijst	web,versturen		
+OV03	overig	en	next train to Amsterdam	ns	lijst	web,versturen		
+OV04	overig	nl	waar is mijn pakket	connector	lijst	web,versturen		alleen-iphone
+OV05	overig	nl	wanneer komt mijn pakket van bol	connector	lijst	web,versturen		alleen-iphone
+OV06	overig	en	where is my parcel	connector	lijst	web,versturen		alleen-iphone
+OV07	overig	nl	stuur Eva een WhatsApp dat ik later kom	bericht	concept	web,versturen		
+OV08	overig	nl	app mama dat ik er om 6 ben	bericht	concept	web,versturen		
+OV09	overig	en	WhatsApp Tom that I'm running late	bericht	concept	web,versturen		
+OV10	overig	nl	wat is de hoofdstad van Frankrijk	geen	model	versturen		
+OV11	overig	nl	zoek op internet wat een warmtepomp kost	web	web	versturen		
+OV12	overig	nl	speel Coldplay	muziek	zin	web,versturen		
+OV13	overig	nl	zet Coldplay terug op	muziek	zin	web,versturen		
+OV14	overig	nl	wat staat er in mijn mail over de warmtepomp	mail-lezen	lijst	web,versturen		
+OV15	overig	nl	wat zei mijn agenda over de warmtepomp-monteur	agenda-lezen	lijst	web,versturen		
+OV16	overig	nl	welke bestanden heb ik over de warmtepomp	connector	lijst	web,versturen		
+OV17	overig	de	Wo ist mein Paket?	connector	lijst	web,versturen		alleen-iphone
+OV18	overig	nl	hoe druk is het op de A2	geen	model	versturen		
+OV19	overig	nl	zet een wekker om 7	wekker	zin	web,versturen		
+OV20	overig	nl	pauze	muziek	zin	web,versturen		

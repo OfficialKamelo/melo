@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Eenmalig, als macOS de container van Melo maakt: de map van vóór de sandbox (Over jou + sleutel.se) gaat mee naar
+     ~/Library/Containers/eu.kamelo.melo/Data/Library/Application Support/Melo. Zo raakt niemand Over jou kwijt. -->
+<plist version="1.0"><dict>
+  <key>Move</key><array><string>${ApplicationSupport}/Melo</string></array>
+</dict></plist>

@@ -1,0 +1,15 @@
+Melo.app/
+.toets/
+Melo.xcodeproj/
+build/
+safari-extensie/
+bewijs-top5/
+bewijs-taken/
+build-direct/
+build-af/
+Modellen/
+build-plaatjes/
+bewijs-mac-af/
+lora/adapter/
+lora/.venv/
+build-muse/

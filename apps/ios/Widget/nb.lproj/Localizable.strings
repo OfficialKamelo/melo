@@ -1,0 +1,9 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"New question for Melo" = "Nytt spørsmål til Melo";
+"Opens Melo with an empty question." = "Åpner Melo med et tomt spørsmål.";
+/* Vraag Melo als bediening (Widget/VraagMeloIntent.swift, 3 dec 2026). */
+"Ask Melo" = "Spør Melo";
+"Ask Melo something. Melo answers right here, on the device." = "Spør Melo om noe. Melo svarer her, på enheten.";
+"Question" = "Spørsmål";
+"What do you want to ask Melo?" = "Hva vil du spørre Melo om?";
+"Ask Melo ${vraag}" = "Spør Melo ${vraag}";

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>nl</string>
+	<key>CFBundleDisplayName</key>
+	<string>Melo</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleLocalizations</key>
+	<array>
+		<string>nl</string>
+		<string>en</string>
+		<string>de</string>
+		<string>fr</string>
+		<string>es</string>
+		<string>it</string>
+		<string>pt</string>
+		<string>da</string>
+		<string>sv</string>
+		<string>nb</string>
+		<string>tr</string>
+		<string>ja</string>
+		<string>ko</string>
+		<string>zh-Hans</string>
+		<string>vi</string>
+	</array>
+	<key>CFBundleName</key>
+	<string>Melo</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>eu.kamelo.melo</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>melo</string>
+				<string>com.googleusercontent.apps.363408671689-tqciah377n23m4o19r4bg4sphbbrjj05</string>
+			</array>
+		</dict>
+	</array>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.productivity</string>
+	<key>MeloGoogleClientID</key>
+	<string>$(MELO_GOOGLE_CLIENT_ID_MAC)</string>
+	<key>NSAppleEventsUsageDescription</key>
+	<string>Zo kan Melo muziek afspelen in Muziek, een notitie bewaren in Notities als je daarom vraagt, een mail lezen die jij noemt of selecteert, het bericht lezen dat je in Mail selecteert en een antwoord klaarzetten, een gevonden foto openen in Foto's, en (als je dat aanzet) aan het onderwerp van een mail zien dat er een pakketje of een abonnement aankomt. Versturen doe jij. Er gaat niets van je Mac af.</string>
+	<key>NSAppleMusicUsageDescription</key>
+	<string>Zo kan Melo muziek uit je bibliotheek of Apple Music afspelen en zeggen wat er speelt, als jij daarom vraagt.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_melo-koppel._tcp</string>
+	</array>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>Zo kan Melo zien wanneer je tijd hebt. Je agenda blijft op deze Mac.</string>
+	<key>NSCalendarsWriteOnlyAccessUsageDescription</key>
+	<string>Zo kan Melo afspraken in je agenda zetten die jij goedkeurt.</string>
+	<key>NSContactsUsageDescription</key>
+	<string>Zo kan Melo zeggen wanneer iemand jarig is, of zijn nummer of adres opzoeken als jij daarom vraagt. Je contacten blijven op deze Mac.</string>
+	<key>NSHumanReadableCopyright</key>
+	<string>© 2026 Kamelo</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Zo praat Melo rechtstreeks met Melo op je iPhone, via je eigen wifi.</string>
+	<key>NSLocationUsageDescription</key>
+	<string>Zo kan Melo uitrekenen hoe lang je onderweg bent, of het weer zeggen waar je bent. Alleen Apple krijgt de plek, Kamelo niet.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Zo kan Melo uitrekenen hoe lang je onderweg bent, of het weer zeggen waar je bent. Alleen Apple krijgt de plek, Kamelo niet.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Zo kun je tegen Melo praten. Wat je zegt, zet deze Mac zelf om in tekst; het gaat nergens heen.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Zo kan Melo een plaatje dat het voor je maakte in Foto's zetten, alleen als jij op Bewaar in Foto's tikt.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Zo kan Melo een foto voor je terugvinden, zoals die van een bon. Melo bekijkt je foto's op deze Mac en stuurt ze nergens heen.</string>
+	<key>NSRemindersFullAccessUsageDescription</key>
+	<string>Zo kan Melo herinneringen zetten die jij goedkeurt. Ze blijven op deze Mac.</string>
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>Vraag Melo</string>
+			</dict>
+			<key>NSMessage</key>
+			<string>vraagMelo</string>
+			<key>NSPortName</key>
+			<string>Melo</string>
+			<key>NSRequiredContext</key>
+			<dict/>
+			<key>NSSendTypes</key>
+			<array>
+				<string>public.utf8-plain-text</string>
+				<string>NSStringPboardType</string>
+			</array>
+		</dict>
+	</array>
+	<key>SUAutomaticallyUpdate</key>
+	<true/>
+	<key>SUEnableAutomaticChecks</key>
+	<true/>
+	<key>SUEnableSystemProfiling</key>
+	<false/>
+	<key>SUFeedURL</key>
+	<string>https://kamelo.eu/mac/appcast.xml</string>
+	<key>SUPublicEDKey</key>
+	<string>yNoo7WA3jkhZY5sePsSlSwADG73FgtJtkeIycw33Fjk=</string>
+	<key>SUScheduledCheckInterval</key>
+	<integer>14400</integer>
+</dict>
+</plist>

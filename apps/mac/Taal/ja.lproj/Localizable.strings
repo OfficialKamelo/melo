@@ -1,0 +1,17 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"Vraag Melo" = "Melo に聞く";
+"Melo beantwoordt je vraag, met alles wat Melo in de app kan. Het gesprek staat daarna in Melo." = "Melo がアプリでできることをすべて使って質問に答えます。会話はその後 Melo に残ります。";
+"Vraag" = "質問";
+"Wat wil je Melo vragen?" = "Melo に何を聞きたいですか?";
+"Wat staat er vandaag" = "今日の予定";
+"Melo leest je agenda op deze Mac en vat je dag samen." = "Melo がこの Mac のカレンダーを読み取り、一日をまとめます。";
+"Doe mijn Melo-taken" = "Melo のタスクを実行";
+"Melo doet de taken die nu klaarstaan, op deze Mac. Zet dit in een automatisering om een taak precies op tijd te doen." = "Melo が、今実行する時間のタスクをこの Mac 上で行います。タスクを時間ぴったりに実行したいときは、オートメーションに入れてください。";
+"Doe een Melo-taak" = "Melo タスクを1つ実行";
+"Melo doet deze taak nu, op deze Mac." = "Melo がこのタスクを今、この Mac 上で行います。";
+"Taak" = "タスク";
+"Nieuwe Melo-taak" = "新しい Melo タスク";
+"Geef Melo een taak, zoals elke ochtend om 7:30: wat staat er vandaag?" = "Melo にタスクを渡しましょう。たとえば毎朝 7:30 に「今日の予定は?」など。";
+"Melo-taak" = "Melo タスク";
+"Doe mijn taken" = "タスクを実行";
+"Nieuwe taak" = "新しいタスク";

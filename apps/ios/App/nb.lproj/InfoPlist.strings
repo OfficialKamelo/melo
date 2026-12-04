@@ -1,0 +1,14 @@
+/* Gemaakt door vertalen/maak.py uit vertalen/vertaald/systeem.json. */
+"CFBundleDisplayName" = "Melo";
+"NSFaceIDUsageDescription" = "Slik at bare du kan se og slette det Melo vet om deg.";
+"NSCalendarsWriteOnlyAccessUsageDescription" = "Slik at Melo kan legge til avtaler du godkjenner i kalenderen din.";
+"NSCalendarsFullAccessUsageDescription" = "Slik at Melo kan se når du har tid. Kalenderen din blir på iPhonen din.";
+"NSRemindersFullAccessUsageDescription" = "Slik at Melo kan opprette påminnelser du godkjenner. De blir på iPhonen din.";
+"NSCameraUsageDescription" = "Slik at du kan ta et bilde og spørre Melo om det. Bildet blir på iPhonen din.";
+"NSContactsUsageDescription" = "Slik at Melo kan fortelle deg når noen har bursdag, eller slå opp nummeret eller adressen deres når du spør. Kontaktene dine blir på iPhonen din.";
+"NSPhotoLibraryUsageDescription" = "Slik at Melo kan finne et bilde for deg, for eksempel av en kvittering. Melo ser på bildene dine på iPhonen din og sender dem ingen steder.";
+"NSLocationWhenInUseUsageDescription" = "Slik kan Melo regne ut hvor lang tid du bruker, eller fortelle deg været der du er. Bare Apple får stedet, ikke Kamelo.";
+"NSAppleMusicUsageDescription" = "Slik at Melo kan spille musikk fra biblioteket ditt når du ber om det.";
+"NSMicrophoneUsageDescription" = "Slik at du kan snakke med Melo. Det du sier blir gjort om til tekst på iPhonen din og går ingen steder.";
+"NSAlarmKitUsageDescription" = "Slik at Melo kan stille en alarm når du ber om det.";
+"NSHomeKitUsageDescription" = "Slik kan Melo slå lampene dine av eller på når du ber om det, først etter at du trykker Ja.";
